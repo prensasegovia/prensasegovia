@@ -3340,8 +3340,8 @@
  "559440b350490475": {
   "url": "https://eladelantado.com/suplementos/2026/11/28/feria-navidena-de-san-andres-de-turegano-2026/",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-11-28T12:10:44.165Z",
+  "intentos": 2,
+  "ultimo": "2026-11-28T20:28:42.376Z",
   "motivo": "texto corto (103)"
  },
  "0ef02c5bb86d6bf3": {
@@ -3363,5 +3363,132 @@
   "url": "https://escuellar.es/el-racing-cuellar-ahonda-su-mala-racha-tras-perder-6-0-ante-el-valladolid-sport-sala/",
   "ok": true,
   "ultimo": "2026-11-28T12:10:46.921Z"
+ },
+ "33c51923b8664867": {
+  "url": "https://www.elnortedecastilla.es/segovia/dos-personas-resultan-heridas-tras-chocar-dos-20261128184642-nt.html",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:40.242Z"
+ },
+ "3a17036d3fd1d5b6": {
+  "url": "https://salvemoslasaleta.blogspot.com/2026/11/espana-rural-salvemos-la-saleta-28112026.html",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:40.284Z"
+ },
+ "de073bff7e8f631d": {
+  "url": "https://eladelantado.com/segovia/2026/11/28/el-congreso-de-hackers-amplia-a-dos-jornadas-su-tercera-edicion/",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:40.622Z"
+ },
+ "75115ec6e58b7e0b": {
+  "url": "https://eladelantado.com/provincia/2026/11/28/una-mujer-con-dolor-en-el-pecho-tras-la-colision-de-dos-turismos/",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:40.638Z"
+ },
+ "ff2af9592e88aadd": {
+  "url": "https://www.diariodecastillayleon.es/segovia/261128/110463/herido-un-hombre-de-65-anos-tras-quedar-suspendido-de-un-arbol-en-un-accidente-de-ala-delta-en-arcones-segovia.html",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:40.657Z"
+ },
+ "658ef70d5bed84ed": {
+  "url": "https://eladelantado.com/provincia/2026/11/28/exito-de-asistencia-en-la-clausura-del-seminario-de-otono-de-cigce-y-uned/",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:40.676Z"
+ },
+ "adb02bdfd013bc26": {
+  "url": "https://www.elnortedecastilla.es/segovia/herido-tras-sufrir-accidente-ala-delta-zona-20261128201519-nt.html",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:40.767Z"
+ },
+ "6da063bfd114a3de": {
+  "url": "https://eladelantado.com/provincia/2026/11/28/rescatan-a-un-piloto-de-ala-delta-tras-quedar-suspendido-de-un-arbol-en-arcones/",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:41.006Z"
+ },
+ "cc4b975540696210": {
+  "url": "https://eladelantado.com/provincia/2026/11/28/la-feria-navidena-amplia-su-oferta-y-se-consolida-con-su-segunda-edicion/",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:41.084Z"
+ },
+ "95df08eb0a78838f": {
+  "url": "https://www.elnortedecastilla.es/segovia/turegano-activa-modo-navidad-20261128182131-nt.html",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:41.133Z"
+ },
+ "ea13aa22ecf5da3f": {
+  "url": "https://eladelantado.com/segovia/2026/11/28/la-obra-numero-21-en-la-avenida-padre-claret-comienza-el-lunes/",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:41.260Z"
+ },
+ "d3a751fbc81f8046": {
+  "url": "https://eladelantado.com/provincia/2026/11/28/el-ayuntamiento-de-cantalejo-pone-en-alquiler-la-casa-de-los-hermanos-de-san-juan-de-dios/",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:41.491Z"
+ },
+ "94aa5d84428ddae6": {
+  "url": "https://www.eldiasegovia.es/noticia/z8e76e75d-b74b-4a18-847a506293315c6b/202611/dos-heridos-en-una-colision-en-la-n-110-en-termino-de-riaza",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:41.548Z"
+ },
+ "ed37c64e4b4aeb62": {
+  "url": "https://www.eldiasegovia.es/noticia/zc0140638-845f-45bb-bf43feef390eb92b/202611/hospitalizado-un-piloto-de-ala-delta-que-ha-caido-en-un-arbol",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:41.554Z"
+ },
+ "517e955f45afb393": {
+  "url": "https://eladelantado.com/segovia/2026/11/28/majconf-reune-a-un-centenar-de-profesionales-vinculados-a-la-tecnologia/",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:41.573Z"
+ },
+ "678d747c5fb22d9f": {
+  "url": "https://www.elnortedecastilla.es/segovia/alternativa-usar-aire-acondicionado-dar-calor-invierno-20261128131018-nt.html",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:41.681Z"
+ },
+ "531dc2268c0eef00": {
+  "url": "https://www.elnortedecastilla.es/segovia/hogares-segovianos-aplazan-compra-gasoleo-calefaccion-elevado-20261128131002-nt.html",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:41.720Z"
+ },
+ "df4e8747f857085a": {
+  "url": "https://eladelantado.com/provincia/2026/11/28/patrimonio-aprueba-los-trabajos-arqueologicos-en-el-espinar-y-armuna/",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:41.899Z"
+ },
+ "eb3235910898631a": {
+  "url": "https://segoviaudaz.es/dos-comedias-navidenas-se-proyectaran-para-despedir-el-ano-en-la-uva/",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:41.941Z"
+ },
+ "2d5fd427ab86d76b": {
+  "url": "https://eladelantado.com/segovia/2026/11/28/la-campana-de-animacion-a-la-lectura-cumple-22-ediciones/",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:42.119Z"
+ },
+ "a9ec57e837cec98e": {
+  "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/aseac-celebra-hoy-tradicional-cena-cierre-ano-sus-cerca-50-socios_202611276b09766af64e3b00074e0c1d.html",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-11-28T20:28:42.241Z",
+  "motivo": "texto corto (89)"
+ },
+ "7161a087f913a0da": {
+  "url": "https://segoviaudaz.es/la-provincia-de-segovia-abre-la-puerta-a-nuevas-actividades-para-fomentar-la-lectura/",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:43.095Z"
+ },
+ "f1c8a26ac84a2d0e": {
+  "url": "https://segoviaudaz.es/ciudadanos-permite-aprobar-el-presupuesto-de-segovia-para-2027/",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:43.224Z"
+ },
+ "c8fb4d91e9cec41f": {
+  "url": "https://segoviaudaz.es/asi-es-el-mercadillo-de-navidad-que-ya-puedes-visitar-en-segovia/",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:43.414Z"
+ },
+ "7cf44037c43f45e6": {
+  "url": "https://escuellar.es/vallelado-homenajea-a-carlos-baeza-tras-su-titulo-mundial-en-pala-corta/",
+  "ok": true,
+  "ultimo": "2026-11-28T20:28:44.537Z"
  }
 }
