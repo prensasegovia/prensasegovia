@@ -3467,8 +3467,8 @@
  "a9ec57e837cec98e": {
   "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/aseac-celebra-hoy-tradicional-cena-cierre-ano-sus-cerca-50-socios_202611276b09766af64e3b00074e0c1d.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-11-29T01:30:19.053Z",
+  "intentos": 3,
+  "ultimo": "2026-11-29T09:18:28.175Z",
   "motivo": "texto corto (89)"
  },
  "7161a087f913a0da": {
@@ -3520,5 +3520,75 @@
   "url": "https://segoviaudaz.es/los-bibliobuses-llevaran-la-generacion-del-27-por-toda-la-provincia/",
   "ok": true,
   "ultimo": "2026-11-29T01:30:19.782Z"
+ },
+ "6bac78249c2f4529": {
+  "url": "https://www.elnortedecastilla.es/segovia/aneja-sigue-gimnasio-avanza-contencioso-junta-20261129100457-nt.html",
+  "ok": true,
+  "ultimo": "2026-11-29T09:18:26.537Z"
+ },
+ "996dc21fb43e9a58": {
+  "url": "https://www.elnortedecastilla.es/elecciones/generales/elecciones-valladolid-palencia-segovia-resto-castilla-leon-20261129080924-di.html",
+  "ok": true,
+  "ultimo": "2026-11-29T09:18:26.606Z"
+ },
+ "8dac3b23e8aba7f2": {
+  "url": "https://eladelantado.com/provincia/2026/11/29/la-villa-de-coca-el-imponente-castillo-del-s-xv-i/",
+  "ok": true,
+  "ultimo": "2026-11-29T09:18:27.387Z"
+ },
+ "d1ae7228bf117960": {
+  "url": "https://eladelantado.com/segovia/2026/11/29/las-sinuosas-hoces-que-acompanan-al-rio-duraton-i/",
+  "ok": true,
+  "ultimo": "2026-11-29T09:18:27.404Z"
+ },
+ "7d1054ed5965c1b1": {
+  "url": "https://eladelantado.com/segovia/2026/11/29/manuel-buron-cristobal-colon-fue-un-personaje-de-su-epoca-que-no-viajaba-por-nuestra-geografia-sino-por-la-suya-una-geografia-mistica-y-trascendental/",
+  "ok": true,
+  "ultimo": "2026-11-29T09:18:27.405Z"
+ },
+ "07373fc562a2f1ec": {
+  "url": "https://eladelantado.com/segovia/2026/11/29/la-villa-de-coca-el-imponente-castillo-del-s-xv-i/",
+  "ok": true,
+  "ultimo": "2026-11-29T09:18:27.836Z"
+ },
+ "d07180b9560c598c": {
+  "url": "https://eladelantado.com/castilla-leon/2026/11/29/la-region-produce-un-tercio-del-total-nacional-de-pellet-186-000-toneladas/",
+  "ok": true,
+  "ultimo": "2026-11-29T09:18:27.842Z"
+ },
+ "fbc02ef404d3f14d": {
+  "url": "https://segoviaudaz.es/un-arbol-protagoniza-la-navidad-en-este-pueblo-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-11-29T09:18:27.860Z"
+ },
+ "eaf06e6adebdcb24": {
+  "url": "https://segoviaudaz.es/una-navidad-llena-de-planes-en-la-ciudad-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-11-29T09:18:27.875Z"
+ },
+ "4d6a0274a06ab650": {
+  "url": "https://eladelantado.com/provincia/2026/11/29/la-villa-celebra-los-premios-tomas-calleja-de-la-arqueologia-2026/",
+  "ok": true,
+  "ultimo": "2026-11-29T09:18:27.884Z"
+ },
+ "08a726f8166f74a4": {
+  "url": "https://eladelantado.com/segovia/2026/11/29/cien-anos-bajo-tu-manto-congregacion-de-hijas-de-maria-en-pinarnegrillo/",
+  "ok": true,
+  "ultimo": "2026-11-29T09:18:28.076Z"
+ },
+ "390b494bb3c0c938": {
+  "url": "https://eladelantado.com/provincia/2026/11/29/cien-anos-bajo-tu-manto-congregacion-de-hijas-de-maria-en-pinarnegrillo/",
+  "ok": true,
+  "ultimo": "2026-11-29T09:18:28.280Z"
+ },
+ "48655e4e8d46ab5e": {
+  "url": "https://eladelantado.com/provincia/2026/11/29/las-sinuosas-hoces-que-acompanan-al-rio-duraton-i/",
+  "ok": true,
+  "ultimo": "2026-11-29T09:18:28.296Z"
+ },
+ "dc791075bee2c4d5": {
+  "url": "https://eladelantado.com/segovia/2026/11/29/la-buena-temporada-de-jorge-oliva-abre-plazas-en-2027-cierra-su-primera-novillada-en-francia/",
+  "ok": true,
+  "ultimo": "2026-11-29T09:18:28.318Z"
  }
 }
