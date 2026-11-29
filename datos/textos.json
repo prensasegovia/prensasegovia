@@ -3340,8 +3340,8 @@
  "559440b350490475": {
   "url": "https://eladelantado.com/suplementos/2026/11/28/feria-navidena-de-san-andres-de-turegano-2026/",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-11-28T20:28:42.376Z",
+  "intentos": 3,
+  "ultimo": "2026-11-29T01:30:19.072Z",
   "motivo": "texto corto (103)"
  },
  "0ef02c5bb86d6bf3": {
@@ -3467,8 +3467,8 @@
  "a9ec57e837cec98e": {
   "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/aseac-celebra-hoy-tradicional-cena-cierre-ano-sus-cerca-50-socios_202611276b09766af64e3b00074e0c1d.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-11-28T20:28:42.241Z",
+  "intentos": 2,
+  "ultimo": "2026-11-29T01:30:19.053Z",
   "motivo": "texto corto (89)"
  },
  "7161a087f913a0da": {
@@ -3490,5 +3490,35 @@
   "url": "https://escuellar.es/vallelado-homenajea-a-carlos-baeza-tras-su-titulo-mundial-en-pala-corta/",
   "ok": true,
   "ultimo": "2026-11-28T20:28:44.537Z"
+ },
+ "89b79f6ef7473720": {
+  "url": "https://www.abc.es/espana/castilla-leon/herido-hombre-tras-caer-ala-delta-quedar-20261128214722-nt.html",
+  "ok": true,
+  "ultimo": "2026-11-29T01:30:18.314Z"
+ },
+ "60b84a8bbac525c1": {
+  "url": "https://eladelantado.com/segovia/2026/11/28/muestra-de-dulzaina-ciudad-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-11-29T01:30:18.852Z"
+ },
+ "71ee74b7563f5e67": {
+  "url": "https://eladelantado.com/provincia/2026/11/28/partidos-transportistas-y-vecinos-reivindican-el-fin-de-los-peajes-en-la-provincia/",
+  "ok": true,
+  "ultimo": "2026-11-29T01:30:18.887Z"
+ },
+ "1c04c44843a6e1c3": {
+  "url": "https://eladelantado.com/segovia/2026/11/29/las-elecciones-generales-llaman-a-las-urnas-a-mas-de-121-000-segovianos/",
+  "ok": true,
+  "ultimo": "2026-11-29T01:30:18.887Z"
+ },
+ "92a0206fdbeb2a61": {
+  "url": "https://eladelantado.com/segovia/2026/11/28/samuel-ruperez-macarro-miembro-del-greim-de-riaza-rezaba-por-cada-fallecido-mientras-lo-trasladaba/",
+  "ok": true,
+  "ultimo": "2026-11-29T01:30:18.903Z"
+ },
+ "0928ae2b4891ceea": {
+  "url": "https://segoviaudaz.es/los-bibliobuses-llevaran-la-generacion-del-27-por-toda-la-provincia/",
+  "ok": true,
+  "ultimo": "2026-11-29T01:30:19.782Z"
  }
 }
