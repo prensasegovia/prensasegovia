@@ -3829,8 +3829,8 @@
  "91fe0f19d7abc959": {
   "url": "https://www.elnortedecastilla.es/elecciones/generales/resultados-elecciones-generales-segovia-disputa-tercer-diputado-20261129205442-di.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-11-30T10:21:03.913Z",
+  "intentos": 2,
+  "ultimo": "2026-11-30T23:34:20.139Z",
   "motivo": "texto corto (298)"
  },
  "4614119a10d2d61d": {
@@ -3922,5 +3922,229 @@
   "url": "https://www.eldiasegovia.es/noticia/z402b9dbe-1b37-4dcf-bc2dedc9598e36e1/202611/el-nuevo-ferial-abre-la-via-a-desarrollar-el-entorno-del-cide",
   "ok": true,
   "ultimo": "2026-11-30T10:21:06.463Z"
+ },
+ "d484feb3db2d8e5a": {
+  "url": "https://eladelantado.com/segovia/2026/11/30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:17.875Z"
+ },
+ "a4fcbac9ff979be5": {
+  "url": "http://segovia247.es/art/13891/manana-arranca-el-iii-congreso-de-hackers-en-el-campus-maria-zambrano-dos-mananas-1-y-2-de-diciembre",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:17.983Z"
+ },
+ "10ce270173e3809b": {
+  "url": "https://www.elnortedecastilla.es/segovia/centenar-propietarios-une-fuerzas-recuperar-montes-incendio-20261130181346-nt.html",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:18.470Z"
+ },
+ "e019cb16468de3de": {
+  "url": "https://www.psoesegovia.es/el-psoe-agradece-a-pedro-sanchez-su-compromiso-y-abre-una-nueva-etapa-de-reflexion-y-escucha-a-la-militancia/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:18.582Z"
+ },
+ "9cc40fc5acf41560": {
+  "url": "https://www.eldiasegovia.es/noticia/zd0276f13-8367-4513-a473f62a194aafd5/202611/pedro-sanchez-dimite-y-deja-el-psoe-en-manos-de-una-gestora",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:18.771Z"
+ },
+ "be34fea43a514dca": {
+  "url": "https://eladelantado.com/segovia/2026/11/30/el-pp-domina-en-la-provincia-y-mantiene-su-fuerza-en-los-municipios-con-mas-habitantes/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:18.998Z"
+ },
+ "d8727e5e7611419f": {
+  "url": "https://segoviaudaz.es/psoe-de-segovia-disimison-pedro-sanchez/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:19.291Z"
+ },
+ "6e5a6fdf5c5bc0a9": {
+  "url": "https://eladelantado.com/castilla-leon/2026/11/30/la-junta-ampliara-al-programa-arte-joven-hasta-los-35-anos/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:19.461Z"
+ },
+ "38f4a9cac9f9e112": {
+  "url": "https://eladelantado.com/castilla-leon/2026/11/30/el-pp-se-impone-en-casi-nueve-de-cada-diez-grandes-municipios-de-la-region/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:19.836Z"
+ },
+ "e3e88e36f54c0352": {
+  "url": "https://eladelantado.com/provincia/2026/11/30/la-cencerrada-de-san-andres-recuerda-la-tradicion-trashumante-en-pradena/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:20.388Z"
+ },
+ "d784532c38d43fbc": {
+  "url": "https://escuellar.es/cuellar-saca-adelante-sus-presupuestos-con-el-voto-favorable-de-psoe-e-iu/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:20.465Z"
+ },
+ "bb10ce3fa4cea44d": {
+  "url": "https://www.elnortedecastilla.es/segovia/manos-navidad-diferente-20261130185831-nt.html",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:20.558Z"
+ },
+ "bd9a0b7197a7350b": {
+  "url": "https://www.elnordestedesegovia.es/noticias/1822-resultados-elecciones-29n-en-el-nordeste-de-segovia",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:20.777Z"
+ },
+ "b594e4851d13bbf6": {
+  "url": "https://www.elnortedecastilla.es/segovia/alcazar-acogera-viernes-jura-bandera-civiles-santa-20261130185108-nt.html",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:20.921Z"
+ },
+ "dc349c184226ddf5": {
+  "url": "https://segoviaudaz.es/pedro-sanchez-dimite-como-lider-del-psoe-y-abre-una-nueva-etapa-en-el-partido/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:21.434Z"
+ },
+ "515ea9d1b0677f7e": {
+  "url": "https://www.eldiasegovia.es/noticia/z033bd9d5-e7ae-4349-9cb49c4bb4f6b37a/202611/eatcology-aborda-el-desperdicio-alimentario-en-una-jornada",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:21.439Z"
+ },
+ "0bbe475a9de85b0d": {
+  "url": "https://www.elnordestedesegovia.es/noticias/1825-premios-leader-2026-en-plena-defensa-de-los-fondos-europeos",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:21.516Z"
+ },
+ "5c8ce686f8af4983": {
+  "url": "https://www.elnordestedesegovia.es/noticias/1824-comercio-local-nordeste-de-segovia-regalos-de-navidad",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:21.691Z"
+ },
+ "8b0124dd823471cf": {
+  "url": "https://www.eldiasegovia.es/noticia/z23c004a9-de4b-4de7-b77672cdaa4a4d21/202611/el-ies-vega-del-piron-recibe-el-sello-etwinning",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:35.851Z"
+ },
+ "b5e2cfd4067ab51f": {
+  "url": "https://www.eldiasegovia.es/noticia/z8edc19a0-8c80-420a-b4da981dc51df0a2/202611/cuando-estoy-en-mal-momento-me-gusta-bailar-por-seguiriyas",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:35.854Z"
+ },
+ "27ff8cedc3ea48f9": {
+  "url": "https://www.elnordestedesegovia.es/noticias/1823-feria-del-acebo-de-pradena-2026-programa-y-horarios",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:35.920Z"
+ },
+ "80586b4ad0cc890a": {
+  "url": "https://www.elnortedecastilla.es/segovia/avenida-padre-claret-nuevo-cortada-trafico-reparar-20261130175246-nt.html",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:35.921Z"
+ },
+ "40632a0a6d8ef95b": {
+  "url": "https://segoviaudaz.es/planes-puente-diciembre-segovia-que-hacer-en-segovia-este-fin-de-semana-acebal-de-pradena-mercados-de-navidad-en-segovia/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:35.943Z"
+ },
+ "542c4a84e66cb07b": {
+  "url": "https://lavozdeelespinar.es/wp-content/uploads/2026/11/N49_DICIEMBRE2026_LaVozdeElEspinar.pdf#new_tab",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:35.963Z"
+ },
+ "89515889f78605c3": {
+  "url": "https://www.cope.es/emisoras/castilla-y-leon/segovia-provincia/segovia/noticias/experto-da-clave-caida-dimision-pedro-sanchez-elecciones-suelen-ganarse-centro-20261130_3485165.html",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:36.311Z"
+ },
+ "e2933ecbc9794e38": {
+  "url": "https://segoviaudaz.es/cortes-trafico-segovia-semana-puente-diciembre/",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-11-30T23:34:36.768Z",
+  "motivo": "HTTP 404"
+ },
+ "7b280063660527c8": {
+  "url": "https://eladelantado.com/segovia/2026/11/30/la-camara-de-comercio-de-segovia-acoge-el-debate-las-fortalezas-de-la-espana-plural/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:36.937Z"
+ },
+ "202cd9f5fcd26e47": {
+  "url": "https://eladelantado.com/provincia/2026/11/30/cerca-de-200-asistentes-en-las-georrutas-de-la-diputacion/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:36.984Z"
+ },
+ "543c4bc985f65d5c": {
+  "url": "https://eladelantado.com/provincia/2026/11/30/el-ies-vega-de-piron-de-carbonero-el-mayor-sello-de-calidad-europeo-por-un-proyecto-internacional/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:37.196Z"
+ },
+ "a11336cc3b989756": {
+  "url": "https://eladelantado.com/provincia/2026/11/30/la-xiv-feria-del-acebo-de-pradena-cierra-la-caravana-de-alimentos-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:37.302Z"
+ },
+ "a5862659c5bc3c51": {
+  "url": "https://www.eldiasegovia.es/noticia/zc71a098e-e92d-4b9d-b96d45f3ddf39d17/202611/finaliza-la-edicion-geologica-viajero-yo-te-ensenare-segovia",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:37.431Z"
+ },
+ "dc27317305e715fc": {
+  "url": "http://segovia247.es/art/13900/viajero-yo-te-ensenare-segovia-cierra-con-casi-200-participantes-y-aforo-completo-en-todas-las-georrutas",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:37.474Z"
+ },
+ "6b742f730e7bf2fe": {
+  "url": "http://segovia247.es/art/13899/hoy-lunes-en-segovia-soleado-11-de-maxima-y-1-de-minima-con-frio-por-la-manana",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:37.678Z"
+ },
+ "0d7863e6a2457ec0": {
+  "url": "http://segovia247.es/art/13897/israel-da-luz-verde-a-una-fuerza-multinacional-en-gaza-para-desarmar-a-hamas-hamas-pide-que-no-se-desvie-el-alto-el-fuego",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:37.858Z"
+ },
+ "7e6f001bf02ff464": {
+  "url": "https://segoviaudaz.es/que-pueblos-de-segovia-recibiran-mas-turistas-durante-el-puente-de-diciembre/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:37.891Z"
+ },
+ "e7cd51ffa6812a30": {
+  "url": "http://segovia247.es/art/13896/29n-prensa-internacional-hola-a-la-ultraderecha-y-adios-a-sanchez-el-resiliente",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:38.023Z"
+ },
+ "f1f40c4c19dfed97": {
+  "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/pablo-perez-feijoo-demostrara-capacidad-como-gestor-segovia-recuperara-importancia-presupuestos_202611306b0d59f80bd9b0e428c3862b.html",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-11-30T23:34:38.032Z",
+  "motivo": "texto corto (89)"
+ },
+ "826fbf37b2192a21": {
+  "url": "http://segovia247.es/art/13894/cyl-digital-ofrece-en-diciembre-156-actividades-presenciales-para-acercar-la-tecnologia-con-ia-y-educacion-financiera",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:38.096Z"
+ },
+ "8c46ed31b24f0a3c": {
+  "url": "https://www.eldiasegovia.es/noticia/z42914d31-b40d-4dc6-86592f8a169d4c78/202611/pradena-celebra-el-5-de-diciembre-la-feria-del-acebo",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:38.236Z"
+ },
+ "8bef2f8796b6adc7": {
+  "url": "http://segovia247.es/art/13890/pradena-cierra-la-caravana-de-alimentos-2026-con-la-xiv-feria-del-acebo-12-productores-rutas-tuna-y-magia",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:38.395Z"
+ },
+ "f80dbf1c3ba1dd32": {
+  "url": "https://eladelantado.com/segovia/2026/11/30/los-alumnos-de-la-academia-de-artilleria-reciben-la-bandera-de-espana-de-manos-del-alcalde/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:38.560Z"
+ },
+ "07117d65cd305c5c": {
+  "url": "http://segovia247.es/art/13895/29n-espana-cambia-de-rumbo-pp-132-vox-52-psoe-116-con-participacion-del-7952",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:38.590Z"
+ },
+ "64d93a085c73ee56": {
+  "url": "http://segovia247.es/art/13888/29n-el-pp-gana-las-elecciones-generales-y-abre-la-puerta-a-un-gobierno-con-vox-segovia-repite-dos-diputados-populares-y-uno-socialista",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:38.601Z"
+ },
+ "9231a8542c4dd86d": {
+  "url": "https://segoviaudaz.es/pedro-sanchez-dimite-como-lider-del-psoe-y-abre-una-nueva-etapa-en-el-partidopedro-sanchez-dimite/",
+  "ok": true,
+  "ultimo": "2026-11-30T23:34:39.112Z"
  }
 }
