@@ -396,12 +396,15 @@ function fuerteEnTexto(k, t) {
   while ((m = re.exec(t))) { if (!DEBIL_TEXTO.test(m[0].trim())) return true; if (m[0] === "") re.lastIndex++; }
   return false;
 }
+const RESULTADOS_PUEBLO = /\bconsulta (el|los|tu|su) (resultado|local de votacion|colegio electoral)|^resultados? en [a-z]|\bganador de las elecciones\b|^elecciones (generales|municipales|autonomicas|europeas)?\s*\d{4}\s*[-–:]\s*(congreso|senado)|\b(congreso|senado)\s*[-–]\s*municipio de\b|^resultados? (de las )?elecciones\b.{0,40}\ben (?!la provincia|segovia$)|\bresultados? (electorales )?(del?|en) (municipio|pueblo|localidad)\b|^(asi|como) (ha )?votado\b|^quien (ha )?ganado (las elecciones )?en\b|\bescrutinio\b.{0,30}\b(municipio|mesa)/;
 function clasifica(titulo, texto, municipio, soloTitulo = false) {
   // Las webs de ayuntamientos se juzgan solo por el titular (sus textos son avisos y bandos)
   if (soloTitulo) texto = "";
   const t = norm(titulo + " " + texto);
   const tt = norm(titulo);
   const UTILES = ["policial", "social", "medioambiente", "politica", "emergencias", "autoridades"];
+  // Resultados electorales de cada municipio (fichas de escrutinio pueblo a pueblo): se ven todos de golpe en las webs de resultados
+  if (RESULTADOS_PUEBLO.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
   if (DEPORTE.test(tt) && !LIO_DEPORTIVO.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
   // Deporte que solo se ve en la entradilla (p. ej. «Podemos competir…», entrevista a un entrenador)
   if (DEPORTE_RES.test(t) && !LIO_DEPORTIVO.test(t)) return { categorias: [], relevancia: "baja", descartar: true };

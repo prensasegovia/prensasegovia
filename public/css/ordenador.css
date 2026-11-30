@@ -186,12 +186,8 @@
 .uptodate{min-width:0}
 .searchbar button{height:auto;min-height:36px}
 .stat .n{flex:none}
-.stat.elec{position:relative;overflow:visible}
-.stat.elec.nuevo{box-shadow:inset 0 0 0 2px #FFD98A;animation:elecLatido 2.2s ease-in-out 4}
 .stat .nuevotag{position:absolute;top:-9px;right:8px;background:#FFD98A;color:#3a2a00;font-size:11px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;border-radius:999px;padding:2px 9px;box-shadow:0 2px 6px rgba(0,0,0,.25);line-height:1.4}
-@keyframes elecLatido{0%,100%{box-shadow:inset 0 0 0 2px #FFD98A}50%{box-shadow:inset 0 0 0 2px #FFD98A,0 0 0 6px rgba(255,217,138,.3)}}
-@media (prefers-reduced-motion:reduce){.stat.elec.nuevo{animation:none}}
-.stats.s4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+@media (prefers-reduced-motion:reduce){.stats.s4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
 .newhead .linkbtn,.sect .linkbtn{font-size:13.5px;font-weight:600;min-height:32px;padding:6px 0;text-decoration:none;opacity:.9}
 .sect .linkbtn{margin-left:auto}
 @media (min-width:1024px){ .hero .stats.s4{grid-template-columns:repeat(4,minmax(84px,112px)) !important} }

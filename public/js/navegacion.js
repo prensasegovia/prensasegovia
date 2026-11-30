@@ -2,9 +2,9 @@
 let scrollPrevio = 0;
 // Cada sección tiene su enlace (#noticias, #agenda, #pueblo/Cuéllar…): al recargar se queda donde estaba
 const VISTAS = ["noticias","agenda","pueblos","periodicos","guardadas"];
-const SUBS = ["parte","medios","imp","elec"];
+const SUBS = ["parte","medios","imp"];
 const NOMBRE_SECCION = {noticias:"Noticias", agenda:"la Agenda", pueblos:"Pueblos", periodicos:"Periódicos", guardadas:"Guardadas",
-  parte:"el Parte del día", medios:"Medios y fuentes", imp:"Importantes", elec:"Elecciones", pueblo:"este pueblo"};
+  parte:"el Parte del día", medios:"Medios y fuentes", imp:"Importantes", pueblo:"este pueblo"};
 function hashActual(){
   const s = st.sub;
   if (!s) return "#" + st.view;
@@ -115,7 +115,6 @@ $("#app").addEventListener("click", e=>{
   else if (act==="leidoPer"){ marcarVisto(periodicosNews().filter(n=>(st.periodico==="todos"||n.medio===st.periodico) && !(st.sinCapital && isCapital(n))).map(n=>n._key)); render(); actualizaPer(); }
   else if (act==="leido"){ marcarVisto(allNews().map(n=>n._key)); st.sesionNuevas = new Set(); render(); window.scrollTo({top:0,behavior:"smooth"}); }
   else if (act==="imp") abrirSub({t:"imp"});
-  else if (act==="elec"){ store.set("elecVisto", 1); abrirSub({t:"elec"}); }
   else if (act==="parte") abrirSub({t:"parte"});
   else if (act==="parteCopiar"){ const x = $("#parteRaw").value; navigator.clipboard.writeText(x).then(()=>aviso("Parte copiado"),()=>aviso("No se pudo copiar")); }
   else if (act==="parteEnviar"){ const x = $("#parteRaw").value; if (esPC()) window.open("https://web.whatsapp.com/send?text="+encodeURIComponent(x), "_blank", "noopener"); else if (navigator.share) navigator.share({ text: x }).catch(()=>{}); else navigator.clipboard.writeText(x).then(()=>aviso("Parte copiado")); }

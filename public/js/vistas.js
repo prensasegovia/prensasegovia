@@ -13,11 +13,10 @@ function viewNoticias(news){
   const sum = st.primera && !nuevasTodas.length && shown.length ? `<b>${plural(shown.length,"noticia de interés","noticias de interés")}</b> en los últimos ${st.rango} días.` : nuevasTodas.length ? `<b>${plural(nuevasTodas.length,"noticia nueva","noticias nuevas")}</b> desde tu última visita.`
     : shown.length ? `Estás al día. ${plural(shown.length,"noticia","noticias")} en los últimos ${st.rango} días.` : "No hay noticias con los filtros actuales.";
   let h = `<section class="hero"><div class="day">${esc(fmtLong(t))}</div><div class="sum">${sum}</div>
-    <div class="stats ${hayElecciones()?"s4":""}">
+    <div class="stats">
       <button class="stat ${alta.length?"alta":""}" data-act="imp" type="button"><div class="n">${alta.length}</div><div class="l"><span>Importantes</span>${I.chev}</div></button>
       <button class="stat" data-act="agenda" type="button"><div class="n">${ag.length}</div><div class="l"><span>Agenda</span>${I.chev}</div></button>
-      <button class="stat" data-act="pueblos" type="button"><div class="n">${pueblos.size}</div><div class="l"><span>Pueblos</span>${I.chev}</div></button>${hayElecciones()?`
-      <button class="stat elec ${store.get("elecVisto",0)?"":"nuevo"}" data-act="elec" type="button">${store.get("elecVisto",0)?"":`<span class="nuevotag">Nuevo</span>`}<div class="n">${elecNoticias(news).length}</div><div class="l" title="Elecciones del 29N: capital y provincia"><span>Elecciones</span>${I.chev}</div></button>`:""}
+      <button class="stat" data-act="pueblos" type="button"><div class="n">${pueblos.size}</div><div class="l"><span>Pueblos</span>${I.chev}</div></button>
     </div>
     <button class="partebtn" data-act="parte" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>Parte del día<span>Resumen para copiar o enviar</span></button></section>`;
   const urg = nuevasTodas.filter(n=>n.relevancia==="alta").slice(0,8);
@@ -132,23 +131,6 @@ function viewPueblo(news, name){
   if (prox.length) h += `<div class="dayhead"><h3>Próximas convocatorias</h3><span>${prox.length}</span></div>` + prox.map(n=>card(n,{hev:true})).join("");
   h += all.length ? porDias(all.filter(n=>!prox.includes(n))) : `<div class="empty"><b>Sin noticias</b>No hay noticias de interés recientes de ${esc(name)}.<br><button class="btn ghost" data-act="buscapueblo" data-q="${esc(name)}" type="button">Buscar «${esc(name)}» en todo lo publicado</button></div>`;
   return h + bloqueArchivo(news, n=>n.municipio===name, "de " + name) + `</div>`;
-}
-/* Elecciones 29N: todo lo electoral de la capital y la provincia en un apartado (sin el filtro de capital) */
-const FIN_ELECCIONES = "2026-12-06";
-const hayElecciones = () => today() <= FIN_ELECCIONES;
-const ELEC_RE = /\b29n\b|29 de noviembre|elecciones|electoral|campana (del (pp|psoe|vox)|de (los|las) (candidat|elecciones))|candidat[oa]s? (al|a la|del|de la|por)|candidaturas?|cabeza de lista|\bmitin|junta electoral|\((vox|pp|psoe|sumar|podemos|iu|upl|se|frente amplio|xav)\)|pegada de carteles|cierre de campana|jornada de reflexion|papeletas|interventor|apoderad|voto por correo|mesas? electoral|escanos?|diputados por segovia|senador|feijoo|abascal|buxade|tellado|montserrat|bolanos|pedro sanchez|manueco|martinez-almeida|de los santos/;
-const esElectoral = n => ELEC_RE.test(norm(n.titulo || ""));
-const INI_ELECCIONES = "2026-11-01"; // todo lo de la precampaña y campaña, sin depender de 3/7/21 días
-const elecNoticias = news => news.filter(n=>n._dia >= INI_ELECCIONES && esElectoral(n)).sort(porHora);
-function elecPeriodicos(news){
-  return periodicosNews().filter(n=>n._dia >= INI_ELECCIONES && n.municipio && n.municipio!=="General" && esElectoral(n) && !n._int).sort(porHora);
-}
-function viewElecciones(news){
-  const list = elecNoticias(news), per = elecPeriodicos(news);
-  let h = `<section class="subhero"><h1>Elecciones 29N</h1><p>Campaña, candidatos, visitas, mítines y Junta Electoral en Segovia capital y la provincia: ${plural(list.length,"noticia de interés","noticias de interés")} desde el inicio de la precampaña.</p></section><div class="feed">`;
-  h += list.length ? porDias(list) : `<div class="empty"><b>Sin noticias electorales</b>No hay noticias de la campaña en este periodo.</div>`;
-  if (per.length) h += `<div class="dayhead"><h3>Más en los periódicos</h3><span>${per.length}</span></div>` + per.slice(0,60).map(cardPer).join("");
-  return h + `</div>`;
 }
 function viewImportantes(news){
   const list = news.filter(n=>enRango(n) && pasa(n) && n.relevancia==="alta").sort(porHora);
