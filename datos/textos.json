@@ -5605,15 +5605,15 @@
  "60dbfd9b0d2f1a44": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/castilla-leon-onda/castilla-leon-onda-03122026_202612036b1169b60f8b620007dae218.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-04T18:16:38.498Z",
+  "intentos": 3,
+  "ultimo": "2026-12-05T01:14:06.668Z",
   "motivo": "texto corto (89)"
  },
  "bc54e9d6a10789de": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/brujula-castilla-leon-03122026_202612036b1169a21cfa180007fe47bd.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-04T18:16:38.762Z",
+  "intentos": 3,
+  "ultimo": "2026-12-05T01:14:06.260Z",
   "motivo": "texto corto (89)"
  },
  "8b52528279a784b3": {
@@ -5789,8 +5789,8 @@
  "acfb02bdcd1c08a7": {
   "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/uccl-pide-sensatez-dialogo-nuevo-ejecutivo-nacional-abordar-problemas-campo_202612046b12a01fc7591c000725c37f.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-04T18:16:36.369Z",
+  "intentos": 2,
+  "ultimo": "2026-12-05T01:14:05.958Z",
   "motivo": "texto corto (89)"
  },
  "f3d7d8d6220d0a24": {
@@ -5872,5 +5872,100 @@
   "url": "https://escuellar.es/el-arroyano-pablo-zamarron-seguira-en-2027-al-frente-de-la-real-academia-de-san-quirce/",
   "ok": true,
   "ultimo": "2026-12-04T18:16:39.374Z"
+ },
+ "57f33ca376b869f5": {
+  "url": "https://www.abc.es/espana/castilla-leon/muere-mujer-choque-dos-turismo-carretera-n110-20261204214847-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:03.970Z"
+ },
+ "d7fbc3e6650f302a": {
+  "url": "http://segovia247.es/art/13924/muere-una-mujer-de-65-anos-y-cinco-personas-resultan-heridas-entre-ellas-tres-menores-en-un-choque-en-la-n-110-en-torrecaballeros",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:04.582Z"
+ },
+ "bf80b600ff851983": {
+  "url": "http://segovia247.es/art/13923/el-belen-municipal-ya-esta-en-la-alhondiga-mas-de-100-figuras-36-m²-y-una-catedral-de-leon-que-tardo-3-anos-en-hacerse",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:04.599Z"
+ },
+ "b551ae8374db3de9": {
+  "url": "http://segovia247.es/art/13922/segovia-tendra-por-fin-una-nueva-rpt-la-actual-es-de-2002-y-llevaba-24-anos-sin-actualizarse",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:04.665Z"
+ },
+ "5499271bff8f5c51": {
+  "url": "http://segovia247.es/art/13921/el-psoe-celebra-manana-su-comite-federal-para-nombrar-la-gestora",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:04.899Z"
+ },
+ "3f98cd1306add916": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/04/el-voluntariado-tecnologico-moviliza-a-681-profesionales-de-telefonica-en-castilla-y-leon/",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:04.988Z"
+ },
+ "bd099dbc9b29b2b2": {
+  "url": "https://www.diariodecastillayleon.es/segovia/261204/110573/tercera-muerte-en-las-carreteras-de-castilla-y-leon-fallece-una-mujer-tras-chocar-dos-coches-en-torrecaballeros-segovia.html",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:05.064Z"
+ },
+ "0f000c2ad196452b": {
+  "url": "https://www.elnortedecastilla.es/segovia/mira-enciende-segovia-20261204205810-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:05.192Z"
+ },
+ "277c76c5d64e6b03": {
+  "url": "https://www.eldiasegovia.es/noticia/z37206d75-8ec7-431c-8f0a4b318f7d3e92/202612/una-mujer-fallecida-y-5-heridos-en-un-accidente-en-la-n-110",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:05.385Z"
+ },
+ "de64d1d4dab474d7": {
+  "url": "https://eladelantado.com/deportes/2026/12/04/castilla-y-leon-llama-a-8-integrantes-del-cd-base/",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:05.512Z"
+ },
+ "c006a5e97c34dbab": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/04/recuperado-un-manuscrito-del-siglo-xvi-de-san-esteban-de-gormaz-soria/",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:05.542Z"
+ },
+ "030af6d9004a119f": {
+  "url": "https://segoviaudaz.es/fallece-una-mujer-y-otras-cinco-personas-resultan-heridas-en-un-accidente-en-torrecaballeros/",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:05.567Z"
+ },
+ "6247e90d6af5ac2e": {
+  "url": "https://eladelantado.com/segovia/2026/12/04/la-iluminacion-de-la-navidad-destaca-sobre-la-niebla-que-preside-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:05.909Z"
+ },
+ "5072949d3cadfc5c": {
+  "url": "https://eladelantado.com/segovia/2026/12/04/la-alhondiga-abre-al-publico-el-belen-municipal-con-mas-de-un-centenar-de-figuras/",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:05.994Z"
+ },
+ "db07b94178469e09": {
+  "url": "https://eladelantado.com/segovia/2026/12/04/el-psoe-gana-el-voto-cera-en-la-provincia/",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:06.061Z"
+ },
+ "894024288d1b9a2d": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/04/las-ayudas-del-pasaporte-de-vuelta-facilitan-el-regreso-de-300-personas-a-la-comunidad/",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:06.197Z"
+ },
+ "cd8c3d94cfd6616b": {
+  "url": "http://segovia247.es/art/13925/segovia-convoca-el-iv-concurso-de-decoracion-navidena-de-balcones-y-fachadas-con-premios-de-300-200-y-100-euros",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:06.366Z"
+ },
+ "9784e8f70621f0b4": {
+  "url": "http://segovia247.es/art/13926/segovia-celebra-el-dia-internacional-de-la-discapacidad-en-el-jardin-de-la-plaza-del-doctor-laguna",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:06.442Z"
+ },
+ "aab36c5fd36d46bb": {
+  "url": "https://www.eldiasegovia.es/noticia/z78c4a66d-3b66-4a1a-8bd81db3b096e603/202612/el-encendido-de-la-navidad-llena-el-azoguejo",
+  "ok": true,
+  "ultimo": "2026-12-05T01:14:06.446Z"
  }
 }
