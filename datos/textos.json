@@ -5789,8 +5789,8 @@
  "acfb02bdcd1c08a7": {
   "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/uccl-pide-sensatez-dialogo-nuevo-ejecutivo-nacional-abordar-problemas-campo_202612046b12a01fc7591c000725c37f.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-05T01:14:05.958Z",
+  "intentos": 3,
+  "ultimo": "2026-12-05T09:37:03.019Z",
   "motivo": "texto corto (89)"
  },
  "f3d7d8d6220d0a24": {
@@ -5967,5 +5967,52 @@
   "url": "https://www.eldiasegovia.es/noticia/z78c4a66d-3b66-4a1a-8bd81db3b096e603/202612/el-encendido-de-la-navidad-llena-el-azoguejo",
   "ok": true,
   "ultimo": "2026-12-05T01:14:06.446Z"
+ },
+ "018003db778b3861": {
+  "url": "https://www.elnortedecastilla.es/segovia/solo-veintidos-pueblos-segovia-nacen-personas-mueren-20261205095831-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-05T09:37:00.945Z"
+ },
+ "03f5b061cbb51207": {
+  "url": "https://eladelantado.com/segovia/2026/12/05/borrajeta-un-festival-de-comic-para-los-segovianos/",
+  "ok": true,
+  "ultimo": "2026-12-05T09:37:01.996Z"
+ },
+ "a8f83e7a24c15853": {
+  "url": "https://eladelantado.com/segovia/2026/12/05/leer-es-un-acto-personal-de-rebeldia-humana/",
+  "ok": true,
+  "ultimo": "2026-12-05T09:37:02.038Z"
+ },
+ "9ae85b6473f58de3": {
+  "url": "https://www.eldiasegovia.es/noticia/z5d852dd2-35b6-40ce-a1a64b268c757fba/202612/el-pq-cesara-temporalmente-su-actividad-a-partir-del-dia-13",
+  "ok": true,
+  "ultimo": "2026-12-05T09:37:02.198Z"
+ },
+ "53c2bc51b807f767": {
+  "url": "https://segoviaudaz.es/cuellar-afronta-una-indemnizacion-a-aquona-por-un-contrato-que-vencio-hace-trece-anos/",
+  "ok": true,
+  "ultimo": "2026-12-05T09:37:02.362Z"
+ },
+ "c63208e80dc2ac8f": {
+  "url": "https://eladelantado.com/suplementos/2026/12/05/bodas-2026/",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-05T09:37:02.459Z",
+  "motivo": "texto corto (103)"
+ },
+ "4e62d4a46d0eee1a": {
+  "url": "https://segoviaudaz.es/luces-de-navidad-en-segovia-2026-horarios-espectaculos-y-donde-verlos/",
+  "ok": true,
+  "ultimo": "2026-12-05T09:37:02.570Z"
+ },
+ "16cff26931699f36": {
+  "url": "https://eladelantado.com/segovia/2026/12/05/el-turismo-rural-segoviano-espera-rozar-el-90-de-ocupacion-durante-el-puente-de-diciembre/",
+  "ok": true,
+  "ultimo": "2026-12-05T09:37:02.588Z"
+ },
+ "e0d199eb66c166f8": {
+  "url": "https://segoviaudaz.es/agenda-navidena-de-los-pueblos-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-05T09:37:02.816Z"
  }
 }
