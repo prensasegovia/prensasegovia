@@ -5996,8 +5996,8 @@
  "c63208e80dc2ac8f": {
   "url": "https://eladelantado.com/suplementos/2026/12/05/bodas-2026/",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-05T18:52:58.827Z",
+  "intentos": 3,
+  "ultimo": "2026-12-06T01:06:49.657Z",
   "motivo": "texto corto (103)"
  },
  "4e62d4a46d0eee1a": {
@@ -6113,8 +6113,8 @@
  "dbf6421accb99dbe": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/castilla-leon-onda/castilla-leon-onda-04122026_202612046b1270be1cfa180007fe49bb.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-05T18:52:58.819Z",
+  "intentos": 2,
+  "ultimo": "2026-12-06T01:06:51.283Z",
   "motivo": "texto corto (89)"
  },
  "3eded48b212ccd8f": {
@@ -6125,15 +6125,15 @@
  "aa9ce3a70895f706": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/castilla-leon-onda/lugar-mancha-seguimos-huellas-navidad_202612046b12c911e230dd00070349cd.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-05T18:52:59.123Z",
+  "intentos": 2,
+  "ultimo": "2026-12-06T01:06:52.349Z",
   "motivo": "texto corto (89)"
  },
  "d0eacbba7b3d96d8": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/brujula-castilla-leon-04122026_202612046b1270e32a9e6000075be7bf.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-05T18:52:59.343Z",
+  "intentos": 2,
+  "ultimo": "2026-12-06T01:06:51.291Z",
   "motivo": "texto corto (89)"
  },
  "bddc19cf6c589372": {
@@ -6145,5 +6145,35 @@
   "url": "https://escuellar.es/la-programacion-de-navidad-se-abre-en-cuellar-con-la-apertura-de-el-camino-de-las-estrellas/",
   "ok": true,
   "ultimo": "2026-12-05T18:53:00.929Z"
+ },
+ "8f119391a8e64686": {
+  "url": "https://www.elnortedecastilla.es/segovia/pradena-reune-doce-productores-segovianos-xiv-feria-20261205202853-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-06T01:06:48.801Z"
+ },
+ "9e9438af1253ecbf": {
+  "url": "https://eladelantado.com/provincia/2026/12/05/un-menor-de-9-anos-trasladado-al-hospital-tras-una-intoxicacion-por-la-mala-combustion-de-una-estufa-en-el-espinar/",
+  "ok": true,
+  "ultimo": "2026-12-06T01:06:49.023Z"
+ },
+ "01ba59010853a1f2": {
+  "url": "https://eladelantado.com/segovia/2026/12/05/mas-de-19-000-segovianos-pueden-sufrir-una-enfermedad-rara/",
+  "ok": true,
+  "ultimo": "2026-12-06T01:06:49.314Z"
+ },
+ "82906ddc0f401a88": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/05/el-gobierno-autonomico-presenta-su-plan-de-eficiencia-que-preve-derogar-133-leyes-y-simplificar-burocracia/",
+  "ok": true,
+  "ultimo": "2026-12-06T01:06:49.329Z"
+ },
+ "5c761c6f34df8bef": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/05/un-nuevo-foco-de-lengua-azul-en-valladolid-eleva-a-4-las-provincias-afectadas-en-la-comunidad/",
+  "ok": true,
+  "ultimo": "2026-12-06T01:06:49.355Z"
+ },
+ "13605ca33ea8d8bf": {
+  "url": "https://segoviaudaz.es/esta-es-la-programacion-de-diciembre-de-la-casa-de-la-lectura/",
+  "ok": true,
+  "ultimo": "2026-12-06T01:06:51.525Z"
  }
 }
