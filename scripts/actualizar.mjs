@@ -177,7 +177,7 @@ const MEDIOS_OK_RE = /segovia|castilla|aemet|cuellar|nordeste|adelantado|norte d
 // Medios locales de otras provincias (Onda Cero Jaén, Tribuna de León, Ayuntamiento de ... Fuerteventura): fuera.
 // Ávila, Valladolid, Madrid y Soria se dejan pasar porque a veces cuentan cosas de pueblos de Segovia limítrofes.
 const OTRA_PROVINCIA = /alava|albacete|alicante|almeria|asturias|badajoz|baleares|barcelona|burgos|caceres|cadiz|cantabria|castellon|ciudad real|cordoba|coruna|cuenca|girona|granada|guadalajara|gipuzkoa|guipuzcoa|huelva|huesca|jaen|\bleon\b|lleida|rioja|lugo|malaga|murcia|navarra|ourense|palencia|las palmas|pontevedra|salamanca|tenerife|sevilla|tarragona|teruel|toledo|valencia|vizcaya|bizkaia|bilbao|zamora|zaragoza|fuerteventura|lanzarote|canarias|galicia|andalucia|cataluna|aragon|extremadura|ceuta|melilla|mallorca|ibiza|menorca|gijon|oviedo|vigo|elche|cartagena|jerez|marbella|puerto del rosario/;
-const MEDIOS_OK = { test: m => MEDIOS_OK_RE.test(m) && !NO_ESPANA.test(m) && !(OTRA_PROVINCIA.test(m) && !/segovia|castilla y leon|castilla-leon/.test(m)) };
+const MEDIOS_OK = { test: m => MEDIOS_OK_RE.test(m) && !NO_ESPANA.test(m) && !(/ayuntamiento|\bayto\b/.test(m) && !MENCIONA_SEGOVIA.test(m)) && !(OTRA_PROVINCIA.test(m) && !/segovia|castilla y leon|castilla-leon/.test(m)) };
 const GRUPOS_PUEBLOS = (() => {
   const nombres = MUNICIPIOS.map(m => m.includes(" ") || AMBIGUOS.has(m) ? `"${m}"` : m);
   const g = []; for (let i = 0; i < nombres.length; i += 12) g.push(`(${nombres.slice(i, i + 12).join(" OR ")}) Segovia`);
@@ -396,6 +396,8 @@ function fuerteEnTexto(k, t) {
   while ((m = re.exec(t))) { if (!DEBIL_TEXTO.test(m[0].trim())) return true; if (m[0] === "") re.lastIndex++; }
   return false;
 }
+// «Nombre Apellido, presidente de …» (con o sin punto): pie de una entrevista, no una noticia
+const ENTREVISTA_TIT = /^[A-ZÁÉÍÓÚÑ][a-záéíóúñü]+( [A-ZÁÉÍÓÚÑ][a-záéíóúñü]+){1,3}, (presidente|presidenta|secretari[oa]|concejal[a]?|director[a]?|portavoz|gerente|coordinador[a]?|responsable|vicepresident[ea]|teniente de alcalde|tesorer[oa]|fundador[a]?|propietari[oa]|fotograf[oa]|escritor[a]?|entrenador[a]?)\b[^.]*\.?$/;
 const RESULTADOS_PUEBLO = /\bconsulta (el|los|tu|su) (resultado|local de votacion|colegio electoral)|^resultados? en [a-z]|\bganador de las elecciones\b|^elecciones (generales|municipales|autonomicas|europeas)?\s*\d{4}\s*[-–:]\s*(congreso|senado)|\b(congreso|senado)\s*[-–]\s*municipio de\b|^resultados? (de las )?elecciones\b.{0,40}\ben (?!la provincia|segovia$)|\bresultados? (electorales )?(del?|en) (municipio|pueblo|localidad)\b|^(asi|como) (ha )?votado\b|^quien (ha )?ganado (las elecciones )?en\b|\bescrutinio\b.{0,30}\b(municipio|mesa)/;
 function clasifica(titulo, texto, municipio, soloTitulo = false) {
   // Las webs de ayuntamientos se juzgan solo por el titular (sus textos son avisos y bandos)
@@ -403,6 +405,15 @@ function clasifica(titulo, texto, municipio, soloTitulo = false) {
   const t = norm(titulo + " " + texto);
   const tt = norm(titulo);
   const UTILES = ["policial", "social", "medioambiente", "politica", "emergencias", "autoridades"];
+  // Entrevistas de radio: el titular es solo el nombre y el cargo del invitado («César Acebes, presidente de la UCCL.») o «Entrevista con…»
+  if (ENTREVISTA_TIT.test(String(titulo).trim()) || /^entrevista (con|a)\b/.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
+  // Simulacros (de incendio, de evacuación…): no son sucesos
+  if (/simulacro|\bsimulad[oa]\b/.test(tt) && !/herid|fallec|muere|detenid|real\b/.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
+  // Estadísticas de nacimientos y defunciones (dicen «mueren» pero no son sucesos)
+  if (/nacen mas|mas nacimientos|mueren mas .{0,30}que nacen|nacimientos (que|y) (defunciones|muertes)/.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
+  // Avisos, espectáculos y trámites de personal de los ayuntamientos
+  if (/^\W*(aviso|bando)\b|\bcorte de (agua|luz|suministro)\b/.test(tt) && !/herid|fallec|incendio|rotura grave|contamina|no apta/.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
+  if (/^\W*espectaculo\b|toma de posesion de (\w+ ){0,2}(empleados|funcionari\w*|trabajador\w*|auxiliar\w*|administrativ\w*)/.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
   // Resultados electorales de cada municipio (fichas de escrutinio pueblo a pueblo): se ven todos de golpe en las webs de resultados
   if (RESULTADOS_PUEBLO.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
   if (DEPORTE.test(tt) && !LIO_DEPORTIVO.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
@@ -561,7 +572,7 @@ const ELECTORAL_ACTO = /\b(pp|psoe|vox|iu|sumar|podemos|frente amplio|izquierda 
 const BIOGAS = /biog|biomet|digestion anaerobia/;
 const BIOGAS_NO = /\bcursos?\b|jornadas? tecnicas?|congreso|\bferia\b|\btaller/;
 // Convocatorias en la calle por el 25N, el 8M…: entran. Los programas de talleres, charlas o concursos, no
-const DIA_REIVINDICATIVO = /\b(25n|8m)\b|25 de noviembre|8 de marzo|1 de mayo|violencia (de genero|machista)|dia (internacional )?de la mujer/;
+const DIA_REIVINDICATIVO = /\b(25-?n|8-?m)\b|25 (de )?noviembre|8 (de )?marzo|1 de mayo|violencia (de genero|machista)|dia (internacional )?de la mujer/;
 const A_LA_CALLE = /concentra|manifesta|\bmarcha\b|movilizac|convoca|protesta|lectura (de|del) manifiesto|minutos? de silencio|cadena humana|✊/;
 const CALLE_NO = /taller|charla|curso|concurso|microrrelato|exposicion|programa de actividades|\bcine\b|teatro/;
 const convocaCalle = tt => DIA_REIVINDICATIVO.test(tt) && A_LA_CALLE.test(tt) && !CALLE_NO.test(tt);
@@ -577,6 +588,7 @@ const soloComoCarretera = (texto, muni) => {
   return via.test(t) && !new RegExp("\\b" + reEsc(norm(muni)) + "\\b").test(t.replace(via, " "));
 };
 const GESTION_MUNI = /imbornal|sumidero|limpieza (viaria|de (las )?calles|de imbornales)|plaga de (ratas|roedores|cucarachas|palomas)|desratiz|pavimen|asfaltad|\baceras?\b|\bbaches?\b|alumbrado|farolas|mobiliario urbano|papeleras|contenedores|jardineria|\bpoda\b|parques? infantil/;
+const OCIO_ENTRADILLA = /fiestas?\b|festival|\bgala\b|pregon|premio|galardon|concurso|\bpartido (de futbol|de liga|ante|contra)\b|intenso partido|racha|venc(e|iendo)|\bliga\b|temporada|\bclub\b|fotograf|exposicion|concierto|espectaculo|teatro|encuentro|\bforo\b|jornadas?\b|congreso (de|anual|nacional|internacional)\b|\bferia\b|celebra|aniversario|ruta\b|tesoros|mirada|navidad/;
 function relleno(n) {
   const tt = norm(n.titulo), c = n.categorias;
   if (BIOGAS.test(tt) && !BIOGAS_NO.test(tt)) return false;
@@ -630,6 +642,8 @@ function relleno(n) {
   // Gestión municipal ordinaria (limpieza, plagas, pavimento, alumbrado...): fuera aunque la oposición critique,
   // salvo vecinos movilizados, sucesos o detenidos
   if (n.municipio !== "General" && GESTION_MUNI.test(tt) && !/protesta|concentracion|manifest|firmas|vecin|incendio|herid|accidente|detenid|agresion|robo|vandal/.test(tt)) return true;
+  // Pueblos: si el tema solo salió de la entradilla y el titular es de ocio, premios, fiestas, deporte o eventos, no interesa
+  if (n.porTexto && !n.analisis?.cats?.length && OCIO_ENTRADILLA.test(tt)) return true;
   // Capital: el tema tiene que estar en el titular (o confirmado en el texto completo), no en palabras sueltas del resumen
   if (n.municipio === "Segovia" && n.porTexto && !n.analisis?.cats?.length) return true;
   // 1) Gestión municipal de la capital sin conflicto (contratos, ordenanzas, urbanismo...)

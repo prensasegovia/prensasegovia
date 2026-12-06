@@ -44,7 +44,9 @@ if (!soloCasos) {
 // Casos aprendidos
 const fichero = new URL("./casos.json", import.meta.url);
 if (existsSync(fichero)) {
-  const aprendidos = JSON.parse(readFileSync(fichero, "utf8"));
+  // Los casos con «hasta» (reglas de un periodo, como la campaña del 29N) dejan de comprobarse pasada esa fecha
+  const hoy = new Date().toISOString().slice(0, 10);
+  const aprendidos = JSON.parse(readFileSync(fichero, "utf8")).filter(c => !c.hasta || c.hasta >= hoy);
   const fallos = [];
   for (const c of aprendidos) {
     const o = evalua(c);

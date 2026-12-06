@@ -15,7 +15,8 @@
   "t": "Pablo Pérez y Juan José Sanz Vitorio han pedido el voto a los alcaldes de la zona de Fresno de Cantespino “para la decencia, para la honradez y para el cambio necesario en España”",
   "r": "",
   "f": "PP de Segovia",
-  "pueblo": "Fresno de Cantespino"
+  "pueblo": "Fresno de Cantespino",
+  "hasta": "2026-11-30"
  },
  {
   "fecha": "2026-11-20",
@@ -195,7 +196,8 @@
   "motivo": "Control: acto de un dirigente con bronca o vítores sí entra aunque hable de selfies",
   "t": "‘Ayusomanía', vítores, selfies y un abroncado ‘viva Sánchez'",
   "r": "",
-  "f": "El Día de Segovia"
+  "f": "El Día de Segovia",
+  "hasta": "2026-11-30"
  },
  {
   "fecha": "2026-11-22",
@@ -276,7 +278,8 @@
   "motivo": "Dirigente del PP de visita en Segovia, aunque hable de encuestas",
   "t": "Ester Muñoz (PP) sobre las encuestas: \"No hay nada ganado\"",
   "r": "\"A mí lo que me preocuparía es que el cambio no sea posible\", señala en una visita a Segovia la portavoz popular en el Congreso de los Diputados.",
-  "f": "El Día de Segovia"
+  "f": "El Día de Segovia",
+  "hasta": "2026-11-30"
  },
  {
   "fecha": "2026-11-22",
@@ -437,5 +440,173 @@
   "t": "Torrecaballeros, consulta el resultado de las elecciones Generales 2026 en España en Torrecaballeros",
   "r": "",
   "f": "El Español"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "si",
+  "motivo": "Suceso o queja vecinal: entra aunque el tema esté en la entradilla",
+  "t": "Un coche se empotra contra una vivienda en un pueblo de Segovia tras salirse de la carretera",
+  "r": "El vehículo ha recorrido unos cien metros por una tierra de cultivo antes de impactar contra el inmueble, sin que se hayan registrado heridos",
+  "f": "El Norte de Castilla"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Estadística demográfica: no es suceso",
+  "t": "Solo en veintidós pueblos de Segovia nacen más personas de las que mueren",
+  "r": "Los municipios del alfoz son los que concentran los crecimientos vegetativos en positivo por causas puramente naturales, sin recurrir a la inmigración",
+  "f": "El Norte de Castilla"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Ocio, premio, fiestas, deporte o evento con el tema solo en la entradilla",
+  "t": "El Racing Cuéllar rompe su mala racha venciendo en un intenso partido al Tierra Castellana",
+  "r": "El Racing Cuéllar rompió su racha negativa con una victoria de mérito ante Tierra Castellana. Partido intenso en el que no faltó la polémica.",
+  "f": "esCuéllar"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Aviso, acto o trámite municipal",
+  "t": "? AVISO – CORTE DE AGUA EN CALLE EL SOL",
+  "r": "El Ayuntamiento informa de que, debido a una avería en la red de abastecimiento de agua, se ha producido un corte del suministro en Calle El Sol. Los servicios municipales ...",
+  "f": "Ayuntamiento de Otero de Herreros"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Ocio, premio, fiestas, deporte o evento con el tema solo en la entradilla",
+  "t": "Fotógrafos profesionales, una mirada entrenada para cazar emociones",
+  "r": "La mirada del fotógrafo profesional permite rescatar del olvido los pequeños gestos, las miradas cómplices y las emociones compartidas durante una boda, convirtiendo cada imagen en un fragmento de la memoria",
+  "f": "El Adelantado"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Entrevista de radio (nombre y cargo): no es noticia",
+  "t": "César Acebes, presidente de la Unión de Campesinos de Segovia (UCCL).",
+  "r": "",
+  "f": "Cadena SER"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Entrevista de radio (nombre y cargo): no es noticia",
+  "t": "Raquel Gilsanz, concejal de Educación, explica la programación de Navidad de Cuéllar",
+  "r": "",
+  "f": "Cadena SER"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Entrevista de radio (nombre y cargo): no es noticia",
+  "t": "Entrevista con Angeles Roa y María Paloma Curros, secretaria y presidente de la Asociación en defensa del agua y del aire Cega de Muñoveros, sobre la marcha reivindicativa en contra del proyecto de planta de biogás",
+  "r": "",
+  "f": "Cadena SER"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Ocio, premio, fiestas, deporte o evento con el tema solo en la entradilla",
+  "t": "La peña taurina ‘La Capea’ de Carbonero el Mayor celebra con éxito su gala anual",
+  "r": "Los aficionados al mundo del toro se dieron cita el pasado fin de semana en el salón de actos del Ayuntamiento de Carbonero el Mayor para celebrar la XI gala de la peña taurina ‘La Capea’ de la localidad segoviana, una jornada que contó con una “gran acogida”.…",
+  "f": "El Adelantado"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Entrevista de radio (nombre y cargo): no es noticia",
+  "t": "Pablo Rincón, secretario general de Asaja Segovia.",
+  "r": "",
+  "f": "Cadena SER"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Ocio, premio, fiestas, deporte o evento con el tema solo en la entradilla",
+  "t": "Prehorquisa, premio a la Excelencia Empresarial de la Cámara",
+  "r": "Incusa, Zapatería Los Chicos, Policía Nacional, Guardia Civil y Ejército de Tierra serán los otros premiados.",
+  "f": "El Día de Segovia"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Ocio, premio, fiestas, deporte o evento con el tema solo en la entradilla",
+  "t": "Los vecinos de Fuentepiñel celebran las fiestas de San Nicolasillo",
+  "r": "Un año más, los vecinos de Fuentepiñel celebrarán las fiestas de San Nicolasillo en honor a su patrón, San Nicolás de Bari. Los actos se desarrollarán durante los próximos días 4, 5, 6 y 7 de diciembre y están organizados por el Ayuntamiento de la localidad…",
+  "f": "El Adelantado"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Entrevista de radio (nombre y cargo): no es noticia",
+  "t": "Marta Pascual, presidenta de la asociación TDAH Segovia.",
+  "r": "",
+  "f": "Cadena SER"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Aviso, acto o trámite municipal",
+  "t": "ESPECTÁCULO NARRADO DE LA REINA DE LAS NIEVES",
+  "r": "LA REINA DE LAS NIEVES Y TALLER DE CARIOCAS",
+  "f": "Ayuntamiento de Navas de Riofrío"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Aviso, acto o trámite municipal",
+  "t": "Toma de posesión de dos empleados en el Ayuntamiento",
+  "r": "",
+  "f": "El Día de Segovia"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "si",
+  "motivo": "Suceso o queja vecinal: entra aunque el tema esté en la entradilla",
+  "t": "El Ayuntamiento de Bernuy de Porreros abre una investigación en la escuela infantil municipal",
+  "r": "El Ayuntamiento de Bernuy de Porreros ha abierto una investigación en la escuela infantil municipal después de que doce familias presentaran un escrito el lunes en el que denuncian presuntas agresiones verbales, físicas, insultos, gritos, zarandeos y tratos…",
+  "f": "El Adelantado"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Ocio, premio, fiestas, deporte o evento con el tema solo en la entradilla",
+  "t": "La Diputación celebra el Encuentro Provincial de Economía",
+  "r": "El encuentro da continuidad a las jornadas Sostejible de 2024 y 2025 e incluye la entrega de los reconocimientos ‘Compromiso Enreda en Verde - RSE’ a empresas adheridas al Protocolo Provincial de Sostenibilidad",
+  "f": "El Día de Segovia"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Simulacro",
+  "t": "Un incendio simulado pone a prueba a los bomberos de Segovia",
+  "r": "El simulacro, desarrollado en el edificio del Servicio Territorial de Sanidad, recreó un fuego en un cuadro eléctrico, el confinamiento de los trabajadores y el rescate de un herido",
+  "f": "Cadena SER"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Campaña institucional del 25N",
+  "t": "25 Noviembre DÍA INTERNACIONAL DE LA ELIMINACIÓN DE LA VIOLENCIA CONTRA LAS MUJERES",
+  "r": "? 25N | OTERO DE HERREROS CONTRA LA VIOLENCIA DE GÉNERO ? Hoy alzamos la voz por todas las mujeres que sufren violencia, por quienes han conseguido salir de ella ...",
+  "f": "Ayuntamiento de Otero de Herreros"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "no",
+  "motivo": "Campaña institucional del 25N",
+  "t": "El 25-N mira en Segovia a los pueblos y a las redes sociales",
+  "r": "La Diputación incide en la violencia oculta en el medio rural y el Ayuntamiento se centra en los mensajes que comparten los jóvenes",
+  "f": "El Día de Segovia"
+ },
+ {
+  "fecha": "2026-12-06",
+  "espera": "si",
+  "motivo": "Suceso o queja vecinal: entra aunque el tema esté en la entradilla",
+  "t": "Los vecinos de Nava piden más frecuencias de autobús",
+  "r": "El Ayuntamiento recoge firmas para pedir un servicio a Linecar que llegue a Segovia antes de las 8.00 y otro de regreso a partir de las 15.00 horas",
+  "f": "El Día de Segovia"
  }
 ]
