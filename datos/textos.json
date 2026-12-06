@@ -6113,8 +6113,8 @@
  "dbf6421accb99dbe": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/castilla-leon-onda/castilla-leon-onda-04122026_202612046b1270be1cfa180007fe49bb.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-06T01:06:51.283Z",
+  "intentos": 3,
+  "ultimo": "2026-12-06T09:16:55.855Z",
   "motivo": "texto corto (89)"
  },
  "3eded48b212ccd8f": {
@@ -6125,15 +6125,15 @@
  "aa9ce3a70895f706": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/castilla-leon-onda/lugar-mancha-seguimos-huellas-navidad_202612046b12c911e230dd00070349cd.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-06T01:06:52.349Z",
+  "intentos": 3,
+  "ultimo": "2026-12-06T09:16:55.934Z",
   "motivo": "texto corto (89)"
  },
  "d0eacbba7b3d96d8": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/brujula-castilla-leon-04122026_202612046b1270e32a9e6000075be7bf.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-06T01:06:51.291Z",
+  "intentos": 3,
+  "ultimo": "2026-12-06T09:16:55.892Z",
   "motivo": "texto corto (89)"
  },
  "bddc19cf6c589372": {
@@ -6175,5 +6175,115 @@
   "url": "https://segoviaudaz.es/esta-es-la-programacion-de-diciembre-de-la-casa-de-la-lectura/",
   "ok": true,
   "ultimo": "2026-12-06T01:06:51.525Z"
+ },
+ "d11ee7e6681eef67": {
+  "url": "https://www.cope.es/emisoras/castilla-y-leon/segovia-provincia/segovia/noticias/dulce-tentacion-vuelve-ano-escaparate-dulces-artesanos-21-conventos-castilla-leon-20261206_3488621.html",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:53.371Z"
+ },
+ "de99cc4ad136bd01": {
+  "url": "https://www.elnortedecastilla.es/segovia/embestida-gripe-infantil-irrumpe-ninos-vacunados-anos-20261206081423-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:53.602Z"
+ },
+ "d3b61799370a2e01": {
+  "url": "https://www.elnortedecastilla.es/segovia/segovia-apura-iniciar-obras-puerta-luna-estudia-20261206081308-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:53.645Z"
+ },
+ "3086484d4aff64da": {
+  "url": "https://www.elnortedecastilla.es/segovia/cantalejo-eleva-presupuesto-millones-euros-reserva-624000-20261206081140-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:53.682Z"
+ },
+ "51c0f5b7fec38610": {
+  "url": "https://www.elnortedecastilla.es/segovia/puedo-dejar-hijo-negocio-instalaciones-20261206081043-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:53.724Z"
+ },
+ "567abed5319495c1": {
+  "url": "https://www.elnortedecastilla.es/segovia/pueblo-segovia-recauda-subvenciones-construir-poligono-tras-20261206080947-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:53.853Z"
+ },
+ "de87eb18f05f152a": {
+  "url": "https://segoviaudaz.es/cada-habitante-de-castilla-y-leon-genera-mas-de-un-kilo-de-basura-al-dia/",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:54.328Z"
+ },
+ "7f24aaf767659553": {
+  "url": "https://eladelantado.com/segovia/2026/12/06/el-marques-de-lozoya-grande-de-espana-y-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:54.381Z"
+ },
+ "deb212e9c0cd30c3": {
+  "url": "https://segoviaudaz.es/planes-para-combatir-el-frio-sin-salir-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:54.409Z"
+ },
+ "4f2e039c22e7e412": {
+  "url": "https://segoviaudaz.es/recuperar-casas-pueblos-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:54.431Z"
+ },
+ "8204a0d26bc01acb": {
+  "url": "https://segoviaudaz.es/tesoros-para-descubrir-en-cada-comarca-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:54.587Z"
+ },
+ "333b2de9b411b7ec": {
+  "url": "https://segoviaudaz.es/siete-claves-para-evitar-problemas-si-la-suerte-llama/",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:54.607Z"
+ },
+ "974ab0a30abfccd4": {
+  "url": "https://eladelantado.com/segovia/2026/12/06/hospital-de-dia-de-segovia-la-joya-de-la-geriatria-de-castilla-y-leon/",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:54.965Z"
+ },
+ "360e10e7d41de8f0": {
+  "url": "https://eladelantado.com/segovia/2026/12/06/atencion-individualizada-para-volver-a-casa-recuperado/",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:55.004Z"
+ },
+ "7195005d5a7424d2": {
+  "url": "https://eladelantado.com/segovia/2026/12/06/allen-ginsberg-cien-anos-del-aullido-que-sacudio-al-pop/",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:55.098Z"
+ },
+ "e6a43611de657a03": {
+  "url": "https://eladelantado.com/suplementos/2026/12/06/trabajo-en-equipo-exito-seguro/",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:55.113Z"
+ },
+ "190d868818a214cb": {
+  "url": "https://eladelantado.com/segovia/2026/12/06/la-villa-de-coca-el-imponente-castillo-del-s-xv-ii/",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:55.267Z"
+ },
+ "3de9e40e5f444f70": {
+  "url": "https://eladelantado.com/segovia/2026/12/06/las-sinuosas-hoces-que-acompanan-al-rio-duraton-ii/",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:55.277Z"
+ },
+ "0900b84d1ac92f3a": {
+  "url": "https://eladelantado.com/segovia/2026/12/06/dominica-contreras-vuelve-a-la-carga-con-el-acueducto/",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:55.418Z"
+ },
+ "9f88cd348b07f7e2": {
+  "url": "https://eladelantado.com/segovia/2026/12/06/las-cenas-de-empresa-adelantan-sus-reservas-y-agotan-fechas-en-algunos-restaurantes-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:55.433Z"
+ },
+ "1da03a6d01a94c92": {
+  "url": "https://eladelantado.com/segovia/2026/12/06/enrique-del-barrio-queria-mostrar-esa-otra-segovia-que-muchas-veces-pasa-desapercibida/",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:55.571Z"
+ },
+ "57e4804bffa788ed": {
+  "url": "https://www.eldiasegovia.es/noticia/zf4b29bf7-f2af-420a-bef1dcf224a640d2/202612/intoxicado-un-nino-9-anos-en-el-espinar-por-una-estufa",
+  "ok": true,
+  "ultimo": "2026-12-06T09:16:56.466Z"
  }
 }
