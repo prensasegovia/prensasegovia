@@ -6464,8 +6464,8 @@
  "69139c2497c88824": {
   "url": "https://www.eldiasegovia.es/noticia/z5549f03b-e012-491f-9c819be0f391de18/202612/la-catedral-inaugura-su-arbol-de-navidad-de-12-metros",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-08T08:28:16.545Z",
+  "intentos": 3,
+  "ultimo": "2026-12-08T20:44:22.936Z",
   "motivo": "texto corto (0)"
  },
  "7f1bb6570aed600a": {
@@ -6552,5 +6552,180 @@
   "url": "https://eladelantado.com/provincia/2026/12/08/la-gaceria-de-codigo-secreto-de-los-briqueros-a-patrimonio-protegido/",
   "ok": true,
   "ultimo": "2026-12-08T08:28:15.740Z"
+ },
+ "b7aad1b3208da674": {
+  "url": "https://www.elnortedecastilla.es/segovia/vuelta-casa-tras-puente-diciembre-atasca-peaje-20261208184409-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:18.155Z"
+ },
+ "f95d4efe2a16e79d": {
+  "url": "https://www.eldiasegovia.es/noticia/z26973c98-27cc-4bf3-b3f3591aa78bec96/202612/un-fallecido-y-19-heridos-en-las-carreteras-durante-el-puente",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:19.413Z"
+ },
+ "287ca8c4731fa23b": {
+  "url": "https://www.eldiasegovia.es/noticia/z8bfdd215-c397-4ce6-847135fcd5872488/202612/segovia-se-llena-en-el-ultimo-puente-del-ano",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:19.484Z"
+ },
+ "cc05559eae9e394b": {
+  "url": "https://segoviaudaz.es/las-personas-con-movilidad-reducida-podran-hacer-senderismo-en-la-sierra-de-guadarrama/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:19.523Z"
+ },
+ "9cfecdc668ff7724": {
+  "url": "https://eladelantado.com/provincia/2026/12/08/incidencias-en-la-n-6-y-la-ap-6-con-el-regreso-del-puente/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:19.533Z"
+ },
+ "de150c8146e0b7b7": {
+  "url": "https://eladelantado.com/provincia/2026/12/08/un-belen-inspirado-en-la-arquitectura-castellana-en-cantimpalos/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:19.622Z"
+ },
+ "649bdf65701fb310": {
+  "url": "https://eladelantado.com/provincia/2026/12/08/procesion-en-honor-de-la-inmaculada-concepcion-en-el-valle-del-tabladillo/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:19.674Z"
+ },
+ "cee2650283b35355": {
+  "url": "https://eladelantado.com/provincia/2026/12/08/la-chisquereta-marca-las-fiestas-de-la-purisima-en-fuentiduena/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:19.929Z"
+ },
+ "9809c01f5095ee0e": {
+  "url": "https://eladelantado.com/segovia/2026/12/08/alumnos-del-ies-maria-moliner-en-el-concurso-nacional-de-jovenes-instaladores/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:20.080Z"
+ },
+ "1223bbdc6f5f5838": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/08/sube-la-presion-fiscal-de-los-municipios-hasta-694-euros-por-ciudadano/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:20.228Z"
+ },
+ "27063c76e784d394": {
+  "url": "https://eladelantado.com/segovia/2026/12/08/segovia-cumple-664-anos-honrando-a-la-inmaculada-concepcion/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:20.370Z"
+ },
+ "52b4430199f46f4b": {
+  "url": "https://eladelantado.com/segovia/2026/12/08/la-alhondiga-reune-38-fotografias-sobre-las-diferentes-formas-de-mirar-el-mundo/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:20.529Z"
+ },
+ "989e3783928fab4a": {
+  "url": "https://www.tribunasegovia.com/noticias/469692/asi-se-ha-encendido-la-navidad-en-el-enlosado-de-la-catedral-de-segovia",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:20.689Z"
+ },
+ "0d739dbc21a803fe": {
+  "url": "https://eladelantado.com/provincia/2026/12/08/caritas-une-culturas-a-traves-de-la-gastronomia-en-el-espinar/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:20.888Z"
+ },
+ "e2de9d97f28ed824": {
+  "url": "https://eladelantado.com/provincia/2026/12/08/el-ayuntamiento-de-cuellar-aprueba-mas-de-11-millones-para-los-presupuestos-de-2027/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:20.938Z"
+ },
+ "f0082cf5a4da9618": {
+  "url": "https://eladelantado.com/segovia/2026/12/08/segovia-suma-mas-de-62-500-vacunados-de-gripe-y-covid/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:20.988Z"
+ },
+ "abf1f32943d3176e": {
+  "url": "https://www.elnortedecastilla.es/segovia/subtitulos-netflix-recorrer-mundo-bicicleta-20261208134705-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:21.081Z"
+ },
+ "2eea8105f6368097": {
+  "url": "https://eladelantado.com/provincia/2026/12/08/la-sierra-de-guadarrama-mejora-su-accesibilidad-con-nuevas-medidas/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:21.089Z"
+ },
+ "d734644ee51bd6f5": {
+  "url": "https://www.elnortedecastilla.es/segovia/ayuntamiento-segovia-analizara-funciones-responsabilidades-puestos-trabajo-20261208132153-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:21.159Z"
+ },
+ "facb8a21d12d19c3": {
+  "url": "https://www.elnortedecastilla.es/segovia/catedral-segovia-vuelve-lucir-arbol-navidad-doce-20261208125759-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:21.193Z"
+ },
+ "04f63b73ba38653e": {
+  "url": "https://www.tribunasegovia.com/noticias/469688/una-silla-de-una-rueda-permitira-a-personas-con-movilidad-reducida-recorrer-los-senderos-de-guadarrama",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:21.261Z"
+ },
+ "84cca66efd3aef4f": {
+  "url": "https://www.elnortedecastilla.es/segovia/sierra-guadarrama-abre-senderismo-personas-movilidad-reducida-20261208123225-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:21.277Z"
+ },
+ "85efd0971c802490": {
+  "url": "https://eladelantado.com/segovia/2026/12/08/segovia-se-enfrenta-al-reto-de-encontrar-vivienda-asequible/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:21.729Z"
+ },
+ "f026d6f06ce43ced": {
+  "url": "https://eladelantado.com/segovia/2026/12/08/las-matanzas-del-cerdo-salen-de-los-patios-de-las-casas-para-tomar-las-plazas-de-los-pueblos/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:21.772Z"
+ },
+ "f6d465475c435899": {
+  "url": "https://segoviaudaz.es/los-pueblos-de-segovia-rozan-el-lleno-en-un-puente-que-consolida-el-auge-del-turismo-rural/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:21.935Z"
+ },
+ "c2610f5f4184232d": {
+  "url": "https://www.elnortedecastilla.es/segovia/teatrero-kamikaze-20261208095533-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:21.951Z"
+ },
+ "6f0ed586634b37db": {
+  "url": "https://www.elnortedecastilla.es/segovia/espinar-bienvenida-navidad-tradicional-mercadillo-20261208095314-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:22.104Z"
+ },
+ "05c305afca12d8a4": {
+  "url": "https://www.elnortedecastilla.es/segovia/sepulveda-estrena-iluminacion-navidena-elaborada-colaboracion-vecinos-20261208095233-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:22.124Z"
+ },
+ "afca1a15df9373d0": {
+  "url": "https://www.elnortedecastilla.es/segovia/sego-solo-ganando-diez-visitas-canarias-20261208095611-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:22.144Z"
+ },
+ "826d5338bda63459": {
+  "url": "https://www.elnortedecastilla.es/segovia/solo-cuatro-veinte-nombres-populares-bebes-1996-20261208095136-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:22.300Z"
+ },
+ "e024dc52a35ff340": {
+  "url": "https://www.elnortedecastilla.es/segovia/industriales-cerro-ven-verde-proyecto-transformar-poligono-20261208095045-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:22.317Z"
+ },
+ "4e5a7b308674f218": {
+  "url": "https://segoviaudaz.es/la-gasolina-baja-42-centimos-en-segovia-en-una-semana-la-mas-barata-a-1339-e/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:22.754Z"
+ },
+ "a0bf110d0d220e61": {
+  "url": "https://segoviaudaz.es/el-frio-coloca-a-un-pueblo-de-segovia-entre-los-lugares-mas-helados-de-espana/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:23.058Z"
+ },
+ "363c163ddf15f870": {
+  "url": "http://segovia247.es/art/13931/los-bomberos-de-la-diputacion-de-segovia-realizan-un-simulacro-de-incendio-en-el-colegio-cardenal-cisneros-de-boceguillas",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:23.065Z"
+ },
+ "eb4a5714d8902258": {
+  "url": "https://segoviaudaz.es/uno-de-los-rincones-mas-elegantes-de-la-navidad-en-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-08T20:44:23.314Z"
  }
 }
