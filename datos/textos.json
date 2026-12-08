@@ -6464,8 +6464,8 @@
  "69139c2497c88824": {
   "url": "https://www.eldiasegovia.es/noticia/z5549f03b-e012-491f-9c819be0f391de18/202612/la-catedral-inaugura-su-arbol-de-navidad-de-12-metros",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-07T23:10:23.498Z",
+  "intentos": 2,
+  "ultimo": "2026-12-08T08:28:16.545Z",
   "motivo": "texto corto (0)"
  },
  "7f1bb6570aed600a": {
@@ -6547,5 +6547,10 @@
   "url": "https://escuellar.es/el-nuevo-centro-de-salud-de-cuellar-ya-muestra-su-estructura-completa/",
   "ok": true,
   "ultimo": "2026-12-07T23:10:26.615Z"
+ },
+ "d2e5ceb247b783c6": {
+  "url": "https://eladelantado.com/provincia/2026/12/08/la-gaceria-de-codigo-secreto-de-los-briqueros-a-patrimonio-protegido/",
+  "ok": true,
+  "ultimo": "2026-12-08T08:28:15.740Z"
  }
 }
