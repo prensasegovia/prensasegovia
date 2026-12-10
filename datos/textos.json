@@ -6916,8 +6916,8 @@
  "65fab2707c137565": {
   "url": "https://www.eldiasegovia.es/noticia/zaab1ed2c-49dd-4333-9afa58173effc391/202612/telon-negro-suma-nuevos-premios-en-alava",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-09T21:32:41.396Z",
+  "intentos": 2,
+  "ultimo": "2026-12-10T09:55:48.837Z",
   "motivo": "texto corto (0)"
  },
  "20bb15f091833d29": {
@@ -6988,8 +6988,8 @@
  "44d90197f97e1cb5": {
   "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/centro-segoviano-madrid-cierra-gran-2026-celebracion-dia-15-dia-socio_202612096b19460d1cfa180007fe53a8.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-09T21:32:43.434Z",
+  "intentos": 2,
+  "ultimo": "2026-12-10T09:55:48.546Z",
   "motivo": "texto corto (89)"
  },
  "9880c2c349121b23": {
@@ -7096,5 +7096,181 @@
   "url": "https://www.eldiasegovia.es/noticia/zf0b3bc96-2594-4b68-ab6bec7084b30264/202612/el-comercio-confia-en-navidad-para-salvar-un-ano-de-inflacion",
   "ok": true,
   "ultimo": "2026-12-09T21:32:47.448Z"
+ },
+ "3ff7a1d6ed8e54e7": {
+  "url": "https://www.elnortedecastilla.es/segovia/pueblo-segovia-proyecta-convertir-dos-antiguas-naves-20261210085226-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:43.656Z"
+ },
+ "04d767954f24311d": {
+  "url": "https://eladelantado.com/provincia/2026/12/10/un-milano-real-muere-ahogado-en-un-abrevadero-de-el-espinar/",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:44.294Z"
+ },
+ "dfc7eb294609d741": {
+  "url": "https://segoviaudaz.es/atropello-a-un-hombre-y-a-un-nino-de-cinco-anos-frente-a-un-colegio-de-la-granja/",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:45.171Z"
+ },
+ "1a4b161d50c3a1fb": {
+  "url": "https://www.eldiasegovia.es/noticia/zcc7c69bb-737c-4f07-be316abc461651d9/202612/se-por-la-guardia-civil-que-no-se-han-presentado-pruebas",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:45.278Z"
+ },
+ "4700c602c7d899cb": {
+  "url": "https://www.eldiasegovia.es/noticia/z4b4b78b5-eccd-4a5e-b2ea643b6202cb10/202612/atropello-de-un-adulto-y-un-menor-de-5-anos-en-la-granja",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:45.285Z"
+ },
+ "1d995e101462e10f": {
+  "url": "https://www.eldiasegovia.es/noticia/z17bf2beb-45aa-4b05-a35a8e605df56187/202612/cuando-sito-minanco-vivio-en-hontanares-de-eresma",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:45.306Z"
+ },
+ "849140ea48e11a96": {
+  "url": "https://www.eldiasegovia.es/noticia/z527c3f47-6bf3-4a46-852416b1b54fc60f/202612/dos-empresas-proyectan-construir-un-centro-de-datos-en-abades",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:45.498Z"
+ },
+ "4260bb8af7a56074": {
+  "url": "https://eladelantado.com/segovia/2026/12/10/eurocaja-rural-celebra-la-navidad-con-los-medios-de-comunicacion-2/",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:45.738Z"
+ },
+ "d2ee7818ed71a00d": {
+  "url": "https://www.elnortedecastilla.es/segovia/puente-llena-hoteles-restaurantes-segovia-evidencia-falta-20261210090206-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:45.762Z"
+ },
+ "f989aad98a41ec02": {
+  "url": "https://www.elnortedecastilla.es/segovia/psoe-cifra-euros-aumento-presion-fiscal-habitante-20261210085702-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:45.889Z"
+ },
+ "c43e4264292fc897": {
+  "url": "https://www.elnortedecastilla.es/segovia/concluye-construccion-estructura-futuro-centro-salud-cuellar-20261210085530-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:45.907Z"
+ },
+ "016d02d085608858": {
+  "url": "https://www.elnortedecastilla.es/segovia/pueblo-segovia-dispone-cinco-viviendas-protegidas-62000-20261210085305-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:46.032Z"
+ },
+ "e4135deaebc4867d": {
+  "url": "https://www.elnortedecastilla.es/segovia/junta-estudia-proteger-yacimiento-encontrado-fosiles-jirafas-20261210085145-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:46.060Z"
+ },
+ "25b5bb2b8166e720": {
+  "url": "https://www.elnortedecastilla.es/segovia/decimos-navidenos-funcionan-souvenir-segovia-20261210085105-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:46.094Z"
+ },
+ "5ae9e531ea14789c": {
+  "url": "https://segoviaudaz.es/el-historico-episodio-de-isabel-la-catolica-que-segovia-conmemorara-este-fin-de-semana/",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:46.156Z"
+ },
+ "4205a5cbb343b8fe": {
+  "url": "https://www.tribunasegovia.com/noticias/469846/la-historia-detras-del-hacha-encontrada-en-el-dolmen-de-santa-ines",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:46.166Z"
+ },
+ "c068463db2eaec90": {
+  "url": "https://eladelantado.com/provincia/2026/12/10/la-asociacion-avanto-de-santa-maria-aborda-el-desarrollo-del-espectaculo-en-sus-conferencias-taurinas/",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:46.174Z"
+ },
+ "839b32b0a264931b": {
+  "url": "https://segoviaudaz.es/11-600-euros-destinados-a-apadefim-para-impulsar-la-inclusion-laboral-en-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:46.467Z"
+ },
+ "740244003dba7512": {
+  "url": "https://eladelantado.com/segovia/2026/12/10/la-universidad-de-valladolid-reconoce-la-excelencia-academica-de-sus-estudiantes/",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:46.557Z"
+ },
+ "f45b6336e951fe87": {
+  "url": "https://segoviadirecto.com/art/56701/segoviaempleocom-reune-nuevas-oportunidades-laborales-en-segovia-y-provincia-en-plena-campana-navidena",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:47.020Z"
+ },
+ "953196b4c5e66a08": {
+  "url": "https://segoviadirecto.com/art/56700/segovia-educa-en-verde-ofrece-talleres-navidenos-gratuitos-para-acercar-la-ciencia-y-la-naturaleza-a-los-mas-pequenos",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:47.080Z"
+ },
+ "2ba63acf96c24b23": {
+  "url": "https://segoviadirecto.com/art/56698/segovia-incorpora-a-blue-un-perro-policia-especializado-en-la-deteccion-de-drogas",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:47.116Z"
+ },
+ "0aef809cb8d2ecbb": {
+  "url": "https://segoviadirecto.com/art/56697/la-policia-nacional-desmantela-un-importante-punto-de-venta-de-droga-en-segovia",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:47.298Z"
+ },
+ "5e3c5be201e76f22": {
+  "url": "https://segoviadirecto.com/art/56696/papa-noel-volvera-a-tener-su-casa-junto-al-acueducto-de-segovia-del-19-al-22-de-diciembre",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:47.363Z"
+ },
+ "247a4dbccd613509": {
+  "url": "https://segoviadirecto.com/art/56695/el-psoe-pide-explicaciones-a-la-junta-por-las-presuntas-irregularidades-en-las-oposiciones-a-policia-local",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:47.373Z"
+ },
+ "9dda9bc1c0857e5c": {
+  "url": "https://eladelantado.com/segovia/2026/12/09/eurocaja-rural-celebra-la-navidad-con-los-medios-de-comunicacion/",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:47.725Z"
+ },
+ "58ff1b8b4cc58752": {
+  "url": "https://segoviaudaz.es/cuatro-dias-para-conocer-a-papa-noel-en-segovia-esta-navidad/",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:47.866Z"
+ },
+ "f882018d144a9724": {
+  "url": "https://www.eldiasegovia.es/noticia/zc593bf97-068a-4886-a2f9807d8f49ea61/202612/el-edificio-cide-sera-cuartel-provisional-de-los-municipales",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:48.110Z"
+ },
+ "476a11e877c39e10": {
+  "url": "https://www.eldiasegovia.es/noticia/z8181749c-53e0-4786-af654c7657bb6b85/202612/ferraro-defiende-15-anos-de-actividad-del-palacio-quintanar",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:48.110Z"
+ },
+ "540e04f4a8e2f807": {
+  "url": "https://www.eldiasegovia.es/noticia/zf35b25b9-5522-4e9f-a727c77c1ceb9975/202612/de-paul-mc-cartney-a-agapito-marazuela",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:48.516Z"
+ },
+ "a9fd42cfc6977d97": {
+  "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/brujula-castilla-leon-marta-martin-especial-urcacyl-cooperativa-padre-florez-villadiego_202612096b199ef7e230dd000703542f.html",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-10T09:55:48.536Z",
+  "motivo": "texto corto (89)"
+ },
+ "9cdb417b5772372a": {
+  "url": "https://www.eldiasegovia.es/noticia/z961f4105-e5a6-44f4-ab58be015efe67d7/202612/la-lastrilla-techara-la-pista-polideportiva",
+  "ok": true,
+  "ultimo": "2026-12-10T09:55:48.591Z"
+ },
+ "b5862c9d98d2e173": {
+  "url": "https://escuellar.es/papillons-acerca-a-cuellar-la-represion-de-las-mujeres-republicanas-en-las-carceles-franquistas/",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-10T09:55:53.922Z",
+  "motivo": "fetch failed"
+ },
+ "cbdf147d5b0f0ee7": {
+  "url": "https://escuellar.es/viloria-arranca-motores-por-una-buena-causa-con-su-ix-cabalgata-motera-solidaria/",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-10T09:55:56.421Z",
+  "motivo": "fetch failed"
  }
 }
