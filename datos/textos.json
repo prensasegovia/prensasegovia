@@ -7656,10 +7656,8 @@
  },
  "877d2f7041e89c88": {
   "url": "https://www.elnortedecastilla.es/segovia/herida-mujer-tras-colision-dos-coches-paseo-20261211131359-nt.html",
-  "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-11T21:15:06.362Z",
-  "motivo": "HTTP 403"
+  "ok": true,
+  "ultimo": "2026-12-12T11:21:56.525Z"
  },
  "8acfd6963f2424bf": {
   "url": "https://www.elnortedecastilla.es/segovia/policia-local-investiga-intencionados-dos-incendios-contenedores-20261211131454-nt.html",
@@ -7889,16 +7887,14 @@
  "f00b4a8de4f3b8bd": {
   "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/fes-culmina-actos-50-aniversario-reconocimiento-entidades-que-han-acompanado-1976_202612116b1bcfc57b5b8f00074c12c2.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-11T21:15:11.071Z",
+  "intentos": 2,
+  "ultimo": "2026-12-12T11:21:58.209Z",
   "motivo": "texto corto (89)"
  },
  "87570011a318820f": {
   "url": "https://ppsegovia.com/el-grupo-popular-lamenta-la-insoportable-tactica-de-mentiras-del-grupo-socialista/",
-  "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-11T21:15:11.962Z",
-  "motivo": "texto corto (0)"
+  "ok": true,
+  "ultimo": "2026-12-12T11:22:00.410Z"
  },
  "a41b1045c6fce459": {
   "url": "https://segoviaudaz.es/la-granja-y-valsain-preparan-un-fin-de-semana-de-naturaleza-musica-y-actividades-navidenas/",
@@ -7998,8 +7994,8 @@
  "9a2ac38579a2d092": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/brujula-castilla-leon-raul-rodriguez-especial-autoescuelas_202612106b1aef517b5b8f00074c10ff.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-11T21:15:16.169Z",
+  "intentos": 2,
+  "ultimo": "2026-12-12T11:21:58.718Z",
   "motivo": "texto corto (89)"
  },
  "2f102218c2caa7e3": {
@@ -8009,23 +8005,77 @@
  },
  "cbe090f68e990b55": {
   "url": "https://www.psoesegovia.es/el-psoe-exige-a-mazarias-un-plan-urgente-frente-a-la-plaga-de-roedores-del-cuartel-de-la-policia-local/",
-  "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-11T21:15:19.751Z",
-  "motivo": "fetch failed"
+  "ok": true,
+  "ultimo": "2026-12-12T11:21:58.283Z"
  },
  "c617c40d5379fb2f": {
   "url": "https://www.elnordestedesegovia.es/desarrollo-rural/22-iniciativas-institucionales/1839-alimentos-de-segovia-sobres-de-experiencias-en-el-nordeste",
-  "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-11T21:15:19.751Z",
-  "motivo": "fetch failed"
+  "ok": true,
+  "ultimo": "2026-12-12T11:21:58.836Z"
  },
  "3d49bc78d37153a0": {
   "url": "https://escuellar.es/el-patronato-del-archivo-ducal-hace-balance-de-sus-actividades-y-programa-las-de-2027/",
-  "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-11T21:15:23.751Z",
-  "motivo": "fetch failed"
+  "ok": true,
+  "ultimo": "2026-12-12T11:22:01.411Z"
+ },
+ "93ed96094db72d51": {
+  "url": "https://www.elnortedecastilla.es/segovia/triste-poco-respeto-cultura-muestran-determinados-personajes-20261212075825-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-12T11:21:56.384Z"
+ },
+ "f32356a812ac03f7": {
+  "url": "https://www.elnortedecastilla.es/segovia/psoe-exige-plazos-presupuesto-traslado-policia-local-20261212093444-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-12T11:21:56.576Z"
+ },
+ "40dae5319b0fb814": {
+  "url": "https://www.elnortedecastilla.es/segovia/navidad-traves-ojos-artesano-20261211091739-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-12T11:21:56.577Z"
+ },
+ "8ec6f477e99371c4": {
+  "url": "https://www.cope.es/emisoras/castilla-y-leon/zamora-provincia/zamora/deportes-cope-zamora/noticias/agenda-polideportiva-semana-zamora-12-13-diciembre-2026-20261212_3492023.html",
+  "ok": true,
+  "ultimo": "2026-12-12T11:21:56.599Z"
+ },
+ "52fd9e42dc40c5d9": {
+  "url": "https://www.cope.es/emisoras/castilla-y-leon/segovia-provincia/segovia/noticias/miguel-angel-vicente-balance-positivo-ultimo-ano-legislatura-concluimos-2026-tareas-hechas-20261212_3492283.html",
+  "ok": true,
+  "ultimo": "2026-12-12T11:21:56.619Z"
+ },
+ "609ec3325b45fd9a": {
+  "url": "https://www.elnortedecastilla.es/segovia/junta-promete-mantener-arte-contemporaneo-palacio-quintanar-20261212075738-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-12T11:21:56.930Z"
+ },
+ "6636c2e9a5c56884": {
+  "url": "https://eladelantado.com/segovia/2026/12/12/la-junta-y-la-diputacion-acuerdan-mantener-la-actividad-artistica-en-el-palacio-quintanar/",
+  "ok": true,
+  "ultimo": "2026-12-12T11:21:57.128Z"
+ },
+ "572ae2b892a4f17b": {
+  "url": "https://eladelantado.com/segovia/2026/12/12/la-plaga-de-roedores-obliga-a-desalojar-el-cuartel-de-la-policia-local-en-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-12T11:21:57.256Z"
+ },
+ "35b5c990dd13d4db": {
+  "url": "https://segoviaudaz.es/san-lorenzo-celebra-hoy-su-vi-mercado-solidario-con-judiones-musica-y-chocolatada/",
+  "ok": true,
+  "ultimo": "2026-12-12T11:21:57.721Z"
+ },
+ "d19b4160d8127f4d": {
+  "url": "https://www.eldiasegovia.es/noticia/z4d3ae5a8-7505-406b-bea4ce7a1b671b3d/202612/san-cristobal-destinara-cerca-de-140-000-a-inversiones",
+  "ok": true,
+  "ultimo": "2026-12-12T11:21:58.053Z"
+ },
+ "8d41233a1e7885fc": {
+  "url": "https://www.eldiasegovia.es/noticia/z72b6e7ce-94da-4b2d-93e201fab7f82a78/202612/la-rotonda-de-meliton-martin-se-asfaltara-los-dias-14-y-15",
+  "ok": true,
+  "ultimo": "2026-12-12T11:21:58.054Z"
+ },
+ "8ed6bd0b2b135b8b": {
+  "url": "https://segoviaudaz.es/la-catedral-de-segovia-invita-a-los-ninos-a-descubrir-los-secretos-del-organo-con-una-audicion-gratuita/",
+  "ok": true,
+  "ultimo": "2026-12-12T11:21:58.319Z"
  }
 }
