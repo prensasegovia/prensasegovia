@@ -8191,13 +8191,215 @@
  "4878f192ae91ed3b": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/brujula-castilla-leon-legua-julio-cesar-izquierdo-especial-chocolates-trapa_202612116b1c44f745bbb0e492377d35.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-13T03:09:24.436Z",
+  "intentos": 2,
+  "ultimo": "2026-12-13T18:15:31.396Z",
   "motivo": "texto corto (89)"
  },
  "bc390eaaa0bd5828": {
   "url": "https://escuellar.es/el-centro-de-dia-de-cuellar-abre-su-rastrillo-solidario-navideno/",
   "ok": true,
   "ultimo": "2026-12-13T03:09:25.766Z"
+ },
+ "310fb8a9b47a323a": {
+  "url": "https://www.elnortedecastilla.es/segovia/dos-nuevas-limitaciones-temporales-velocidad-alargan-viajes-20261213091904-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:27.175Z"
+ },
+ "f8f3b3a1748b1f14": {
+  "url": "https://www.europapress.es/castilla-y-leon/noticia-herido-colision-alcance-dos-turismos-tabanera-luenga-segovia-20261213103513.html",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-13T18:15:27.283Z",
+  "motivo": "HTTP 403"
+ },
+ "a26ffddf3665ed66": {
+  "url": "https://www.elnortedecastilla.es/segovia/requiem-palacio-quinatnar-20261213152758-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:27.368Z"
+ },
+ "7f11b66d26451d98": {
+  "url": "https://www.elnortedecastilla.es/segovia/herido-colision-dos-turismos-altura-tabanera-luenga-20261213101023-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:27.394Z"
+ },
+ "523b594f980109b6": {
+  "url": "https://eladelantado.com/segovia/2026/12/13/la-escuela-es-el-corazon-del-pueblo-si-se-cierra-el-municipio-corre-el-riesgo-de-apagarse/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:27.740Z"
+ },
+ "3c72286533d2586a": {
+  "url": "https://eladelantado.com/provincia/2026/12/13/el-futuro-industrial-de-segovia-se-construye-en-los-hitales/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:27.750Z"
+ },
+ "56bec5f68739af5a": {
+  "url": "https://eladelantado.com/segovia/2026/12/13/aaron-sevilla-parte-del-cartel-en-las-fiestas-de-san-juan-y-san-pedro/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:27.800Z"
+ },
+ "1c2808522d0c7d25": {
+  "url": "https://segoviadirecto.com/art/56722/escombrarte-celebra-quince-ediciones-de-arte-y-compromiso-medioambiental-con-una-exitosa-entrega-de-premios-en-el-ceneam",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:27.882Z"
+ },
+ "241dc6b2920b5cb5": {
+  "url": "https://eladelantado.com/provincia/2026/12/13/un-herido-en-tabanera-la-luenga-tras-la-colision-de-dos-turismos/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:27.893Z"
+ },
+ "12ffa0090bfe62bd": {
+  "url": "https://www.elnortedecastilla.es/segovia/david-cadarso-lleva-duelo-fraternal-oscurece-horizonte-20261213172652-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:27.923Z"
+ },
+ "f63dec252f9a57a1": {
+  "url": "https://eladelantado.com/segovia/2026/12/13/servicio-especial-de-buho-para-los-dias-de-nochebuena-y-nochevieja/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:28.137Z"
+ },
+ "97822eca696775ce": {
+  "url": "https://eladelantado.com/segovia/2026/12/13/el-ayuntamiento-invierte-cerca-de-20-000-euros-para-restaurar-el-puente-rojo/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:28.145Z"
+ },
+ "5e448a83de5e91df": {
+  "url": "https://eladelantado.com/segovia/2026/12/13/la-churreria-de-hontalbilla-gana-el-xi-certamen-emperador-teodosio/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:28.214Z"
+ },
+ "6f615e16b408fb8d": {
+  "url": "https://eladelantado.com/segovia/2026/12/13/homenaje-a-isabel-la-catolica-en-el-dia-de-su-proclamacion/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:28.275Z"
+ },
+ "77656e2a4e855f9b": {
+  "url": "https://eladelantado.com/provincia/2026/12/13/luminaria-reflexiona-sobre-el-futuro-de-los-pueblos-con-un-cuento-sobre-la-navidad-de-sepulveda/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:28.512Z"
+ },
+ "f7fc90d42b43378c": {
+  "url": "https://eladelantado.com/provincia/2026/12/13/san-cristobal-de-segovia-contara-con-mas-de-326-millones-de-presupuesto-para-2027/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:28.543Z"
+ },
+ "bcb565a2ae9b3495": {
+  "url": "https://eladelantado.com/suplementos/2026/12/13/segovia-tiene-el-plan-territorial-de-fomento-mas-ambicioso/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:28.723Z"
+ },
+ "888c458c1761e612": {
+  "url": "https://www.eldiasegovia.es/noticia/zac0f2cf4-aeda-43fa-97d032f73066c682/202612/herido-un-hombre-tras-un-choque-entre-dos-coches-en-la-a-601",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:28.757Z"
+ },
+ "6b1ff8be9512cb4c": {
+  "url": "https://eladelantado.com/suplementos/2026/12/13/el-futuro-industrial-de-segovia-se-construye-en-los-hitales/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:28.863Z"
+ },
+ "e4816a1660d9be55": {
+  "url": "https://eladelantado.com/provincia/2026/12/13/los-vecinos-de-bernuy-estan-contentos-porque-quieren-tener-un-futuro-aqui/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:28.949Z"
+ },
+ "e303024f4f850980": {
+  "url": "https://eladelantado.com/suplementos/2026/12/13/gonzalez-segovia-aprovechar-cercania-madrid/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:28.967Z"
+ },
+ "8aa9803daf1d01dd": {
+  "url": "https://eladelantado.com/segovia/2026/12/13/el-precio-de-la-gasolina-se-situa-en-1451-euros-el-litro-un-24-menos-desde-septiembre/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:29.120Z"
+ },
+ "518e49d6bb904372": {
+  "url": "https://www.cope.es/emisoras/castilla-y-leon/segovia-provincia/segovia/noticias/cantalejo-segovia-asume-titularidad-travesia-aldeosancho-reforzar-seguridad-vial-20261213_3492318.html",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:29.248Z"
+ },
+ "e25ffcfb91ed8d6e": {
+  "url": "https://www.elnortedecastilla.es/segovia/pueblo-segovia-critica-abandono-colchones-residuos-junto-20261213092057-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:29.278Z"
+ },
+ "41e08be759bd2add": {
+  "url": "https://segoviaudaz.es/y-ahora-que-vamos-a-hacer-sin-avanto/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:29.513Z"
+ },
+ "6d13a21efb6e271c": {
+  "url": "https://www.tribunasegovia.com/noticias/470196/de-la-tierra-al-paladar-regalos-con-el-gusto-de-alimentos-de-segovia",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:29.801Z"
+ },
+ "de2be762c53c7d50": {
+  "url": "https://segoviaudaz.es/cuanto-se-gastaran-los-espanoles-de-media-en-la-compra-navidena/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:30.298Z"
+ },
+ "badb494e64846dbd": {
+  "url": "https://eladelantado.com/segovia/2026/12/13/adrian-masters-en-la-epoca-virreinal-muchos-grupos-incluso-los-mas-humildes-tenian-acceso-directo-al-consejo-de-indias/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:30.435Z"
+ },
+ "3d0cae79238f288a": {
+  "url": "https://segoviaudaz.es/segovia-se-queda-sin-subvencion-para-el-programa-vencejos-en-2026/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:30.462Z"
+ },
+ "bf0e7f2dc10bcf4f": {
+  "url": "https://segoviaudaz.es/el-cuento-musical-navideno-que-presenta-al-cuarto-rey-mago/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:30.557Z"
+ },
+ "b0ef23c03c0bc8a0": {
+  "url": "https://segoviaudaz.es/este-pueblo-de-segovia-tiene-idioma-propio-y-conserva-palabras-de-hace-siglos/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:30.569Z"
+ },
+ "0288802962017326": {
+  "url": "https://segoviaudaz.es/el-artista-segoviano-luis-moro-deja-su-huella-artistica-en-la-casa-museo-de-antonio-machado/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:30.600Z"
+ },
+ "9a26940b58f93a49": {
+  "url": "https://eladelantado.com/nacional/2026/12/13/adrian-masters-en-la-epoca-virreinal-muchos-grupos-incluso-los-mas-humildes-tenian-acceso-directo-al-consejo-de-indias/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:30.720Z"
+ },
+ "ef1bf99a55c1bdda": {
+  "url": "https://eladelantado.com/segovia/2026/12/13/el-pendon-real-de-la-proclamacion-de-isabel-la-catolica/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:30.854Z"
+ },
+ "73a3fdc4a0a4fe24": {
+  "url": "https://eladelantado.com/segovia/2026/12/13/sobran-motivos-para-emocionarse-con-la-sierra-de-guadarrama/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:30.891Z"
+ },
+ "a51dbd12640248cc": {
+  "url": "https://eladelantado.com/segovia/2026/12/13/pep-torres-lo-importante-es-que-las-cosas-se-hagan-eso-es-para-mi-el-exito/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:30.968Z"
+ },
+ "70374c706ddd9f95": {
+  "url": "https://eladelantado.com/segovia/2026/12/13/villagonzalo-y-ciruelos-de-coca-rodeados-de-vastos-pinares-y-lagunas-alcalinas/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:30.974Z"
+ },
+ "6fd9da9850820976": {
+  "url": "https://eladelantado.com/segovia/2026/12/13/mas-que-una-casa-una-fortaleza-con-un-abside/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:31.114Z"
+ },
+ "d7ec5a5444dac2be": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/13/la-renta-agraria-alcanza-cifras-record-con-3-835-millones-pero-los-agricultores-no-cuadran-sus-cuentas/",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:31.199Z"
+ },
+ "e9d49b503880d262": {
+  "url": "https://www.eldiasegovia.es/noticia/zf6e63dd3-b5cb-4fb9-8f5c5b346022db38/202612/aaron-sevilla-lorna-y-el-grecas-avance-para-las-fiestas",
+  "ok": true,
+  "ultimo": "2026-12-13T18:15:31.601Z"
  }
 }
