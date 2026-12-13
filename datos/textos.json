@@ -7887,8 +7887,8 @@
  "f00b4a8de4f3b8bd": {
   "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/fes-culmina-actos-50-aniversario-reconocimiento-entidades-que-han-acompanado-1976_202612116b1bcfc57b5b8f00074c12c2.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-12T11:21:58.209Z",
+  "intentos": 3,
+  "ultimo": "2026-12-13T03:09:23.828Z",
   "motivo": "texto corto (89)"
  },
  "87570011a318820f": {
@@ -7994,8 +7994,8 @@
  "9a2ac38579a2d092": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/brujula-castilla-leon-raul-rodriguez-especial-autoescuelas_202612106b1aef517b5b8f00074c10ff.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-12T11:21:58.718Z",
+  "intentos": 3,
+  "ultimo": "2026-12-13T03:09:24.810Z",
   "motivo": "texto corto (89)"
  },
  "2f102218c2caa7e3": {
@@ -8077,5 +8077,127 @@
   "url": "https://segoviaudaz.es/la-catedral-de-segovia-invita-a-los-ninos-a-descubrir-los-secretos-del-organo-con-una-audicion-gratuita/",
   "ok": true,
   "ultimo": "2026-12-12T11:21:58.319Z"
+ },
+ "cdff96a81c2a3277": {
+  "url": "https://www.elnortedecastilla.es/segovia/villa-tierra-cuellar-aprueba-presupuesto-566000-euros-20261212222323-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:20.780Z"
+ },
+ "dee3437ce6aa54b3": {
+  "url": "https://eladelantado.com/provincia/2026/12/12/dos-hombres-heridos-tras-salirse-su-vehiculo-de-la-calzada-en-nava-de-la-asuncion/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:21.077Z"
+ },
+ "596c194bcce805a0": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/13/aviso-amarillo-por-niebla-persistente-que-limita-la-visibilidad-a-cien-metros-en-todas-las-carreteras-de-la-meseta/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:21.096Z"
+ },
+ "bf21260fbfdce882": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/13/la-feria-internacional-de-gatos-en-trobajo-del-camino-exhibe-150-felinos-de-diferentes-razas/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:21.114Z"
+ },
+ "c936fb8fc64a2acb": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/13/castilla-y-leon-promociona-la-ensenanza-del-espanol-en-14-paises-con-1-500-profesores/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:21.115Z"
+ },
+ "41797be3a97ea7fe": {
+  "url": "https://www.elnortedecastilla.es/segovia/ayuntamiento-pendientes-finalizar-cuatro-cinco-inversiones-aprobadas-20261212221639-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:21.140Z"
+ },
+ "2971ea854d425de0": {
+  "url": "https://eladelantado.com/segovia/2026/12/12/aplazada-la-conferencia-de-dominica-contreras-sobre-el-acueducto/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:21.517Z"
+ },
+ "0fd7b4895f40500d": {
+  "url": "https://eladelantado.com/segovia/2026/12/12/una-paciente-elabora-el-nacimiento-del-hospital/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:21.517Z"
+ },
+ "6379ef5180d50745": {
+  "url": "https://eladelantado.com/segovia/2026/12/12/el-comic-y-la-ilustracion-alternativos-llegan-a-la-biblioteca-con-borrajeta/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:21.519Z"
+ },
+ "48f71c0111d54f72": {
+  "url": "https://eladelantado.com/segovia/2026/12/12/cortes-en-la-rotonda-de-meliton-martin-para-renovar-el-pavimento/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:21.536Z"
+ },
+ "c41ecd393bf64593": {
+  "url": "https://www.elnortedecastilla.es/segovia/pueblos-segovia-recurren-formulas-compartidas-garantizar-prestaciones-20261212145354-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:21.702Z"
+ },
+ "608549e36a0a9e8c": {
+  "url": "https://www.eldiasegovia.es/noticia/z9c0c9e08-480e-4c40-973558117ac9402b/202612/suarez-quinones-ve-util-el-pacto-de-pp-y-vox-en-la-junta",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:21.831Z"
+ },
+ "604041f2447a7567": {
+  "url": "https://eladelantado.com/provincia/2026/12/12/mas-de-90-belenes-participaran-en-el-concurso-provincial-de-este-ano/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:21.905Z"
+ },
+ "6f0ff88e93ea2a08": {
+  "url": "https://eladelantado.com/provincia/2026/12/12/escombrarte-celebra-15-anos-premiando-el-arte-elaborado-con-material-reciclado/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:21.914Z"
+ },
+ "86b5c92715a81f85": {
+  "url": "https://www.elnortedecastilla.es/segovia/segovia-segunda-capital-region-cuestan-servicios-municipales-20261212145254-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:22.049Z"
+ },
+ "047d8a59a90afa0c": {
+  "url": "https://segoviaudaz.es/segovia-vuelve-a-llenar-de-belenes-sus-pueblos-con-93-montajes-inscritos-en-el-certamen/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:22.942Z"
+ },
+ "e54fb040ce35aa70": {
+  "url": "https://segoviaudaz.es/la-magia-de-la-navidad-ilumina-el-futuro-del-mundo-rural-desde-sepulveda/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:23.029Z"
+ },
+ "67d30ec3cce5f5e4": {
+  "url": "https://segoviaudaz.es/meliton-martin-sera-asfaltado-los-dias-14-y-15-de-diciembre/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:23.203Z"
+ },
+ "f8654920b9312748": {
+  "url": "https://segoviaudaz.es/la-musica-empieza-a-tomar-forma-para-las-fiestas-de-san-juan-y-san-pedro-de-2027/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:23.550Z"
+ },
+ "d636dd226011abe6": {
+  "url": "https://segoviaudaz.es/las-voces-de-la-escolania-de-segovia-sonaran-estas-navidades-en-tres-conciertos/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:23.654Z"
+ },
+ "b274ee0d50d4dbfc": {
+  "url": "https://www.diariodecastillayleon.es/segovia/261212/110675/barrio-segoviano-san-esteban-ilumina-defensa-mundo-rural.html",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:23.675Z"
+ },
+ "ab8a73edec50d0fe": {
+  "url": "https://www.eldiasegovia.es/noticia/zae40d2a7-d962-4314-a0e61c282b7a5a83/202612/la-fisioterapia-como-herramienta-para-ganar-autonomia",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:23.689Z"
+ },
+ "4878f192ae91ed3b": {
+  "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/brujula-castilla-leon-legua-julio-cesar-izquierdo-especial-chocolates-trapa_202612116b1c44f745bbb0e492377d35.html",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-13T03:09:24.436Z",
+  "motivo": "texto corto (89)"
+ },
+ "bc390eaaa0bd5828": {
+  "url": "https://escuellar.es/el-centro-de-dia-de-cuellar-abre-su-rastrillo-solidario-navideno/",
+  "ok": true,
+  "ultimo": "2026-12-13T03:09:25.766Z"
  }
 }
