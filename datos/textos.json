@@ -8207,10 +8207,8 @@
  },
  "f8f3b3a1748b1f14": {
   "url": "https://www.europapress.es/castilla-y-leon/noticia-herido-colision-alcance-dos-turismos-tabanera-luenga-segovia-20261213103513.html",
-  "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-13T18:15:27.283Z",
-  "motivo": "HTTP 403"
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:54.228Z"
  },
  "a26ffddf3665ed66": {
   "url": "https://www.elnortedecastilla.es/segovia/requiem-palacio-quinatnar-20261213152758-nt.html",
@@ -8401,5 +8399,100 @@
   "url": "https://www.eldiasegovia.es/noticia/zf6e63dd3-b5cb-4fb9-8f5c5b346022db38/202612/aaron-sevilla-lorna-y-el-grecas-avance-para-las-fiestas",
   "ok": true,
   "ultimo": "2026-12-13T18:15:31.601Z"
+ },
+ "7745c4237c460134": {
+  "url": "https://www.elnortedecastilla.es/segovia/labajos-recurre-audiencia-nacional-orden-retirar-monumento-20261213224529-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:53.481Z"
+ },
+ "365bafe327e05254": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/13/las-cortes-aprueban-este-martes-los-presupuestos-para-2027-por-16-471-millones/",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:54.203Z"
+ },
+ "ab69771b0e89d367": {
+  "url": "https://eladelantado.com/segovia/2026/12/14/el-adelantado-se-convierte-en-una-pieza-clave-del-misterio-de-capone/",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:54.213Z"
+ },
+ "dbf37dfe01e02126": {
+  "url": "https://eladelantado.com/provincia/2026/12/14/castellarnau-inicia-nueva-etapa-para-acercar-la-cultura-y-la-naturaleza-de-segovia-a-nuevas-generaciones/",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:54.238Z"
+ },
+ "b7534c5139c79893": {
+  "url": "https://www.elnortedecastilla.es/segovia/hosteleros-guias-reclaman-banos-publicos-ante-aumento-20261214081033-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:54.257Z"
+ },
+ "7e6102fa2fa911a4": {
+  "url": "https://eladelantado.com/provincia/2026/12/14/la-carrera-de-indias-fue-el-mayor-puente-de-culturas-de-la-historia/",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:54.293Z"
+ },
+ "64a526312ac87fd4": {
+  "url": "https://www.elnortedecastilla.es/segovia/segovia-busca-reforzar-red-banos-publicos-zonas-20261214080958-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:54.394Z"
+ },
+ "ee043d55b90324ab": {
+  "url": "https://www.eldiasegovia.es/noticia/zb61c626b-b913-476f-8b1cd29351a1edf7/202612/el-palacio-quintanar-se-despide-entre-protestas-y-emocion",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:54.583Z"
+ },
+ "bee879c76e0ed8fb": {
+  "url": "https://eladelantado.com/segovia/2026/12/14/alvaro-casaux-retrata-el-silencio-de-los-alpes/",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:54.678Z"
+ },
+ "2c387ced1a50d1aa": {
+  "url": "https://eladelantado.com/segovia/2026/12/14/el-torreon-de-lozoya-reune-belenes-del-mundo/",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:54.702Z"
+ },
+ "2ad88b8eca563cc7": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/13/piromanos-maltratadoes-de-animales-y-uso-de-mascotas-peligrosas-principales-servicios-del-seprona/",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:54.738Z"
+ },
+ "6700f29c48524910": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/13/continua-el-aviso-amarillo-a-causa-de-la-niebla-en-las-carreteras-de-la-comunidad/",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:54.892Z"
+ },
+ "c617f20156195841": {
+  "url": "https://www.elnortedecastilla.es/segovia/segovia-territorio-comic-20261212192913-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:55.121Z"
+ },
+ "31c3ee5de76d00e3": {
+  "url": "https://www.eldiasegovia.es/noticia/z90c2e1db-65fb-4b1f-bbc1b729a663d37e/202612/puede-ser-un-buen-momento-para-que-una-mujer-lidere-el-psoe",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:55.432Z"
+ },
+ "20b07cb684ea6415": {
+  "url": "https://segoviaudaz.es/buscas-empleo-en-segovia-estas-son-las-15-ofertas-de-trabajo-disponibles-esta-semana/",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:55.636Z"
+ },
+ "2eb12a0afb66d81b": {
+  "url": "https://segoviaudaz.es/un-adios-colectivo-al-palacio-de-quintanar/",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:55.934Z"
+ },
+ "1e953b6b3fc8c2a0": {
+  "url": "https://www.eldiasegovia.es/noticia/zde21deec-71bc-4b20-a6a647158cc5b43a/202612/segovia-pide-al-nuevo-gobierno-por-el-problema-de-la-vivienda",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:55.982Z"
+ },
+ "3642d3d1967de882": {
+  "url": "https://www.eldiasegovia.es/noticia/z2aee8b32-3923-42a0-993094271650d287/202612/la-atraccion-fatal-del-acueducto-para-las-palomas",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:56.165Z"
+ },
+ "2bf7b8add3b1f6bd": {
+  "url": "https://www.eldiasegovia.es/noticia/z6e52369b-52be-4f16-ad2642d843a1010d/202612/carbonero-renovara-su-parque-infantil-con-nuevos-juegos",
+  "ok": true,
+  "ultimo": "2026-12-14T08:08:56.405Z"
  }
 }
