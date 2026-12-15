@@ -608,5 +608,22 @@
   "t": "Los vecinos de Nava piden más frecuencias de autobús",
   "r": "El Ayuntamiento recoge firmas para pedir un servicio a Linecar que llegue a Segovia antes de las 8.00 y otro de regreso a partir de las 15.00 horas",
   "f": "El Día de Segovia"
+ },
+ {
+  "fecha": "2026-12-15",
+  "espera": "no",
+  "motivo": "Elección de la junta de una asociación: no es noticia ni visita de autoridades («presidente» no es «preside»)",
+  "t": "CODINSE elige a Miguel Fernández Ortiz como presidente",
+  "r": "Miguel Fernández Ortiz representa en la Coordinadora al Ayuntamiento de Riaza , del que es teniente de alcalde. Completan la nueva dirección Ismael Masedo Sanz , alcalde de Prádena, en la vicepresidencia",
+  "f": "El Nordeste de Segovia"
+ },
+ {
+  "fecha": "2026-12-15",
+  "espera": "no",
+  "motivo": "Catástrofe en el extranjero («provincia de Gansu» no es la de Segovia)",
+  "t": "Al menos 61 muertos en un terremoto de magnitud 5,8 en China",
+  "r": "La cifra de heridos por el sismo que ha afectado a la provincia de Gansu asciende a 121",
+  "f": "El Día de Segovia",
+  "nolocal": true
  }
 ]
