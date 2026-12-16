@@ -1,266 +1,10 @@
 {
- "71a727e4e247552c": {
-  "url": "https://segoviaudaz.es/una-averia-deja-parado-un-tren-entre-cercedilla-y-segovia-y-obliga-a-evacuar-a-los-pasajeros-en-el-espinar/",
-  "ok": false,
-  "intentos": 3,
-  "ultimo": "2026-11-24T11:27:44.014Z",
-  "motivo": "texto corto (123)"
- },
- "4f22ee31a84a721f": {
-  "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/colegio-medicos-insta-ciudadanos-sumarse-campana-vacunacion-gripe-covid_202611236b042ba0ed8101000790a353.html",
-  "ok": false,
-  "intentos": 3,
-  "ultimo": "2026-11-24T11:27:49.763Z",
-  "motivo": "texto corto (89)"
- },
- "9b2e535707fde4a9": {
-  "url": "http://segovia247.es/art/13813/flores-para-antonio-en-segovia-manana-lunes-pase-exclusivo-a-las-1100-en-el-campus-maria-zambrano",
-  "ok": false,
-  "intentos": 3,
-  "ultimo": "2026-11-24T11:27:50.415Z",
-  "motivo": "texto corto (83)"
- },
- "e18be50f0cac8c31": {
-  "url": "https://www.elnortedecastilla.es/segovia/boceguillas-valora-llegada-bomberos-pese-escaso-impacto-20261124085949-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:40.220Z"
- },
- "3b1b3b2488b9ae19": {
-  "url": "https://www.elnortedecastilla.es/segovia/pueblos-tierra-pinares-disputan-ubicacion-tercer-parque-20261124085913-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:40.266Z"
- },
  "710ed51759d04738": {
   "url": "https://www.dipsegovia.es/noticias/-/asset_publisher/1xkM/content/la-primera-concentraci%C3%B3n-de-p%C3%A1del-escolar-de-la-temporada-26-27-re%C3%BAne-sesenta-y-seis-parejas-participantes",
   "ok": false,
   "intentos": 3,
   "ultimo": "2026-11-25T04:30:01.484Z",
   "motivo": "texto corto (57)"
- },
- "7587df32069190cb": {
-  "url": "https://eladelantado.com/segovia/2026/11/24/seis-anos-de-prision-por-atracar-en-tres-comercios-de-san-cristobal-espirdo-y-torrecaballeros/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:41.130Z"
- },
- "78e80539b2ea9f8d": {
-  "url": "https://www.eldiasegovia.es/noticia/z93c487df-658b-4663-9a5245c06a6fdf89/202611/la-primera-concentracion-de-padel-escolar-reune-76-parejas",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:41.596Z"
- },
- "78d16a8a27ad523f": {
-  "url": "https://iusegovia.es/sg/2026/11/enmiendas-iu-presupuesto-diputacion/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:41.634Z"
- },
- "6700e7c58440b4e4": {
-  "url": "https://segoviaudaz.es/765-000-euros-para-convertir-la-antigua-carcel-de-segovia-en-la-escuela-de-artes/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:41.651Z"
- },
- "3d9becc0b2e8b0d4": {
-  "url": "https://segoviaudaz.es/retrasos-en-los-trenes-ave-entre-segovia-y-madrid-por-problemas-en-la-infraestructura/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:41.668Z"
- },
- "aa207fd5380869f2": {
-  "url": "https://www.elnortedecastilla.es/segovia/diputacion-busca-tejer-red-colaborativa-permita-alcanzar-20261124085805-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:41.710Z"
- },
- "08bc966fac62f674": {
-  "url": "https://www.elnortedecastilla.es/segovia/superviviente-violencia-genero-llevara-historia-escenario-university-20261124085748-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:41.771Z"
- },
- "75d27b1eb0c27dc4": {
-  "url": "https://eladelantado.com/segovia/2026/11/24/ie-university-acoge-del-grito-a-la-palabra/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:42.133Z"
- },
- "14dcff16d69888dc": {
-  "url": "https://www.eldiasegovia.es/noticia/zb531ff74-0fd0-4b38-86926d9f92277545/202611/iu-plantea-enmiendas-de-casi-3m-en-la-diputacion",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:42.247Z"
- },
- "ae1bfe89308add8c": {
-  "url": "https://www.eldiasegovia.es/noticia/z6381f75f-0513-4116-a95649988e355fcf/202611/el-psoe-visita-la-zona-de-la-futura-subestacion-de-cantalejo",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:42.493Z"
- },
- "43cf57c834c07a90": {
-  "url": "https://segoviaudaz.es/el-ayuntamiento-denuncia-actos-vandalicos-contra-las-jardineras-de-blanca-de-silos-y-contempla-instalar-camaras/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:42.567Z"
- },
- "dfa6e83e7cd73ede": {
-  "url": "https://www.elnortedecastilla.es/segovia/aitor-arregi-peliculas-juana-hermanas-triunfan-festival-20261123074145-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:42.606Z"
- },
- "3558279a4c5c0750": {
-  "url": "https://eladelantado.com/segovia/2026/11/24/un-video-de-instagram-prueba-de-cargo-para-condenar-a-un-conductor-sin-carnet-que-iba-a-227-km-h-por-la-autovia-de-cuellar/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:42.722Z"
- },
- "b8ec85082b3eb416": {
-  "url": "https://www.eldiasegovia.es/noticia/z0985cf3b-1964-4cbd-93833f97adb88516/202611/condenan-a-seis-meses-a-un-joven-sin-carne-que-iba-a-227-km-h",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:42.736Z"
- },
- "6d3803616a4695e4": {
-  "url": "https://www.elnortedecastilla.es/castillayleon/detenidos-robos-fuerza-viviendas-establecimientos-valladolid-segovia-20261123164829-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:42.942Z"
- },
- "9201ae0936ea574c": {
-  "url": "http://segovia247.es/art/13831/valverde-del-majano-denuncias-por-intimidaciones-de-vendedores-de-comida-a-domicilio",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:43.136Z"
- },
- "026e3c4ba52d6679": {
-  "url": "http://segovia247.es/art/13818/plan-hoces-de-segovia-finaliza-con-286-millones-en-rutas-recarga-y-digitalizacion",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:43.422Z"
- },
- "2f0ff53a4ce0ab68": {
-  "url": "https://www.eldiasegovia.es/noticia/z4d485d3a-8d03-4f93-965061a6be4a7eed/202611/juana-y-hermanas-comparten-el-premio-del-publico-de-cuellar",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:43.516Z"
- },
- "a426cb2b1bd7f2fa": {
-  "url": "https://www.eldiasegovia.es/noticia/zb58c3d88-fe2f-43d5-a72467eac3b85f85/202611/las-instituciones-segovianas-lanzan-sus-mensajes-para-el-25n",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:43.611Z"
- },
- "444f9be608d2a483": {
-  "url": "http://segovia247.es/art/13816/conecta-local-segovia-la-diputacion-organiza-el-primer-foro-de-profesionales-de-la-administracion-local",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:43.724Z"
- },
- "ab3cdac4e5587ebb": {
-  "url": "https://www.eldiasegovia.es/noticia/z026bb076-4adf-45e0-86254ebab40dd0b6/202611/los-andariegos-impulsan-alimentos-de-segovia-en-gran-canaria",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:43.729Z"
- },
- "9d3c6613b465e249": {
-  "url": "https://segoviaudaz.es/seis-jovenes-se-incorporan-a-la-diputacion-de-segovia/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:44.275Z"
- },
- "038d588f3d33e6f1": {
-  "url": "https://eladelantado.com/provincia/2026/11/24/palazuelos-de-eresma-aprueba-un-presupuesto-de-46-millones-de-euros-para-el-ejercicio-de-2027/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:44.719Z"
- },
- "33bb854e408c9258": {
-  "url": "https://www.eldiasegovia.es/noticia/z86cec429-9c4b-43a9-89e1bb3e34cd0925/202611/san-cristobal-de-segovia-celebra-el-dia-del-pueblo",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:44.749Z"
- },
- "480bfcd16dda3f3a": {
-  "url": "https://segoviaudaz.es/29n-el-plazo-para-depositar-el-voto-por-correo-finaliza-este-jueves/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:44.880Z"
- },
- "c63960ecf7bad999": {
-  "url": "https://www.eldiasegovia.es/noticia/zd2ed2558-e0a8-4afd-828fed9adf92b50b/202611/la-bts-celebra-un-concierto-por-santa-cecilia-el-dia-28",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:44.881Z"
- },
- "4f592cd72d5bb4a8": {
-  "url": "https://eladelantado.com/segovia/2026/11/24/emilio-de-frutos-participara-en-el-festival-homenaje-a-cayetano-de-julia-en-montoro/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:45.196Z"
- },
- "896222ab948cab53": {
-  "url": "https://eladelantado.com/provincia/2026/11/24/un-video-de-instagram-prueba-de-cargo-para-condenar-a-un-conductor-sin-carnet-que-iba-a-227-km-h-por-la-autovia-de-cuellar/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:45.330Z"
- },
- "33bef6c7e4e06f51": {
-  "url": "https://eladelantado.com/provincia/2026/11/24/seis-anos-de-prision-por-atracar-en-tres-comercios-de-san-cristobal-espirdo-y-torrecaballeros/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:45.345Z"
- },
- "1da13a7a1d3c25df": {
-  "url": "https://www.elnortedecastilla.es/segovia/ayuntamiento-pone-foco-mensajes-digitales-normalizan-desigualdad-20261124085823-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:45.436Z"
- },
- "4cc9acc3a519b534": {
-  "url": "https://www.eldiasegovia.es/noticia/z3f975029-2cb2-456e-a332c460cf2307fc/202611/la-diputacion-contrata-a-6-trabajadores-con-el-programa-jovel",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:45.632Z"
- },
- "46d4c34675b3c7ad": {
-  "url": "https://segoviaudaz.es/una-generacion-sin-certezas/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:46.025Z"
- },
- "8b4cedef5ffb9fb6": {
-  "url": "https://www.elnortedecastilla.es/castillayleon/varapalo-judicial-junta-tramitar-anos-licencia-explotacion-20261124064313-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:46.048Z"
- },
- "15a8d51274052bd9": {
-  "url": "https://www.tribunasegovia.com/noticias/467782/turegano-recupera-el-espiritu-de-san-andres-con-su-segunda-feria-navidena",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:46.356Z"
- },
- "e02566ef4e114f08": {
-  "url": "https://eladelantado.com/segovia/2026/11/24/el-comercio-destaca-el-impacto-de-las-tarjetas-impulsa-en-el-consumo-local/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:46.519Z"
- },
- "eeea8c2fd82ca098": {
-  "url": "https://segoviaudaz.es/hispania-nostra-incorpora-a-su-lista-roja-dos-iglesias-medievales-de-segovia/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:46.642Z"
- },
- "3dc020a69e1af213": {
-  "url": "https://escuellar.es/la-guardia-civil-detiene-a-dos-hombres-acusados-de-24-robos-en-las-provincias-de-segovia-y-tres-limitrofes/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:46.763Z"
- },
- "3c1fe66a981ab0e7": {
-  "url": "https://segoviaudaz.es/comienzan-los-trabajos-de-limpieza-de-vegetacion-en-el-acueducto/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:46.764Z"
- },
- "813daad78c13c7fc": {
-  "url": "https://segoviaudaz.es/la-junta-de-castilla-y-leon-convocara-758-plazas-de-maestros/",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:48.188Z"
- },
- "aac08b8821d69bd7": {
-  "url": "https://www.eldiasegovia.es/noticia/zf859184c-52fd-43a5-9faa566dc0fc2036/202611/sobre-los-peajes-no-hay-que-esperar-al-ano-2029",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:48.410Z"
- },
- "15d829c4267f979a": {
-  "url": "https://www.eldiasegovia.es/noticia/z7767d336-a6f7-4b9a-a62ce9fea688d1b4/202611/avanzan-los-preparativos-navidenos-en-la-ciudad",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:48.424Z"
- },
- "98b4bc0d0c3c73d0": {
-  "url": "https://www.eldiasegovia.es/noticia/z852840db-0792-4179-b93d1d6ae58806b7/202611/abascal-busca-en-segovia-consolidar-el-diputado-para-vox",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:48.430Z"
- },
- "22a3dd3d02631fea": {
-  "url": "https://www.eldiasegovia.es/noticia/ze6d375b7-8fa6-4324-bd46808adc81b0da/202611/la-audiencia-rebaja-la-pena-a-dos-atracadores-de-bazares",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:48.851Z"
- },
- "9e4689fb4fe57c90": {
-  "url": "http://segovia247.es/art/13817/concurso-provincial-de-belenes-segovia-plazo-hasta-el-9-de-diciembre-para-acercarse-a-100-nacimientos",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:48.928Z"
- },
- "13aff8c9c7ce99ec": {
-  "url": "https://www.eldiasegovia.es/noticia/z7b0d527f-057b-4666-855e87b7b358f69c/202611/adjudicado-el-camion-autoescala-de-bomberos-por-1-2-millones",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:49.159Z"
  },
  "7332cd666f0f3f33": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/brujula-castilla-leon-23112026_202611236b0453b7f64e3b00074dfdbb.html",
@@ -269,62 +13,12 @@
   "ultimo": "2026-11-25T04:30:01.345Z",
   "motivo": "texto corto (89)"
  },
- "a6ec4d3b93de8554": {
-  "url": "http://segovia247.es/art/13822/29n-debate-a-ocho-rtve-hoy-a-las-2200-y-fin-del-plazo-de-encuestas-ester-munoz-patxi-lopez-pepa-millan-y-emilio-delgado",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:49.328Z"
- },
  "22bcc932df123e45": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/castilla-leon-onda/castilla-leon-onda-2311202_202611236b043f05f058440007c2c21d.html",
   "ok": false,
   "intentos": 3,
   "ultimo": "2026-11-25T04:30:01.218Z",
   "motivo": "texto corto (89)"
- },
- "e68c114de50d7ee9": {
-  "url": "http://segovia247.es/art/13825/rusia-lanza-153-drones-contra-ucrania-y-un-dron-ruso-mata-a-3-personas-en-dymer-cerca-de-kyiv",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:49.537Z"
- },
- "bd70fe2a7179a41e": {
-  "url": "http://segovia247.es/art/13826/cop31-fracasa-sin-acuerdo-la-ue-rechaza-el-borrador-y-no-hay-pacto-climatico",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:49.746Z"
- },
- "9b823e46a66057b3": {
-  "url": "http://segovia247.es/art/13820/guardia-civil-segovia-detiene-a-dos-hombres-por-24-delitos-de-robo-con-fuerza-en-la-operacion-saltavallas",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:49.819Z"
- },
- "ab290bcb7293aa22": {
-  "url": "http://segovia247.es/art/13827/tiempo-segovia-hoy-lunes-23-13o-de-maxima-4o-de-minima-parcialmente-nuboso-y-sin-lluvia",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:49.863Z"
- },
- "ba179e5f5b7fa627": {
-  "url": "http://segovia247.es/art/13819/fes-segovia-respalda-a-ceoe-y-rechaza-el-uso-electoral-de-la-subida-del-smi-a-1286-euros",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:50.006Z"
- },
- "35bf1786ded59a43": {
-  "url": "http://segovia247.es/art/13830/conciliamos-navidad-2026-segovia-inscripciones-del-23-al-30-de-noviembre-para-ninos-de-3-a-12-anos",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:50.088Z"
- },
- "46a2457b34a807c8": {
-  "url": "http://segovia247.es/art/13824/sanchez-anuncia-impuesto-a-los-ultrarricos-para-recaudar-2000-millones-para-vivienda-y-pensiones",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:50.148Z"
- },
- "60efddfcb2c4c944": {
-  "url": "http://segovia247.es/art/13821/29n-abascal-hoy-en-segovia-a-las-1230-en-el-azoguejo-y-nuria-rubio-del-psoe-a-las-1030",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:50.270Z"
- },
- "df2c0e368f396f24": {
-  "url": "http://segovia247.es/art/13832/29n-abascal-en-segovia-acusa-a-sanchez-de-manipular-el-recuento-del-cera-e-impugnar-si-no-salen-sus-trampas",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:50.280Z"
  },
  "772e568cb85e3671": {
   "url": "http://segovia247.es/art/13815/tarjeta-impulsa-comercio-segovia-hoy-23-de-noviembre-termina-el-plazo-para-gastar-el-saldo",
@@ -333,126 +27,6 @@
   "ultimo": "2026-11-25T04:30:01.222Z",
   "motivo": "fetch failed"
  },
- "733560a6be1bee43": {
-  "url": "https://www.eldiasegovia.es/noticia/z9fbf78f4-0937-4cf4-a0fa6cc48d64e5ff/202611/el-joven-de-un-pueblo-de-40-habitantes-que-ha-sacado-un-disco",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:50.625Z"
- },
- "3d81e50b5b9f7014": {
-  "url": "https://www.eldiasegovia.es/noticia/z7d0880cb-abaa-4990-bcd7018945457d5f/202611/palazuelos-aprueba-para-2027-un-presupuesto-de-4-7-millones",
-  "ok": true,
-  "ultimo": "2026-11-24T11:27:50.760Z"
- },
- "710671b82630b78d": {
-  "url": "http://segovia247.es/art/13848/deporte-escolar-de-la-diputacion-de-segovia-66-parejas-en-la-primera-concentracion-de-padel-en-valverde-del-majano",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:21.529Z"
- },
- "e26fa3e3611cdc60": {
-  "url": "https://palazuelosdeeresma.es/elecciones-generales-29n-consulta-tu-local-de-votacion/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:21.783Z"
- },
- "f17b413aa68a88a6": {
-  "url": "https://www.elnortedecastilla.es/segovia/condenado-conducir-carne-228-kilometros-hora-autovia-20261124122546-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:21.948Z"
- },
- "b86e29a84b15b241": {
-  "url": "https://segoviaudaz.es/el-real-sitio-debatira-una-inversion-de-121-millones-para-renovar-la-red-de-abastecimiento-de-agua/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:22.667Z"
- },
- "8a5a1269bb319908": {
-  "url": "https://www.psoesegovia.es/el-psoe-apuesta-por-reforzar-la-industrializacion-de-segovia-apoyar-a-las-empresas-y-generar-empleo-de-calidad-desde-el-territorio/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:22.690Z"
- },
- "af72d690ebd01125": {
-  "url": "https://eladelantado.com/provincia/2026/11/24/solicitan-asistencia-sanitaria-para-una-persona-tras-quedar-su-turismo-cruzado-en-la-cl-603-en-cabanas-de-polendos/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:22.790Z"
- },
- "cdab04e9e4f7132e": {
-  "url": "https://www.elnordestedesegovia.es/noticias/1813-fresno-de-la-fuente-droga-y-tabaco-en-un-autocar-en-la-a-1",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:22.943Z"
- },
- "a72ccdc3b053ce93": {
-  "url": "https://www.eldiasegovia.es/noticia/zec2e4cc4-1436-4a14-b0de70fbc611af2a/202611/incautan-13-kilos-de-marihuana-y-tabaco-en-un-bus-hacia-paris",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:23.273Z"
- },
- "a5de1c4cf99b5a25": {
-  "url": "https://www.elnortedecastilla.es/segovia/hallan-segovia-kilos-marihuana-4000-cajetillas-tabaco-20261124141645-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:23.306Z"
- },
- "09739bec95a2abc7": {
-  "url": "https://www.eldiasegovia.es/noticia/zd8f3041e-98b5-43df-8677748d6c979a12/202611/el-psoe-apela-a-la-necesidad-de-otro-modelo-de-provincia",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:23.391Z"
- },
- "e6a6fe0e04635098": {
-  "url": "https://www.elnortedecastilla.es/segovia/hosteleria-aborda-reservas-fantasma-resenas-fraudulentas-actividad-20261124184613-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:23.572Z"
- },
- "3fe404a012f2b52f": {
-  "url": "https://eladelantado.com/provincia/2026/11/24/la-guardia-civil-interviene-en-fresno-de-la-fuente-4-000-cajetillas-de-tabaco-de-contrabando-y-136-kilos-de-marihuana-en-un-autobus-con-destino-a-paris/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:23.676Z"
- },
- "ce80061e62fd0416": {
-  "url": "http://segovia247.es/art/13846/el-alcalde-de-segovia-recibe-al-nuevo-subdelegado-de-defensa-el-coronel-francisco-jose-martin-moya",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:23.812Z"
- },
- "a4fb7dc7df8dbbcf": {
-  "url": "http://segovia247.es/art/13854/iii-congreso-de-hackers-segovia-1-y-2-diciembre-1204-ciberdelitos-en-seis-meses-casi-seis-estafas-al-dia",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:23.964Z"
- },
- "54336e098d0276b9": {
-  "url": "https://www.tribunasegovia.com/noticias/467964/tabaco-de-contrabando-y-marihuana-en-un-autobus-destino-a-paris",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:23.997Z"
- },
- "d66e3ea4d942b3a9": {
-  "url": "https://eladelantado.com/segovia/2026/11/24/arantxa-campos-presidenta-de-ceoe-ceuta-la-invasion-ha-llevado-a-dejar-de-facturar-decenas-de-millones-de-euros-a-las-empresas-ceuties/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:24.132Z"
- },
- "72e1612a0a54dda7": {
-  "url": "https://eladelantado.com/segovia/2026/11/24/garcia-pide-el-voto-a-los-segovianos-para-dejar-atras-estos-ocho-oscuros-anos-de-sanchismo-en-espana/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:24.389Z"
- },
- "1eb218b705e3a52a": {
-  "url": "https://www.eldiasegovia.es/noticia/zbf8bffcb-b74c-4c74-81d830de35552638/202611/el-espinar-se-suma-al-25n",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:24.455Z"
- },
- "c47f1563092117d1": {
-  "url": "http://segovia247.es/art/13841/gamberrismo-en-la-calle-blanca-de-silos-el-ayuntamiento-denuncia-el-vandalismo-en-las-jardineras-y-anuncia-camaras",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:24.487Z"
- },
- "5ea15a0f5c6f6dc8": {
-  "url": "http://segovia247.es/art/13851/entretejiendo-igualdad-para-deshacer-violencias-la-diputacion-teje-una-red-contra-la-violencia-de-genero-con-foco-en-las-mujeres-mayores-del-medio-rural",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:24.644Z"
- },
- "058c5cdfb8fb7409": {
-  "url": "https://www.psoesegovia.es/el-grupo-socialista-presenta-enmiendas-por-44-millones-de-euros-al-presupuesto-de-la-diputacion-que-en-2027-vuelve-a-crecer-gracias-a-la-aportacion-del-gobierno-de-pedro-sanchez/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:24.964Z"
- },
- "60440b866eaf4a05": {
-  "url": "https://eladelantado.com/castilla-leon/2026/11/24/el-kit-en-braille-facilitara-la-votacion-autonoma-a-101-personas-ciegas/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:25.190Z"
- },
  "73701008a916109a": {
   "url": "https://www.eldiasegovia.es/noticia/z3cdfe3bb-e195-4543-b2b9d93357fc46b1/202611/dia-internacional-de-la-eliminacion-de-la-violencia-contra-la",
   "ok": false,
@@ -460,227 +34,12 @@
   "ultimo": "2026-11-25T14:50:35.534Z",
   "motivo": "texto corto (0)"
  },
- "7a505337103ffaa2": {
-  "url": "https://www.elnortedecastilla.es/segovia/segovia-aviso-amarillo-prevision-nevadas-20261124205325-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:25.694Z"
- },
- "c9d4ef8354cc4280": {
-  "url": "https://segoviaudaz.es/este-es-el-manifiesto-de-las-mujeres-rurales-contra-la-violencia-machista/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:25.708Z"
- },
- "f4dadf4d847917ae": {
-  "url": "https://www.eldiasegovia.es/noticia/z732694f3-25db-4749-8ade8c06e69b5b86/202611/iu-lleva-al-pleno-la-situacion-del-palacio-de-quintanar",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:26.032Z"
- },
- "cb98c49e7de2a1b9": {
-  "url": "https://www.riaza.es/home/-/asset_publisher/hr5A/content/id/20827967",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:26.251Z"
- },
- "20ffc0fff73fd7cf": {
-  "url": "https://eladelantado.com/castilla-leon/2026/11/24/castilla-y-leon-suma-18-746-nuevos-habitantes-en-2025/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:26.258Z"
- },
- "856280d19585d9a9": {
-  "url": "https://segoviaudaz.es/santiago-lopez-navia-cinco-siglos-de-sonetos-y-una-cita-con-la-poesia-en-segovia/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:26.385Z"
- },
- "1aaa0b5716605efe": {
-  "url": "https://eladelantado.com/castilla-leon/2026/11/24/pino-anuncia-estudios-de-costes-del-lechazo-y-del-cochinillo/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:26.399Z"
- },
- "dc048b83a42d2145": {
-  "url": "https://www.diariodecastillayleon.es/segovia/261124/110378/intervienen-en-segovia-4000-cajetillas-de-tabaco-de-contrabando-y-13-kilos-de-marihuana-en-un-autobus-destino-a-paris.html",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:26.581Z"
- },
- "fdc7bd9c3deedcbb": {
-  "url": "https://www.elnortedecastilla.es/segovia/nava-aprovecha-ventana-calendario-mover-banquillo-20261124190417-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:26.629Z"
- },
- "15ab7ee88837e345": {
-  "url": "https://www.eldiasegovia.es/noticia/z84261c13-dc98-4fd7-89eaa9002df50363/202611/el-camino-de-jerusalen-a-belen-en-el-palacio-episcopal",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:26.835Z"
- },
- "fef35f1e52951609": {
-  "url": "http://segovia247.es/art/13852/4020-cajetillas-de-tabaco-y-136-kilos-de-marihuana-en-un-autobus-a-paris-el-perro-de-la-guardia-civil-destapa-el-alijo-en-fresno-de-la-fuente",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:26.866Z"
- },
- "e533d8c4e721d158": {
-  "url": "https://escuellar.es/femur-alza-su-voz-contra-todas-las-formas-de-violencia-que-sufren-las-mujeres/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:26.963Z"
- },
- "b00000d6c408f8ee": {
-  "url": "https://eladelantado.com/segovia/2026/11/24/el-congreso-de-turismo-y-hosteleria-reune-a-mas-de-un-centenar-de-participantes/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:26.983Z"
- },
- "afb276b21c84f7b2": {
-  "url": "http://segovia247.es/art/13850/turegano-se-viste-de-navidad-segunda-feria-navidena-el-28-y-29-de-noviembre-con-mas-de-30-puestos-papa-noel-tren-y-cocido-popular",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:27.064Z"
- },
- "be53e7a2b99c8e0e": {
-  "url": "https://www.elnortedecastilla.es/segovia/ayuntamiento-preve-vender-matadero-municipal-financiar-nuevo-20261124181016-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:27.139Z"
- },
- "5d244d33e9355317": {
-  "url": "http://segovia247.es/art/13845/v-congreso-de-hosteleria-y-turismo-de-segovia-reservas-fraudulentas-y-resenas-falsas-entre-los-retos-del-sector",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:27.191Z"
- },
- "24102b34898d352c": {
-  "url": "http://segovia247.es/art/13849/seis-jovenes-se-incorporan-a-la-diputacion-con-el-programa-jovel-2026-un-ano-de-trabajo-para-ganar-experiencia",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:27.287Z"
- },
  "b5b4d6365d536a71": {
   "url": "https://www.elnortedecastilla.es/segovia/ayuntamiento-preve-vender-matadero-municipal-financiar-nuevo-20261124180144-nt.html",
   "ok": false,
   "intentos": 3,
   "ultimo": "2026-11-25T14:50:40.148Z",
   "motivo": "HTTP 404"
- },
- "fe09339558298bcf": {
-  "url": "http://segovia247.es/art/13847/presupuesto-de-segovia-2027-843-millones-con-91-millones-en-inversiones-mas-gasto-social-y-nueva-plantilla",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:27.474Z"
- },
- "d782a4ad52763049": {
-  "url": "https://www.elnortedecastilla.es/segovia/mazarias-afirma-haber-negociado-cuentas-nuevo-concejal-20261124180301-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:27.535Z"
- },
- "ee03897fb26d1439": {
-  "url": "https://www.tribunasegovia.com/noticias/467966/presentado-el-borrador-del-presupuesto-municipal-2027-de-segovia-con-84-3-millones-de-euros",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:27.903Z"
- },
- "b00afe397e0bbc37": {
-  "url": "https://www.eldiasegovia.es/noticia/z59dcc5b2-aae8-4012-8ff26cc5914b0e07/202611/sepulveda-pide-la-participacion-vecinal-para-decorar-el-pueblo",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:27.947Z"
- },
- "1aca6995934d8324": {
-  "url": "https://eladelantado.com/segovia/2026/11/24/segovia-destinara-91-millones-de-euros-a-nuevas-inversiones/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:28.085Z"
- },
- "e4d49f93797caf63": {
-  "url": "https://segoviaudaz.es/los-andariegos-llevan-los-sabores-de-segovia-hasta-gran-canaria-para-celebrar-30-anos-de-hermanamiento/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:28.148Z"
- },
- "c519a7911a3d40be": {
-  "url": "https://segoviaudaz.es/asi-plantea-segovia-invertir-sus-843-millones-en-2027/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:28.338Z"
- },
- "fb1e492aa7d4c197": {
-  "url": "https://www.cope.es/emisoras/castilla-y-leon/segovia-provincia/segovia/noticias/jose-mazarias-presenta-presupuesto-razonable-necesario-84-3-millones-segovia-centrado-escudo-social-inversion-20261124_3481212.html",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:28.526Z"
- },
- "198b1a22905bf954": {
-  "url": "https://www.cope.es/emisoras/castilla-y-leon/segovia-provincia/segovia/noticias/datos-pobreza-segovia-saltar-alarmas-situaciones-dificultad-cronificando-20261124_3481040.html",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:28.695Z"
- },
- "72dadae099b443bc": {
-  "url": "https://www.elnortedecastilla.es/segovia/palazuelos-eresma-aprueba-cuentas-2027-387000-euros-20261124135457-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:28.853Z"
- },
- "a4db5e83bb158cc2": {
-  "url": "https://www.eldiasegovia.es/noticia/z4fb54e13-1a2a-4ad0-944f8fba256e045f/202611/san-juan-quiere-garantizar-control-publico-del-abastecimiento",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:28.925Z"
- },
- "536fde7f6da95a63": {
-  "url": "https://segoviaudaz.es/la-provincia-teje-por-la-igualdad-y-contra-la-violencia-de-genero/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:28.996Z"
- },
- "a6f4b710ae218033": {
-  "url": "https://www.eldiasegovia.es/noticia/zb2ecd789-b2d3-4395-83448be879af7504/202611/el-proyecto-de-presupuestos-preve-inversiones-por-9-1-millones",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:29.365Z"
- },
- "5e2810900e4137dd": {
-  "url": "http://segovia247.es/art/13842/limpieza-acueducto-segovia-retiran-vegetacion-del-tramo-elevado-desde-la-pila-75-hasta-el-postigo",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:29.474Z"
- },
- "94a4dd6de5bef3a7": {
-  "url": "https://iusegovia.es/sg/2026/11/frente-amplio-destaca-el-proyecto-de-relocalizacion-industrial-como-una-oportunidad-para-segovia/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:29.586Z"
- },
- "a3bd2da71991a661": {
-  "url": "http://segovia247.es/art/13838/otan-advierte-que-rusia-podria-lanzar-en-diciembre-un-satelite-con-arma-nuclear",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:29.797Z"
- },
- "da1f1c3d668a0be1": {
-  "url": "https://www.eldiasegovia.es/noticia/z6defdf68-e2fb-4493-8eaa06d569d1234d/202611/los-no-adscritos-piden-reforzar-servicios-e-infraestructuras",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:29.813Z"
- },
- "7c3ab0665c4bc68c": {
-  "url": "http://segovia247.es/art/13839/zelenski-reivindica-ataques-ucranianos-contra-dos-buques-rusos-cerca-de-libia",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:29.861Z"
- },
- "50b3527f563e50d3": {
-  "url": "https://lavozdeelespinar.es/una-averia-en-un-tren-deja-a-15-viajeros-atrapados-mas-de-40-minutos-en-la-estacion/",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:29.946Z"
- },
- "fc272ab6b0eb692e": {
-  "url": "http://segovia247.es/art/13836/29n-cc-oo-y-ugt-llaman-a-votar-a-la-izquierda-para-reeditar-el-gobierno-de-coalicion-progresista",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:30.129Z"
- },
- "dcc88e8d62ab94e4": {
-  "url": "http://segovia247.es/art/13853/el-gobierno-ampliara-a-diez-dias-laborables-el-permiso-por-fallecimiento-de-conyuge-pareja-padre-madre-o-hijo",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:30.183Z"
- },
- "e393b1074da7dcc1": {
-  "url": "http://segovia247.es/art/13835/29n-pp-anuncia-que-despedira-a-tezanos-del-cis-si-feijoo-gobierna-tras-el-29-n",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:30.301Z"
- },
- "8aa059b4ebfecd22": {
-  "url": "https://www.elnordestedesegovia.es/noticias/1814-sepulveda-operacion-navidad-y-encendido-el-4-de-diciembre",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:30.326Z"
- },
- "1c80b1bbc8800cf4": {
-  "url": "https://www.eldiasegovia.es/noticia/z72d1f6cd-d6f5-491b-99a645061651c309/202611/la-escuela-infantil-aldebaran-contara-con-una-nueva-aula",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:30.391Z"
- },
- "9dcb3876b05bb953": {
-  "url": "http://segovia247.es/art/13834/junta-castilla-y-leon-lanza-no-mires-hacia-otro-lado-contra-la-violencia-machista-con-27-mas-en-igualdad",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:30.423Z"
- },
- "2dc136cd3ce3981f": {
-  "url": "http://segovia247.es/art/13833/29n-sanchez-en-cordoba-a-las-1900-feijoo-en-entrevistas-colau-en-madrid-asi-cierra-el-lunes-la-campana",
-  "ok": true,
-  "ultimo": "2026-11-24T21:27:30.641Z"
  },
  "8141adeb4306d721": {
   "url": "https://eladelantado.com/segovia/2026/11/25/el-equipo-de-gobierno-de-la-diputacion-lleva-al-pleno-del-jueves-los-presupuestos/",
@@ -7552,8 +6911,8 @@
  "91a0b5e2b11e8634": {
   "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/jose-antonio-manrique-oficialmente-concejal-ciudadanos-ayuntamiento-segovia_202612146b1fdaddd011c20007bab836.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-15T05:30:59.908Z",
+  "intentos": 2,
+  "ultimo": "2026-12-16T01:29:02.675Z",
   "motivo": "texto corto (89)"
  },
  "ec99b5425fd48d65": {
@@ -7668,16 +7027,400 @@
  },
  "e077bc9aabda044f": {
   "url": "https://segoviaudaz.es/la-ciudad-de-segovia-con-un-idioma-propio-y-una-tradicion-centenaria-que-protagoniza-un-cupon-de-la-once/",
-  "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-15T05:31:18.336Z",
-  "motivo": "sin respuesta"
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:10.910Z"
  },
  "b96600ded931b651": {
   "url": "https://iusegovia.es/sg/2026/12/iu-critica-al-alcalde-de-el-espinar-por-seguir-defendiendo-al-edil-que-dio-positivo-en-alcoholemia/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:03.408Z"
+ },
+ "d6e502c532e67a55": {
+  "url": "https://www.elnortedecastilla.es/segovia/condenado-colarse-vivienda-segovia-esconderse-desnudo-vestidor-20261215093948-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:49.258Z"
+ },
+ "54b7ff9afd376e1e": {
+  "url": "https://www.elnortedecastilla.es/segovia/condenada-robar-champus-jamon-embutidos-carrito-bebe-20261215110125-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:49.259Z"
+ },
+ "aefaa2bcc003d9d3": {
+  "url": "https://www.elnortedecastilla.es/segovia/camara-comercio-entrega-galardones-reivindicaciones-empresariales-20261215103232-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:49.619Z"
+ },
+ "30af188caa6a347b": {
+  "url": "https://eladelantado.com/segovia/2026/12/15/condenada-por-el-intento-de-robo-de-42-paquetes-de-jamon-curado-en-un-supermercado-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:49.676Z"
+ },
+ "e0958b26d816f14a": {
+  "url": "https://www.dipsegovia.es/noticias/-/asset_publisher/1xkM/content/miguel-%C3%A1ngel-de-vicente-encabeza-una-nueva-toma-de-posesi%C3%B3n-en-la-diputaci%C3%B3n-de-segovia-protagonizada-por-cinco-trabajadores",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:50.269Z"
+ },
+ "bb2b1f48fbf2453a": {
+  "url": "https://www.psoesegovia.es/el-grupo-socialista-reclama-un-plan-provincial-para-mejorar-la-seguridad-de-los-peatones-en-las-travesias-de-los-pueblos-2/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:50.493Z"
+ },
+ "9780b4a1a96447db": {
+  "url": "https://www.eldiasegovia.es/noticia/zecbf5536-95b5-4abf-abff35ec3289a64d/202612/el-psoe-reclama-un-plan-para-mejorar-la-seguridad-de-peatones",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:50.552Z"
+ },
+ "a9886853b962fe91": {
+  "url": "https://www.eldiasegovia.es/noticia/zbfb41edb-4564-4c5b-bb88b72fe2846434/202612/cinco-nuevos-trabajadores-toman-posesion-en-la-diputacion",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:50.558Z"
+ },
+ "8b5e02c985fe232a": {
+  "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/cupon-domingo-prorroga-caracter-festivo-cantalejo-fiestas-que-extenderan-concentracion-motera-leyenda_202612156b20fa6e5803b0e4e1d45160.html",
   "ok": false,
   "intentos": 1,
-  "ultimo": "2026-12-15T05:31:27.908Z",
-  "motivo": "sin respuesta"
+  "ultimo": "2026-12-16T01:28:50.838Z",
+  "motivo": "texto corto (89)"
+ },
+ "dcc9b460a62d0ade": {
+  "url": "https://www.eldiasegovia.es/noticia/z10cb42c2-40b2-41c1-a87c3d80f4b5520c/202612/uno-de-los-equipos-implicados-en-la-pelea-pide-dar-su-version",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:50.890Z"
+ },
+ "ee17fc1aa524b30b": {
+  "url": "https://eladelantado.com/segovia/2026/12/15/la-junta-refuerza-el-firme-de-las-travesias-de-nava-de-la-asuncion-con-una-actuacion-en-las-carreteras-sg-342-y-sg-343/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:51.098Z"
+ },
+ "892d0034bfcd9a47": {
+  "url": "https://eladelantado.com/segovia/2026/12/15/sanz-feijoo-representa-la-garantia-para-abrir-una-nueva-etapa-politica-en-espana/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:51.246Z"
+ },
+ "2a4c7f704b9c3f9b": {
+  "url": "https://www.eldiasegovia.es/noticia/z8e647796-83d0-4803-9c983e782256551f/202612/sepulveda-recupera-su-tradicional-vaquilla-de-carnaval",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:51.512Z"
+ },
+ "e979cae332804639": {
+  "url": "https://www.eldiasegovia.es/noticia/z93442d4f-cc0c-4d7f-813499f1a6ccde8b/202612/el-psoe-denuncia-incumplimiento-de-las-promesas-de-mazarias",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:51.530Z"
+ },
+ "2f2b1e645ed83380": {
+  "url": "https://www.psoesegovia.es/mazarias-un-alcalde-provisional-que-incumple-sus-promesas-y-esta-anclado-en-el-conflicto-permanente/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:51.801Z"
+ },
+ "316f6dab4e042ef1": {
+  "url": "https://eladelantado.com/provincia/2026/12/15/aprobada-en-las-cortes-una-propuesta-para-rehabilitar-el-firme-de-la-carretera-sg-500-entre-avila-y-el-espinar/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:51.921Z"
+ },
+ "ce72f4d0aea670a2": {
+  "url": "https://eladelantado.com/segovia/2026/12/15/las-reservas-de-agua-siguen-sin-recuperarse-en-segovia-pese-a-las-lluvias-de-noviembre/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:51.943Z"
+ },
+ "8754f503c5439cf3": {
+  "url": "https://segoviaudaz.es/un-atropello-en-un-paso-de-peatones-deja-un-herido-en-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:51.959Z"
+ },
+ "01e14a0d9eac89f6": {
+  "url": "https://www.tribunasegovia.com/noticias/470548/segovia-reivindica-las-malas-hierbas-como-buenezas-en-su-calendario-medioambiental-de-2027",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:52.071Z"
+ },
+ "4528943da06121d0": {
+  "url": "https://www.elnortedecastilla.es/segovia/asfaltado-meliton-martin-provoca-atascos-zona-norte-20261215210121-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:52.189Z"
+ },
+ "925290a0c202c1aa": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/15/aprobadas-sin-cambios-las-cuentas-de-presidencia-economia-y-agricultura/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:52.336Z"
+ },
+ "57cee8642f4df6b7": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/15/detenido-el-sospechoso-de-matar-a-un-joven-en-ciudad-rodrigo-salamanca-el-ano-pasado/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:52.367Z"
+ },
+ "c3cdf6cabc0bc0c5": {
+  "url": "https://eladelantado.com/segovia/2026/12/15/concluyen-los-trabajos-de-asfaltado-de-la-glorieta-de-meliton-martin/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:52.542Z"
+ },
+ "10cc387d71928dfe": {
+  "url": "https://www.elnortedecastilla.es/segovia/nuevo-mercadona-cuellar-abrir-puertas-verano-2027-20261215201327-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:52.566Z"
+ },
+ "a4aec0803c801e1e": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/15/el-infocal-se-refuerza-con-89-cuadrillas-operativas-todo-el-ano/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:52.734Z"
+ },
+ "876081cd131e3b3a": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/15/sacyl-convoca-1-150-plazas-de-empleo-publico-en-24-categorias/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:52.837Z"
+ },
+ "1282db09fbd35107": {
+  "url": "https://segoviaudaz.es/una-tradicion-que-parecia-perdida-vuelve-a-cobrar-vida-en-sepulveda/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:52.893Z"
+ },
+ "a81d0474f4334d71": {
+  "url": "https://www.eldiasegovia.es/noticia/z866bd08f-cfa8-4223-96c90f47ee2727f4/202612/atascos-en-las-horas-punta-por-el-asfaltado-de-meliton-martin",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:53.011Z"
+ },
+ "727de542a2105777": {
+  "url": "https://www.elnortedecastilla.es/segovia/cuellar-amplia-reforma-piscina-infantil-inversion-100000-20261215180257-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:53.122Z"
+ },
+ "fc683651fc7c1ffc": {
+  "url": "https://www.tribunasegovia.com/noticias/470546/segovia-ya-tiene-su-juego-de-mesa-con-37-negocios-locales-en-el-tablero",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:53.147Z"
+ },
+ "9f923fc3612fa19d": {
+  "url": "https://www.eldiasegovia.es/noticia/z9c4c0708-32c0-4492-b38846b1afd6f3f9/202612/vox-propone-crear-un-sello-provincial-para-impulsar-el-turismo",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:53.468Z"
+ },
+ "58e17abc32d3931d": {
+  "url": "https://www.elnortedecastilla.es/segovia/segovia-estrena-propio-juego-mesa-navidades-20261215160402-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:53.485Z"
+ },
+ "bd33be4ed6c4c958": {
+  "url": "https://eladelantado.com/segovia/2026/12/15/la-delegacion-territorial-rinde-homenaje-a-170-trabajadores/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:53.526Z"
+ },
+ "2390ba509dc856cd": {
+  "url": "https://www.tribunasegovia.com/noticias/470545/la-magia-de-la-navidad-en-los-barrios-de-segovia",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:53.841Z"
+ },
+ "88e48a7e0750370b": {
+  "url": "https://www.cope.es/emisoras/castilla-y-leon/segovia-provincia/segovia/noticias/experto-avisa-riesgos-niebla-frio-mejor-seria-vacunarse-gripe-20261215_3494294.html",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:53.862Z"
+ },
+ "fabb988171a4b6b3": {
+  "url": "https://eladelantado.com/provincia/2026/12/15/el-ayuntamiento-de-otero-de-herreros-prohibe-el-riego-y-el-lavado-de-coches/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:53.918Z"
+ },
+ "97ddf7237655ce06": {
+  "url": "https://eladelantado.com/provincia/2026/12/15/la-junta-destina-63-21649-euros-a-apoyar-cuatro-festivales-culturales-en-la-provincia-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:54.010Z"
+ },
+ "d858938d5a8c7b49": {
+  "url": "https://www.elnortedecastilla.es/segovia/vox-exige-retirada-sistema-apertura-tarjeta-contenedores-20261215133901-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:54.142Z"
+ },
+ "1a9068241cfe4f94": {
+  "url": "https://www.elnortedecastilla.es/segovia/oscar-gil-pide-angeles-san-rafael-reconocido-20261215130911-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:54.263Z"
+ },
+ "a4fa2866918026ad": {
+  "url": "https://www.elnortedecastilla.es/segovia/equipos-pelea-partido-futbol-pide-investigacion-decidir-20261215125655-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:54.389Z"
+ },
+ "22d68152671f575d": {
+  "url": "https://www.eldiasegovia.es/noticia/z05626a61-11b7-4b6e-b16f3187830c6b53/202612/monumentos-tradicion-y-comercio-invitan-a-el-juego-de-segovia",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:54.463Z"
+ },
+ "74535286bf35c8a3": {
+  "url": "https://segoviaudaz.es/los-nombres-propios-de-la-excelencia-empresarial-en-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:54.673Z"
+ },
+ "db4de20196a588a9": {
+  "url": "https://eladelantado.com/provincia/2026/12/15/la-junta-refuerza-el-firme-de-las-travesias-de-nava-de-la-asuncion-con-una-actuacion-en-las-carreteras-sg-342-y-sg-343/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:54.812Z"
+ },
+ "a36468bec35c59d7": {
+  "url": "https://www.eldiasegovia.es/noticia/z0776eff2-bf33-404f-9bbe63c87b2465f0/202612/carrefour-abre-su-nuevo-supermercado-en-la-calle-real",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-16T01:28:55.087Z",
+  "motivo": "texto corto (0)"
+ },
+ "30e97ce3b0eafa74": {
+  "url": "https://segoviaudaz.es/buscyl-ya-tiene-fecha-para-estrenar-su-nueva-aplicacion/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:55.475Z"
+ },
+ "021666ae031883cd": {
+  "url": "https://www.eldiasegovia.es/noticia/z75915d89-34f5-47e1-8e824aaa6bde8b50/202612/palazuelos-celebra-la-festividad-de-la-esperanza",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:55.708Z"
+ },
+ "89d7e833bd3525a1": {
+  "url": "https://ppsegovia.com/el-pp-analiza-en-su-comite-ejecutivo-provincial-los-buenos-resultados-de-las-elecciones-generales-y-agradece-el-trabajo-de-toda-la-organizacion/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:56.125Z"
+ },
+ "8e3516dda7d87911": {
+  "url": "https://www.eldiasegovia.es/noticia/z662ec952-4baf-45f8-a4efc10dfa27fc4d/202612/programacion-de-invierno-en-el-g-menendez-pidal-de-el-espinar",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:56.132Z"
+ },
+ "15824ec771b048b1": {
+  "url": "https://www.eldiasegovia.es/noticia/z911407f6-38cc-4be0-a64ed9335a172af2/202612/cantalejo-en-un-cupon-de-la-once",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:56.402Z"
+ },
+ "bc1b4d2e0808e8f0": {
+  "url": "https://eladelantado.com/provincia/2026/12/15/miguel-fernandez-ortiz-nuevo-presidente-de-codinse/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:56.572Z"
+ },
+ "249835d2982f525c": {
+  "url": "https://www.eldiasegovia.es/noticia/zc1155cb5-81cb-4258-a92f6120c187e958/202612/la-diputacion-lleva-la-magia-a-mas-de-50-pueblos-en-navidad",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:56.807Z"
+ },
+ "da1542db8d89b3b5": {
+  "url": "https://www.eldiasegovia.es/noticia/zae659f5e-6c57-42b6-b7ed60d86ec7f2c1/202612/miguel-fernandez-ortiz-nuevo-presidente-de-codinse",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:57.147Z"
+ },
+ "e369bd397c8eabbb": {
+  "url": "https://segoviaudaz.es/segovia-estrena-su-propio-juego-de-mesa-el-regalo-mas-original-para-esta-navidad/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:57.189Z"
+ },
+ "c3aa5eb21dd36e13": {
+  "url": "https://www.tribunasegovia.com/noticias/470433/el-centenario-de-la-ciudad-de-cantalejo-y-su-lenguaje-propio-protagonizan-el-cupon-de-la-once",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:57.201Z"
+ },
+ "0957c928435cf2a3": {
+  "url": "https://www.elnortedecastilla.es/segovia/pueblo-segovia-crea-agrupacion-proteccion-civil-preservar-20261215094041-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:57.296Z"
+ },
+ "ba60caebc1e87644": {
+  "url": "https://www.elnortedecastilla.es/segovia/segovia-gana-poblacion-municipios-pierde-habitantes-20261215093841-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:57.330Z"
+ },
+ "ef152b9dfe440627": {
+  "url": "https://eladelantado.com/provincia/2026/12/15/la-diputacion-impulsa-las-artes-escenicas-con-dos-nuevas-convocatorias/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:57.707Z"
+ },
+ "67c300e6bc6b9e07": {
+  "url": "https://eladelantado.com/provincia/2026/12/15/el-hielo-afecta-a-varios-tramos-de-carreteras-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:28:58.114Z"
+ },
+ "a7bc122e3cb3ba8b": {
+  "url": "https://www.elnordestedesegovia.es/reportajes/1843-duelo-en-navidad-como-afrontarlo-segun-el-eaps-de-segovia",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:00.092Z"
+ },
+ "d68344f4eab05868": {
+  "url": "https://segoviaudaz.es/un-pueblo-de-segovia-se-cuela-entre-los-mas-frios-de-espana-y-no-es-cuellar/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:00.434Z"
+ },
+ "63924afa95db4415": {
+  "url": "https://segoviaudaz.es/sanidad-convoca-1-150-plazas-de-empleo-publico-en-castilla-y-leon-para-24-categorias-profesionales/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:00.629Z"
+ },
+ "b4d8c7dd64d3c8c3": {
+  "url": "https://www.eldiasegovia.es/noticia/z5ea80821-c4d2-475d-93d4324b03a5f3a4/202612/un-sello-para-el-talento-y-la-vocacion-de-servicio",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:00.809Z"
+ },
+ "87374adf4689a582": {
+  "url": "https://www.eldiasegovia.es/noticia/z23b46cfd-34b6-482a-acdd59727eb3f05f/202612/virginia-rodero-canta-sin-mascaras",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:01.079Z"
+ },
+ "0c2e143ed5037d31": {
+  "url": "https://segoviaudaz.es/los-gentilicios-de-segovia-mas-curiosos-y-que-quiza-con-conocias/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:01.333Z"
+ },
+ "d170f4a26ac99d35": {
+  "url": "https://www.eldiasegovia.es/noticia/zf4e703f0-3732-4f4e-965c50785a0f2d3a/202612/la-consejera-eleva-a-9-millones-la-nueva-estacion-de-autobuses",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:01.480Z"
+ },
+ "99b9c9809ac7c6c3": {
+  "url": "https://www.eldiasegovia.es/noticia/zd6557f7b-3dbb-4efa-98357eaaceb164f8/202612/la-sociedad-del-puerto-seco-solicitara-ya-acceso-a-la-via",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:01.749Z"
+ },
+ "332988d8de1562e3": {
+  "url": "https://www.eldiasegovia.es/noticia/z2cf6326c-00f3-4673-8e7ed348804d178f/202612/la-junta-reparara-4-7-kilometros-en-la-autovia-de-pinares",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:01.836Z"
+ },
+ "45e005b0dff65d36": {
+  "url": "https://www.eldiasegovia.es/noticia/z39d5f2ae-3d1a-432e-a13f63a44ba220e6/202612/amapola-22-anos-de-cosmetica-natural-desde-san-cristobal",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:02.228Z"
+ },
+ "ddc0b9b40a63db54": {
+  "url": "https://segoviaudaz.es/los-pueblos-de-segovia-en-los-que-podria-nevar-este-domingo/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:02.244Z"
+ },
+ "2042198310c8976a": {
+  "url": "https://www.eldiasegovia.es/noticia/zac1188a7-ca2f-4c56-9ecfd296d1e64c4c/202612/asi-se-prepara-la-carretera-para-el-invierno-en-segovia",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:02.435Z"
+ },
+ "9b3e1235258d59f6": {
+  "url": "https://www.eldiasegovia.es/noticia/z3e44f117-c547-441d-91b23b6c685d353f/202612/la-edad-media-para-comprar-una-casa-en-segovia-es-de-51-anos",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:02.466Z"
+ },
+ "246b46b9ae1d0c16": {
+  "url": "https://www.eldiasegovia.es/noticia/zf73fc81a-2995-4de5-8a3fd2ada7ecbd2d/202612/san-cristobal-destina-800-000-a-inversiones-en-2027",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:02.550Z"
+ },
+ "4f88a52ddfbd89b4": {
+  "url": "https://www.eldiasegovia.es/noticia/z867194dc-ceda-4196-8baf5d639f410e09/202612/otero-de-herreros-prohibe-el-riego-y-el-lavado-de-coches",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:02.886Z"
+ },
+ "10e7588e34f43916": {
+  "url": "https://www.ondacero.es/podcast/emisoras/valladolid/castilla-leon-onda/castilla-leon-onda-14122026_202612146b1fe9441b8d0f0007e59863.html",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-16T01:29:02.960Z",
+  "motivo": "texto corto (89)"
+ },
+ "f17759ad2a5302eb": {
+  "url": "https://segoviaudaz.es/estos-son-los-cortes-de-trafico-que-afectan-a-segovia-esta-semana/",
+  "ok": true,
+  "ultimo": "2026-12-16T01:29:03.845Z"
+ },
+ "ccfef532dbfb28f4": {
+  "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/brujula-castilla-leon-14122026_202612146b202d49dd0ab0e493e7c7a5.html",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-16T01:29:04.012Z",
+  "motivo": "texto corto (89)"
  }
 }
