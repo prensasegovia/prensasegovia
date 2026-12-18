@@ -6943,8 +6943,8 @@
  "750a27d41228a8a1": {
   "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/comienza-operacion-salida-navidades-que-movilizaran-350000-vehiculos-provincia_202612186b251d1bd170b0e4aa3d50f4.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-18T14:14:25.827Z",
+  "intentos": 2,
+  "ultimo": "2026-12-18T19:10:16.808Z",
   "motivo": "texto corto (89)"
  },
  "2830c0c2c8fce729": {
@@ -7115,15 +7115,15 @@
  "505ad7c241a1043e": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/brujula-castilla-leon-17122026_202612176b240c30d170b0e46d3b50f4.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-18T14:14:34.419Z",
+  "intentos": 2,
+  "ultimo": "2026-12-18T19:10:17.782Z",
   "motivo": "texto corto (89)"
  },
  "b29201945d995c2f": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/castilla-leon-onda/castilla-leon-onda-17122026_202612176b23e0461c661c0007dba3b3.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-18T14:14:34.530Z",
+  "intentos": 2,
+  "ultimo": "2026-12-18T19:10:17.995Z",
   "motivo": "texto corto (89)"
  },
  "77865dc5e67162af": {
@@ -7143,9 +7143,37 @@
  },
  "1082fd1add96bc31": {
   "url": "https://segoviaudaz.es/la-falta-de-trabajadores-y-la-rentabilidad-los-grandes-retos-del-turismo-rural-en-segovia/",
-  "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-18T14:14:50.918Z",
-  "motivo": "sin respuesta"
+  "ok": true,
+  "ultimo": "2026-12-18T19:10:20.582Z"
+ },
+ "c98bdd3fed8b150a": {
+  "url": "https://www.elnortedecastilla.es/segovia/alvarito-anos-cuerda-rato-cabeza-pasa-seguir-20261218155102-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-18T19:10:17.058Z"
+ },
+ "6f1ffb084cb5f3cb": {
+  "url": "https://eladelantado.com/segovia/2026/12/18/segovia-busca-formulas-para-que-la-comunicacion-no-falle-durante-una-emergencia/",
+  "ok": true,
+  "ultimo": "2026-12-18T19:10:17.264Z"
+ },
+ "532d15f117a49a30": {
+  "url": "https://eladelantado.com/segovia/2026/12/18/la-visita-del-papa-leon-xiv-y-el-ano-jubilar-sanjuanista-centran-la-actividad-diocesana/",
+  "ok": true,
+  "ultimo": "2026-12-18T19:10:17.345Z"
+ },
+ "33843b5682a22905": {
+  "url": "https://www.eldiasegovia.es/noticia/ze9e809b3-231d-4c32-92a6a1e67ff7bed8/202612/muere-el-politico-segoviano-jose-antonio-perez-gallego",
+  "ok": true,
+  "ultimo": "2026-12-18T19:10:17.958Z"
+ },
+ "147853f6f113f0b3": {
+  "url": "https://segoviaudaz.es/siete-corales-llevaran-la-musica-navidena-a-las-iglesias-y-plazas-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-18T19:10:20.322Z"
+ },
+ "37657a7d3b4fcba9": {
+  "url": "https://segoviaudaz.es/y-si-las-mujeres-de-don-juan-tenorio-pudieran-contar-su-historia/",
+  "ok": true,
+  "ultimo": "2026-12-18T19:10:24.535Z"
  }
 }
