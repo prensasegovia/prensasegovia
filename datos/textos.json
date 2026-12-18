@@ -6971,8 +6971,8 @@
  "856b17d109d589d3": {
   "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/estrada-nuevas-tecnologias-deben-suponer-mejora-calidad-asistencial-maxima-seguridad-paciente_202612176b23cbb91c661c0007dba33c.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-17T21:26:43.107Z",
+  "intentos": 3,
+  "ultimo": "2026-12-18T00:54:22.648Z",
   "motivo": "texto corto (89)"
  },
  "43c7bd6eb6ac92a7": {
@@ -7184,5 +7184,10 @@
   "url": "https://segoviaudaz.es/la-real-fabrica-de-cristales-de-la-granja-recibira-400-000-euros-para-mantener-su-actividad/",
   "ok": true,
   "ultimo": "2026-12-17T21:26:57.775Z"
+ },
+ "3a56537f9b184604": {
+  "url": "https://www.elnortedecastilla.es/promocionales/nociones-basicas-sobre-hipotecas-bancos-bitcoin-cuidar-20261218224623-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-18T00:54:22.613Z"
  }
 }
