@@ -6948,22 +6948,22 @@
  "b20c0116dc7d2db7": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/castilla-leon-onda/castilla-leon-onda-18122026_202612186b25364dd170b0e4383e50f4.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-19T14:28:30.740Z",
+  "intentos": 3,
+  "ultimo": "2026-12-19T18:40:51.737Z",
   "motivo": "texto corto (89)"
  },
  "dcaf57cc8bf3a64e": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/legua-especial-igp-lechazo-castilla-leon-18122026_202612186b2557a2712fdb0007eba69b.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-19T14:28:30.700Z",
+  "intentos": 3,
+  "ultimo": "2026-12-19T18:40:52.175Z",
   "motivo": "texto corto (89)"
  },
  "e20002f9a64c1dc1": {
   "url": "https://eladelantado.com/suplementos/2026/12/19/navidad-en-segovia-2027/",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-19T14:28:29.725Z",
+  "intentos": 3,
+  "ultimo": "2026-12-19T18:40:51.504Z",
   "motivo": "texto corto (103)"
  },
  "d92b74ab6d51773b": {
@@ -6994,9 +6994,9 @@
  "4075f2c7659d78d9": {
   "url": "https://lavozdeelespinar.es/papanoelada-motera-2027-en-el-espinar/",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-19T14:28:28.066Z",
-  "motivo": "texto corto (0)"
+  "intentos": 2,
+  "ultimo": "2026-12-19T18:40:49.128Z",
+  "motivo": "texto corto (134)"
  },
  "1035e0e842aac92d": {
   "url": "https://eladelantado.com/provincia/2026/12/19/sepulveda-recupera-la-tradicional-vaquilla-de-carnaval/",
@@ -7065,9 +7065,52 @@
  },
  "69153e53dc001049": {
   "url": "https://www.psoesegovia.es/el-psoe-de-segovia-aprueba-en-su-comite-exigir-que-se-mantengan-los-descuentos-del-avant-durante-todo-2027-y-reclama-al-pp-y-vox-que-apoyen-su-continuidad/",
-  "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-19T14:28:37.953Z",
-  "motivo": "fetch failed"
+  "ok": true,
+  "ultimo": "2026-12-19T18:40:49.696Z"
+ },
+ "c343be9a190a27e9": {
+  "url": "https://www.elnortedecastilla.es/segovia/segovia-alerta-amarilla-rachas-viento-kilometros-hora-20261219160359-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-19T18:40:48.577Z"
+ },
+ "a98f2bd979d593a0": {
+  "url": "https://segoviaudaz.es/la-magia-toma-los-pueblos-de-segovia-esta-navidad-con-18-artistas-de-dentro-y-fuera-de-espana/",
+  "ok": true,
+  "ultimo": "2026-12-19T18:40:50.568Z"
+ },
+ "96eed8870a2b4820": {
+  "url": "https://www.eldiasegovia.es/noticia/z04facb30-98de-4183-b19a568128df811e/202612/manueco-celebra-que-el-gobierno-de-feijoo-sera-una-realidad",
+  "ok": true,
+  "ultimo": "2026-12-19T18:40:50.766Z"
+ },
+ "fb1eb64c03f57628": {
+  "url": "https://escuellar.es/el-colegio-san-gil-y-el-racing-cuellar-suman-mas-de-1-000-euros-a-beneficio-del-movimiento-movember/",
+  "ok": true,
+  "ultimo": "2026-12-19T18:40:51.488Z"
+ },
+ "758f8b977e26ea0b": {
+  "url": "https://escuellar.es/stop-biogas-campaspero-analiza-en-una-charla-los-impactos-ambientales-y-en-la-salud-de-las-plantas-de-biogas/",
+  "ok": true,
+  "ultimo": "2026-12-19T18:40:51.489Z"
+ },
+ "07e575c068ec6ef0": {
+  "url": "https://www.eldiasegovia.es/noticia/zfff92df7-983e-4ba3-a5eaa49fe0cb5c22/202612/caritas-invita-a-reflexionar-sobre-el-derecho-a-un-hogar",
+  "ok": true,
+  "ultimo": "2026-12-19T18:40:52.098Z"
+ },
+ "9217a26b3bf60867": {
+  "url": "https://segoviaudaz.es/la-catedral-acogera-la-entrega-de-la-luz-de-la-paz-de-belen-de-los-scouts-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-19T18:40:52.168Z"
+ },
+ "5a26145209a4a91f": {
+  "url": "https://segoviaudaz.es/asi-sera-el-dispositivo-de-seguridad-para-la-tardebuena-la-san-silvestre-y-la-cabalgata-en-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-19T18:40:53.715Z"
+ },
+ "e4cfcc8d2ea513b8": {
+  "url": "https://segoviaudaz.es/ocu-analiza-las-claves-para-ahorrar-en-la-factura-de-la-luz-y-proteger-los-derechos-de-los-consumidores/",
+  "ok": true,
+  "ultimo": "2026-12-19T18:40:55.540Z"
  }
 }
