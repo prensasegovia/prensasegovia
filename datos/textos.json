@@ -1,60 +1,10 @@
 {
- "aaa5b2cbdeeea2c7": {
-  "url": "https://www.elnortedecastilla.es/segovia/triatleta-marina-munoz-pregonera-proximas-fiestas-cuellar-20261128115851-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-28T12:10:42.980Z"
- },
- "9adf853b9b863456": {
-  "url": "https://www.elnortedecastilla.es/segovia/empecemos-trabajar-juntos-podremos-sacar-20261128103844-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-28T12:10:43.031Z"
- },
- "94dd012344c6545f": {
-  "url": "https://www.elnortedecastilla.es/segovia/cuellar-aprueba-presupuesto-once-millones-euros-2027-20261128092513-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-28T12:10:43.449Z"
- },
- "1b8cf300285ecbd5": {
-  "url": "https://www.elnortedecastilla.es/segovia/tiempo-cogimos-mania-fisica-quimica-20261128092032-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-28T12:10:43.483Z"
- },
- "7930dca2c7367990": {
-  "url": "https://eladelantado.com/deportes/2026/11/27/segovia-homenajea-marina-munoz/",
-  "ok": true,
-  "ultimo": "2026-11-28T12:10:43.614Z"
- },
- "811ce14dc571792c": {
-  "url": "https://lavozdeelespinar.es/aprobado-el-presupuesto-de-el-espinar-para-2027-con-la-mayor-cuantia-de-la-historia/",
-  "ok": true,
-  "ultimo": "2026-11-28T12:10:43.684Z"
- },
  "559440b350490475": {
   "url": "https://eladelantado.com/suplementos/2026/11/28/feria-navidena-de-san-andres-de-turegano-2026/",
   "ok": false,
   "intentos": 3,
   "ultimo": "2026-11-29T01:30:19.072Z",
   "motivo": "texto corto (103)"
- },
- "0ef02c5bb86d6bf3": {
-  "url": "https://www.dipsegovia.es/noticias/-/asset_publisher/1xkM/content/la-diputaci%C3%B3n-de-segovia-abre-la-convocatoria-para-participar-en-la-vigesimosegunda-campa%C3%B1a-de-animaci%C3%B3n-a-la-lectura-en-bibliotecas-p%C3%BAblicas",
-  "ok": true,
-  "ultimo": "2026-11-28T12:10:44.179Z"
- },
- "9c8a113b5f0b23c2": {
-  "url": "https://www.cope.es/emisoras/castilla-y-leon/segovia-provincia/segovia/noticias/teresa-laura-historia-madre-hija-compartiran-mesa-electoral-segovia-raro-pase-20261128_3483772.html",
-  "ok": true,
-  "ultimo": "2026-11-28T12:10:44.413Z"
- },
- "973f55fbddf4ab99": {
-  "url": "https://segoviaudaz.es/un-nuevo-aliado-desde-el-aire-para-salvar-vidas-en-segovia/",
-  "ok": true,
-  "ultimo": "2026-11-28T12:10:44.498Z"
- },
- "8c875da13d147578": {
-  "url": "https://escuellar.es/el-racing-cuellar-ahonda-su-mala-racha-tras-perder-6-0-ante-el-valladolid-sport-sala/",
-  "ok": true,
-  "ultimo": "2026-11-28T12:10:46.921Z"
  },
  "33c51923b8664867": {
   "url": "https://www.elnortedecastilla.es/segovia/dos-personas-resultan-heridas-tras-chocar-dos-20261128184642-nt.html",
@@ -6998,22 +6948,22 @@
  "b20c0116dc7d2db7": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/castilla-leon-onda/castilla-leon-onda-18122026_202612186b25364dd170b0e4383e50f4.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-19T08:22:49.450Z",
+  "intentos": 2,
+  "ultimo": "2026-12-19T14:28:30.740Z",
   "motivo": "texto corto (89)"
  },
  "dcaf57cc8bf3a64e": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/legua-especial-igp-lechazo-castilla-leon-18122026_202612186b2557a2712fdb0007eba69b.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-19T08:22:49.473Z",
+  "intentos": 2,
+  "ultimo": "2026-12-19T14:28:30.700Z",
   "motivo": "texto corto (89)"
  },
  "e20002f9a64c1dc1": {
   "url": "https://eladelantado.com/suplementos/2026/12/19/navidad-en-segovia-2027/",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-19T08:22:49.848Z",
+  "intentos": 2,
+  "ultimo": "2026-12-19T14:28:29.725Z",
   "motivo": "texto corto (103)"
  },
  "d92b74ab6d51773b": {
@@ -7025,5 +6975,99 @@
   "url": "https://www.eldiasegovia.es/noticia/zcc1ca850-d0f1-4823-8f9e3173219f877a/202612/la-cuarta-copa-de-galgos-en-campo-abierto-reune-diez-clubes",
   "ok": true,
   "ultimo": "2026-12-19T08:22:50.643Z"
+ },
+ "8cecde3c61932688": {
+  "url": "https://www.elnortedecastilla.es/segovia/cuellar-creara-parque-130-almendros-cuatro-zonas-20261219145952-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:27.671Z"
+ },
+ "808e7210ecfbb206": {
+  "url": "https://www.elnortedecastilla.es/segovia/diocesis-destina-dos-millones-euros-conservacion-patrimonio-20261219145702-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:27.715Z"
+ },
+ "2e59ad5488f135d7": {
+  "url": "https://www.elnortedecastilla.es/segovia/cristiano-pueblo-diocesis-dejaremos-acompanarlo-20261219145459-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:27.716Z"
+ },
+ "4075f2c7659d78d9": {
+  "url": "https://lavozdeelespinar.es/papanoelada-motera-2027-en-el-espinar/",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-19T14:28:28.066Z",
+  "motivo": "texto corto (0)"
+ },
+ "1035e0e842aac92d": {
+  "url": "https://eladelantado.com/provincia/2026/12/19/sepulveda-recupera-la-tradicional-vaquilla-de-carnaval/",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:28.430Z"
+ },
+ "61c777b886f322dc": {
+  "url": "https://eladelantado.com/provincia/2026/12/19/junta-y-asetur-estudian-nuevas-vias-de-colaboracion/",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:28.515Z"
+ },
+ "f9a2e13f05edf1e4": {
+  "url": "https://eladelantado.com/segovia/2026/12/19/la-diputacion-convoca-la-xxxvii-edicion-del-premio-internacional-de-poesia-jaime-gil-de-biedma/",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:28.528Z"
+ },
+ "e97bdec6634aec91": {
+  "url": "https://www.elnortedecastilla.es/segovia/diputacion-destina-450000-euros-apoyo-pueblos-atencion-20261219122126-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:28.556Z"
+ },
+ "f01590dc487d8985": {
+  "url": "https://eladelantado.com/provincia/2026/12/19/navalmanzano-homenajeo-a-regina-y-sus-109-anos-de-vida/",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:28.796Z"
+ },
+ "0d9bb01c4898d94d": {
+  "url": "https://www.eldiasegovia.es/noticia/z0f261351-497a-488b-a1e27a73066231d2/202612/el-psoe-preocupado-por-si-eliminan-los-descuentos-en-avant",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:29.098Z"
+ },
+ "2134a5ad0af553a5": {
+  "url": "https://www.cope.es/emisoras/castilla-y-leon/segovia-provincia/segovia/noticias/andres-ortega-valora-beneficios-futuro-puerto-seco-segovia-acercar-aduana-empresas-20261219_3496515.html",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:29.280Z"
+ },
+ "6c6d0bedbf81369e": {
+  "url": "https://www.cope.es/emisoras/castilla-y-leon/zamora-provincia/zamora/deportes-cope-zamora/noticias/agenda-polideportiva-semana-zamora-19-20-diciembre-2026-20261219_3496806.html",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:29.398Z"
+ },
+ "2767e4ff370f5e15": {
+  "url": "https://segoviaudaz.es/cual-es-el-pueblo-de-segovia-que-ha-ganado-mas-poblacion/",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:30.012Z"
+ },
+ "f345c06b75474885": {
+  "url": "https://www.eldiasegovia.es/noticia/z4691e346-ade5-4589-8e07aae3114063c5/202612/la-diputacion-firma-cinco-convenios-de-emergencias-y-vialidad",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:30.024Z"
+ },
+ "f80e2d0f8624085d": {
+  "url": "https://segoviaudaz.es/el-premio-jaime-gil-de-biedma-abre-el-plazo-para-recibir-poemarios-hasta-el-31-de-marzo/",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:30.252Z"
+ },
+ "d215abb0ee9008e9": {
+  "url": "https://segoviaudaz.es/fuentesauco-celebrara-con-un-concierto-el-regreso-de-su-organo-historico/",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:30.262Z"
+ },
+ "87e1e9cb8617f3ef": {
+  "url": "https://www.eldiasegovia.es/noticia/z14745331-7d97-439a-803000be63e1916e/202612/la-proxima-feria-de-empleo-rural-sera-en-ayllon-el-18-de-marzo",
+  "ok": true,
+  "ultimo": "2026-12-19T14:28:30.870Z"
+ },
+ "69153e53dc001049": {
+  "url": "https://www.psoesegovia.es/el-psoe-de-segovia-aprueba-en-su-comite-exigir-que-se-mantengan-los-descuentos-del-avant-durante-todo-2027-y-reclama-al-pp-y-vox-que-apoyen-su-continuidad/",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-19T14:28:37.953Z",
+  "motivo": "fetch failed"
  }
 }
