@@ -1,81 +1,4 @@
 {
- "a9ec57e837cec98e": {
-  "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/aseac-celebra-hoy-tradicional-cena-cierre-ano-sus-cerca-50-socios_202611276b09766af64e3b00074e0c1d.html",
-  "ok": false,
-  "intentos": 3,
-  "ultimo": "2026-11-29T09:18:28.175Z",
-  "motivo": "texto corto (89)"
- },
- "6bac78249c2f4529": {
-  "url": "https://www.elnortedecastilla.es/segovia/aneja-sigue-gimnasio-avanza-contencioso-junta-20261129100457-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-29T09:18:26.537Z"
- },
- "996dc21fb43e9a58": {
-  "url": "https://www.elnortedecastilla.es/elecciones/generales/elecciones-valladolid-palencia-segovia-resto-castilla-leon-20261129080924-di.html",
-  "ok": true,
-  "ultimo": "2026-11-29T09:18:26.606Z"
- },
- "8dac3b23e8aba7f2": {
-  "url": "https://eladelantado.com/provincia/2026/11/29/la-villa-de-coca-el-imponente-castillo-del-s-xv-i/",
-  "ok": true,
-  "ultimo": "2026-11-29T09:18:27.387Z"
- },
- "d1ae7228bf117960": {
-  "url": "https://eladelantado.com/segovia/2026/11/29/las-sinuosas-hoces-que-acompanan-al-rio-duraton-i/",
-  "ok": true,
-  "ultimo": "2026-11-29T09:18:27.404Z"
- },
- "7d1054ed5965c1b1": {
-  "url": "https://eladelantado.com/segovia/2026/11/29/manuel-buron-cristobal-colon-fue-un-personaje-de-su-epoca-que-no-viajaba-por-nuestra-geografia-sino-por-la-suya-una-geografia-mistica-y-trascendental/",
-  "ok": true,
-  "ultimo": "2026-11-29T09:18:27.405Z"
- },
- "07373fc562a2f1ec": {
-  "url": "https://eladelantado.com/segovia/2026/11/29/la-villa-de-coca-el-imponente-castillo-del-s-xv-i/",
-  "ok": true,
-  "ultimo": "2026-11-29T09:18:27.836Z"
- },
- "d07180b9560c598c": {
-  "url": "https://eladelantado.com/castilla-leon/2026/11/29/la-region-produce-un-tercio-del-total-nacional-de-pellet-186-000-toneladas/",
-  "ok": true,
-  "ultimo": "2026-11-29T09:18:27.842Z"
- },
- "fbc02ef404d3f14d": {
-  "url": "https://segoviaudaz.es/un-arbol-protagoniza-la-navidad-en-este-pueblo-de-segovia/",
-  "ok": true,
-  "ultimo": "2026-11-29T09:18:27.860Z"
- },
- "eaf06e6adebdcb24": {
-  "url": "https://segoviaudaz.es/una-navidad-llena-de-planes-en-la-ciudad-de-segovia/",
-  "ok": true,
-  "ultimo": "2026-11-29T09:18:27.875Z"
- },
- "4d6a0274a06ab650": {
-  "url": "https://eladelantado.com/provincia/2026/11/29/la-villa-celebra-los-premios-tomas-calleja-de-la-arqueologia-2026/",
-  "ok": true,
-  "ultimo": "2026-11-29T09:18:27.884Z"
- },
- "08a726f8166f74a4": {
-  "url": "https://eladelantado.com/segovia/2026/11/29/cien-anos-bajo-tu-manto-congregacion-de-hijas-de-maria-en-pinarnegrillo/",
-  "ok": true,
-  "ultimo": "2026-11-29T09:18:28.076Z"
- },
- "390b494bb3c0c938": {
-  "url": "https://eladelantado.com/provincia/2026/11/29/cien-anos-bajo-tu-manto-congregacion-de-hijas-de-maria-en-pinarnegrillo/",
-  "ok": true,
-  "ultimo": "2026-11-29T09:18:28.280Z"
- },
- "48655e4e8d46ab5e": {
-  "url": "https://eladelantado.com/provincia/2026/11/29/las-sinuosas-hoces-que-acompanan-al-rio-duraton-i/",
-  "ok": true,
-  "ultimo": "2026-11-29T09:18:28.296Z"
- },
- "dc791075bee2c4d5": {
-  "url": "https://eladelantado.com/segovia/2026/11/29/la-buena-temporada-de-jorge-oliva-abre-plazas-en-2027-cierra-su-primera-novillada-en-francia/",
-  "ok": true,
-  "ultimo": "2026-11-29T09:18:28.318Z"
- },
  "4858ad9a675a654f": {
   "url": "https://www.elnortedecastilla.es/segovia/apadefim-blinda-asistencia-usuarios-ante-escalada-costes-20261129100547-nt.html",
   "ok": true,
@@ -7047,5 +6970,109 @@
   "url": "https://eladelantado.com/segovia/2026/12/20/segovia-eleva-a-149-millones-de-euros-su-aportacion-a-la-iglesia-en-la-asignacion-tributaria/",
   "ok": true,
   "ultimo": "2026-12-20T06:54:46.474Z"
+ },
+ "d51cdc61c37e003a": {
+  "url": "https://www.europapress.es/castilla-y-leon/noticia-dos-heridos-chocar-coche-otro-aparcado-calle-antonio-machado-segovia-20261220111436.html",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-20T13:39:08.264Z",
+  "motivo": "HTTP 403"
+ },
+ "d28ec30f716c8009": {
+  "url": "https://www.elnortedecastilla.es/segovia/dos-heridos-tras-chocar-coche-aparcado-volcar-20261220113314-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:08.387Z"
+ },
+ "c8e38c30f5374aaa": {
+  "url": "https://www.elnortedecastilla.es/segovia/perico-delgado-nino-bici-nueva-20261220131148-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:08.827Z"
+ },
+ "6ca29519eaf2c513": {
+  "url": "https://eladelantado.com/segovia/2026/12/20/un-accidente-de-trafico-deja-dos-personas-heridas-tras-volcar-su-turismo-en-la-calle-antonio-machado/",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:08.983Z"
+ },
+ "a781d15f6919dcf9": {
+  "url": "https://eladelantado.com/provincia/2026/12/20/pinillos-de-polendos-vuelve-a-estrechar-lazos-con-mozambique/",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:09.674Z"
+ },
+ "8b942467125ad0b1": {
+  "url": "https://www.eldiasegovia.es/noticia/z7077aaea-9e27-4305-85252c3fe092a9ed/202612/la-diputacion-y-los-grupos-de-accion-local-hacen-balance",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:10.024Z"
+ },
+ "aacd3e5880557d5e": {
+  "url": "https://www.eldiasegovia.es/noticia/zb6cdd5af-1e85-4d10-b167fddd6faa82f1/202612/12-senales-inteligentes-evitaran-siniestros-viales-con-fauna",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:10.039Z"
+ },
+ "c3ee987450bd4e42": {
+  "url": "https://eladelantado.com/segovia/2026/12/20/el-proyecto-de-autopista-ferroviaria-madrid-alava-deja-fuera-la-estacion-de-guiomar-en-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:10.194Z"
+ },
+ "9f2d9750330102de": {
+  "url": "https://www.elnortedecastilla.es/segovia/encierros-cuellar-homenajea-enrique-madrono-tras-vida-20261220092726-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:10.249Z"
+ },
+ "284d7eeb288dd6a6": {
+  "url": "https://www.elnortedecastilla.es/segovia/comunidades-esperan-ultimo-momento-20261220092331-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:10.399Z"
+ },
+ "5874006fbcda6f9d": {
+  "url": "https://www.elnortedecastilla.es/segovia/mitad-comunidades-segovia-pendiente-renovar-contadores-agua-20261220092224-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:10.426Z"
+ },
+ "6fe15cb241a74783": {
+  "url": "https://eladelantado.com/segovia/2026/12/20/la-temporada-taurina-en-segovia-se-cierra-con-un-aumento-de-festejos-del-25-hasta-los-370/",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:11.010Z"
+ },
+ "c6b5874520943448": {
+  "url": "https://eladelantado.com/provincia/2026/12/20/bernardos-en-el-cerro-del-castillo/",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:11.570Z"
+ },
+ "23d083fea4debb53": {
+  "url": "https://segoviaudaz.es/nuevos-bonos-comercio-y-empleo-para-los-pueblos-de-segovia-en-2027/",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:11.765Z"
+ },
+ "c37ac854ff24b75a": {
+  "url": "https://www.eldiasegovia.es/noticia/z383704e4-85b9-4d60-b927511b791f589b/202612/el-turismo-rural-traslada-a-la-junta-sus-necesidades",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:12.281Z"
+ },
+ "9537103a9236d443": {
+  "url": "https://www.eldiasegovia.es/noticia/z4f7f5f1a-dc18-4ac3-a382f61aebfb4cfd/202612/seis-proyectos-de-segovia-reciben-el-reconocimiento-de-sacyl",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:12.454Z"
+ },
+ "66e1c6b25192e992": {
+  "url": "https://segoviaudaz.es/la-musica-llegara-a-hospitales-residencias-y-colegios-de-segovia-con-nuevos-proyectos/",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:13.928Z"
+ },
+ "54934cf6589aa310": {
+  "url": "https://segoviaudaz.es/este-lunes-segovia-se-une-para-apoyar-a-las-personas-con-parkinson/",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:14.487Z"
+ },
+ "a3526efcfd0c028f": {
+  "url": "https://segoviaudaz.es/la-carrera-del-pavo-de-segovia-celebrara-su-91a-edicion-en-memoria-de-angel-rojas/",
+  "ok": true,
+  "ultimo": "2026-12-20T13:39:24.061Z"
+ },
+ "7c60bc71468f29c9": {
+  "url": "https://segoviaudaz.es/dos-programas-culturales-buscan-artistas-para-llevar-espectaculos-por-toda-la-provincia/",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-20T13:39:30.401Z",
+  "motivo": "sin respuesta"
  }
 }
