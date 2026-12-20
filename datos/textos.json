@@ -1,47 +1,10 @@
 {
- "559440b350490475": {
-  "url": "https://eladelantado.com/suplementos/2026/11/28/feria-navidena-de-san-andres-de-turegano-2026/",
-  "ok": false,
-  "intentos": 3,
-  "ultimo": "2026-11-29T01:30:19.072Z",
-  "motivo": "texto corto (103)"
- },
  "a9ec57e837cec98e": {
   "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/aseac-celebra-hoy-tradicional-cena-cierre-ano-sus-cerca-50-socios_202611276b09766af64e3b00074e0c1d.html",
   "ok": false,
   "intentos": 3,
   "ultimo": "2026-11-29T09:18:28.175Z",
   "motivo": "texto corto (89)"
- },
- "89b79f6ef7473720": {
-  "url": "https://www.abc.es/espana/castilla-leon/herido-hombre-tras-caer-ala-delta-quedar-20261128214722-nt.html",
-  "ok": true,
-  "ultimo": "2026-11-29T01:30:18.314Z"
- },
- "60b84a8bbac525c1": {
-  "url": "https://eladelantado.com/segovia/2026/11/28/muestra-de-dulzaina-ciudad-de-segovia/",
-  "ok": true,
-  "ultimo": "2026-11-29T01:30:18.852Z"
- },
- "71ee74b7563f5e67": {
-  "url": "https://eladelantado.com/provincia/2026/11/28/partidos-transportistas-y-vecinos-reivindican-el-fin-de-los-peajes-en-la-provincia/",
-  "ok": true,
-  "ultimo": "2026-11-29T01:30:18.887Z"
- },
- "1c04c44843a6e1c3": {
-  "url": "https://eladelantado.com/segovia/2026/11/29/las-elecciones-generales-llaman-a-las-urnas-a-mas-de-121-000-segovianos/",
-  "ok": true,
-  "ultimo": "2026-11-29T01:30:18.887Z"
- },
- "92a0206fdbeb2a61": {
-  "url": "https://eladelantado.com/segovia/2026/11/28/samuel-ruperez-macarro-miembro-del-greim-de-riaza-rezaba-por-cada-fallecido-mientras-lo-trasladaba/",
-  "ok": true,
-  "ultimo": "2026-11-29T01:30:18.903Z"
- },
- "0928ae2b4891ceea": {
-  "url": "https://segoviaudaz.es/los-bibliobuses-llevaran-la-generacion-del-27-por-toda-la-provincia/",
-  "ok": true,
-  "ultimo": "2026-11-29T01:30:19.782Z"
  },
  "6bac78249c2f4529": {
   "url": "https://www.elnortedecastilla.es/segovia/aneja-sigue-gimnasio-avanza-contencioso-junta-20261129100457-nt.html",
@@ -7026,8 +6989,63 @@
  "88fcddd16519ee2f": {
   "url": "https://eladelantado.com/segovia/2026/12/19/visita-motera-al-capdi-los-juncos/",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-20T01:18:40.349Z",
+  "intentos": 3,
+  "ultimo": "2026-12-20T06:54:46.323Z",
   "motivo": "texto corto (284)"
+ },
+ "ece21bd230a68837": {
+  "url": "https://eladelantado.com/suplementos/2026/12/20/contadores-inteligentes-ahorrar-factura-agua/",
+  "ok": true,
+  "ultimo": "2026-12-20T06:54:45.573Z"
+ },
+ "ebe8159b073a825e": {
+  "url": "https://eladelantado.com/provincia/2026/12/20/cero-aguas-sin-depurar-un-compromiso-con-castilla-y-leon-que-avanza-firme/",
+  "ok": true,
+  "ultimo": "2026-12-20T06:54:45.884Z"
+ },
+ "7b95e02beec024e7": {
+  "url": "https://eladelantado.com/segovia/2026/12/20/como-el-pp-planea-construir-un-millon-de-viviendas/",
+  "ok": true,
+  "ultimo": "2026-12-20T06:54:45.920Z"
+ },
+ "21242f945a944af2": {
+  "url": "https://eladelantado.com/segovia/2026/12/20/democratizar-consumo-cochinillo/",
+  "ok": true,
+  "ultimo": "2026-12-20T06:54:45.920Z"
+ },
+ "9b53366316671b81": {
+  "url": "https://eladelantado.com/provincia/2026/12/20/los-municipios-segovianos-reciben-33-millones-de-euros-para-mejorar-su-ciclo-del-agua/",
+  "ok": true,
+  "ultimo": "2026-12-20T06:54:45.921Z"
+ },
+ "56b43e5f48aea290": {
+  "url": "https://eladelantado.com/provincia/2026/12/20/las-nuevas-tecnologias-de-depuracion-ideales-para-al-mundo-rural/",
+  "ok": true,
+  "ultimo": "2026-12-20T06:54:45.931Z"
+ },
+ "a49737064fd326d3": {
+  "url": "https://eladelantado.com/segovia/2026/12/20/homenaje-a-don-eleuterio-delgado-en-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-20T06:54:46.110Z"
+ },
+ "3a3fbdeba5148741": {
+  "url": "https://eladelantado.com/segovia/2026/12/20/bernardos-en-el-cerro-del-castillo/",
+  "ok": true,
+  "ultimo": "2026-12-20T06:54:46.275Z"
+ },
+ "aadb27c8b7a981a1": {
+  "url": "https://eladelantado.com/segovia/2026/12/20/domingos-de-gloria-y-barro-la-memoria-del-recreativo-san-rafael/",
+  "ok": true,
+  "ultimo": "2026-12-20T06:54:46.291Z"
+ },
+ "f9bcf0395b3f12dd": {
+  "url": "https://eladelantado.com/segovia/2026/12/20/la-navidad-tratada-por-el-arte-romanico-segoviano-i/",
+  "ok": true,
+  "ultimo": "2026-12-20T06:54:46.464Z"
+ },
+ "3c7f8a1bfbdd92ac": {
+  "url": "https://eladelantado.com/segovia/2026/12/20/segovia-eleva-a-149-millones-de-euros-su-aportacion-a-la-iglesia-en-la-asignacion-tributaria/",
+  "ok": true,
+  "ultimo": "2026-12-20T06:54:46.474Z"
  }
 }
