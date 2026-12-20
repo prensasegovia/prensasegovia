@@ -6854,8 +6854,8 @@
  "d51cdc61c37e003a": {
   "url": "https://www.europapress.es/castilla-y-leon/noticia-dos-heridos-chocar-coche-otro-aparcado-calle-antonio-machado-segovia-20261220111436.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-20T18:43:33.390Z",
+  "intentos": 3,
+  "ultimo": "2026-12-20T22:40:12.373Z",
   "motivo": "HTTP 403"
  },
  "d28ec30f716c8009": {
@@ -6965,10 +6965,8 @@
  },
  "1cdf19632347d4eb": {
   "url": "https://www.abc.es/espana/castilla-leon/instalan-doce-nuevas-senales-inteligentes-carreteras-autonomicas-20261220140513-nt.html",
-  "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-20T18:43:33.553Z",
-  "motivo": "HTTP 403"
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:12.559Z"
  },
  "19b2d8df66e882a7": {
   "url": "https://www.elnortedecastilla.es/segovia/ciudad-suelo-llegada-nuevas-marcas-20261220151227-nt.html",
@@ -6997,9 +6995,84 @@
  },
  "c57cb367872c2fa1": {
   "url": "https://iusegovia.es/sg/2026/12/renovacion-contrato-suministro-y-abastecimiento-de-agua/",
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:14.421Z"
+ },
+ "50a3d069ac4e9de7": {
+  "url": "https://www.elnortedecastilla.es/segovia/bomberos-sofocan-incendio-humo-edificio-escasos-metros-20261220200748-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:12.634Z"
+ },
+ "8233465d82521070": {
+  "url": "https://www.elnortedecastilla.es/segovia/diez-clubes-disputan-cuarta-copa-galgos-campo-20261220220105-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:12.994Z"
+ },
+ "04e13a291e8440ee": {
+  "url": "https://eladelantado.com/provincia/2026/12/20/nuevas-senales-en-la-sg-205-para-prevenir-accidentes-con-fauna/",
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:13.053Z"
+ },
+ "194bbbe2ad29b2ca": {
+  "url": "https://eladelantado.com/segovia/2026/12/20/un-incendio-en-una-vivienda-de-la-calle-real-se-salda-sin-heridos/",
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:13.063Z"
+ },
+ "e9124f29d568b983": {
+  "url": "https://www.elnortedecastilla.es/segovia/segoviana-devuelve-golpe-numancia-segundos-20261220215016-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:13.105Z"
+ },
+ "4c36b690e00ec6dd": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/20/los-drones-en-la-agricultura-del-laboratorio-al-barro/",
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:13.292Z"
+ },
+ "1a188df00ec0863f": {
+  "url": "https://lavozdeelespinar.es/papa-noel-en-la-estacion-de-el-espinar/",
   "ok": false,
   "intentos": 1,
-  "ultimo": "2026-12-20T18:43:43.753Z",
-  "motivo": "fetch failed"
+  "ultimo": "2026-12-20T22:40:13.447Z",
+  "motivo": "texto corto (142)"
+ },
+ "e49d3b1f0e621534": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/20/la-aemet-mantiene-aviso-amarillo-en-la-comunidad-por-fuertes-rachas-de-viento-y-nieve/",
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:13.474Z"
+ },
+ "03ce19f9b6442443": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/20/la-reforma-laboral-del-gobierno-saliente-genera-la-mayor-ola-de-despidos-27-431-en-la-region/",
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:13.651Z"
+ },
+ "bb6897de6290d204": {
+  "url": "https://eladelantado.com/segovia/2026/12/20/concierto-de-navidad-de-la-banda-tierra-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:13.709Z"
+ },
+ "61114c5a405bd620": {
+  "url": "https://eladelantado.com/segovia/2026/12/20/la-fundacion-caja-rural-respalda-la-atencion-a-61-personas-con-alzheimer/",
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:13.907Z"
+ },
+ "a9d5baab7c6302ca": {
+  "url": "https://eladelantado.com/segovia/2026/12/20/seis-buenas-practicas-sanitarias-del-hospital-general-y-la-gerencia-reconocidas-por-su-seguridad-asistencial/",
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:13.922Z"
+ },
+ "bc917b7a0a3d7e26": {
+  "url": "https://www.eldiasegovia.es/noticia/z2fa51a0d-49a5-4944-ae8a361d41f05790/202612/extinguido-un-incendio-en-una-vivienda-de-la-calle-real",
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:14.007Z"
+ },
+ "18d71b08a4d9b9f6": {
+  "url": "https://eladelantado.com/segovia/2026/12/20/tuttovoce-pone-la-musica-en-la-plaza-mayor-en-el-ciclo-corales-de-navidad/",
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:14.088Z"
+ },
+ "94075f53e131921e": {
+  "url": "https://segoviaudaz.es/el-pequeno-pueblo-de-segovia-donde-hace-100-anos-nacio-el-fundador-de-leche-pascual/",
+  "ok": true,
+  "ultimo": "2026-12-20T22:40:15.796Z"
  }
 }
