@@ -6956,8 +6956,8 @@
  "1a188df00ec0863f": {
   "url": "https://lavozdeelespinar.es/papa-noel-en-la-estacion-de-el-espinar/",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-21T02:28:47.314Z",
+  "intentos": 3,
+  "ultimo": "2026-12-21T09:27:15.982Z",
   "motivo": "texto corto (142)"
  },
  "e49d3b1f0e621534": {
@@ -6999,5 +6999,129 @@
   "url": "https://segoviaudaz.es/el-pequeno-pueblo-de-segovia-donde-hace-100-anos-nacio-el-fundador-de-leche-pascual/",
   "ok": true,
   "ultimo": "2026-12-20T22:40:15.796Z"
+ },
+ "1eb3019b3f1c17e0": {
+  "url": "https://www.abc.es/espana/castilla-leon/atendidos-seis-agentes-policia-nacional-incendio-vivienda-20261221092603-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:12.468Z"
+ },
+ "787cd8c39f7724d3": {
+  "url": "https://www.elnortedecastilla.es/valladolid/mariano-parellada-repasa-cicatrices-cincuenta-anos-motos-20261221065342-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:12.548Z"
+ },
+ "f64e001bfba2757e": {
+  "url": "https://lavozdeelespinar.es/belen-viviente-de-el-espinar-2026/",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-21T09:27:12.930Z",
+  "motivo": "texto corto (142)"
+ },
+ "1fb18e2bba450454": {
+  "url": "https://eladelantado.com/segovia/2026/12/21/las-farmacias-segovianas-recogieron-mas-de-veinte-toneladas-de-residuos-de-medicinas-en-2025/",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:13.010Z"
+ },
+ "e56ac396bfd668b3": {
+  "url": "https://eladelantado.com/provincia/2026/12/21/humanis-care-situa-en-la-provincia-de-segovia-el-origen-de-su-actividad-residencial-con-tres-centros/",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:13.212Z"
+ },
+ "5a7cf4f9e47e5d26": {
+  "url": "https://www.tribunasegovia.com/noticias/471177/sacyl-declara-los-primeros-puestos-de-dificil-cobertura-en-siete-hospitales-y-activa-21-plazas",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:13.362Z"
+ },
+ "f9e7cdcdb27ccef2": {
+  "url": "https://eladelantado.com/provincia/2026/12/21/el-pintor-ricardo-renedo-expone-su-obra-en-la-sede-del-centro-segoviano/",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:13.581Z"
+ },
+ "552c963516b3ec0a": {
+  "url": "https://www.elnortedecastilla.es/segovia/frio-matado-cinco-personas-segovia-haber-entrado-20261221081542-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:13.618Z"
+ },
+ "552b5d613bcbcff5": {
+  "url": "https://www.elnortedecastilla.es/segovia/fundacion-don-juan-borbon-busca-mecenas-reforzar-20261221081039-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:13.644Z"
+ },
+ "89462b7cc1123a15": {
+  "url": "https://www.elnortedecastilla.es/segovia/segovia-concentra-seis-viviendas-millonarias-castilla-leon-20261221080949-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:13.675Z"
+ },
+ "cfab31018756816a": {
+  "url": "https://www.eldiasegovia.es/noticia/z7801243c-c9cc-42a7-9968def83eec8121/202612/fuentemizarra-rinde-homenaje-a-tomas-pascual",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:13.696Z"
+ },
+ "61cfb2b13a6fa9c4": {
+  "url": "https://www.eldiasegovia.es/noticia/z49c7b037-3ce8-4138-ae70e2d86f24031e/202612/lux-musica-ofrecera-un-concierto-de-navidad-en-turegano",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:13.761Z"
+ },
+ "a39549a3574fbbc6": {
+  "url": "https://www.eldiasegovia.es/noticia/z22b772a4-4a2b-4c6e-8f24aadff7214801/202612/empleadas-de-la-guarderia-de-bernuy-relatan-voces-a-alumnos",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:14.167Z"
+ },
+ "fe9616c1f1b4908f": {
+  "url": "https://eladelantado.com/segovia/2026/12/21/cerca-de-2-000-roscones-para-endulzar-la-navidad/",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:14.174Z"
+ },
+ "c5b855866996a649": {
+  "url": "https://eladelantado.com/provincia/2026/12/21/avanto-cierra-sus-puertas-tras-46-anos-de-historia-en-santa-maria-la-real-de-nieva/",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:14.603Z"
+ },
+ "83bafe963427b26c": {
+  "url": "https://eladelantado.com/segovia/2026/12/21/rolland-convierte-el-reciclaje-en-navidad/",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:14.619Z"
+ },
+ "800dc2769ca3bdeb": {
+  "url": "https://www.elnordestedesegovia.es/reportajes/1851-boceguillas-grajera-carretera-cortada-por-el-viento",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:14.732Z"
+ },
+ "151a6adc66527263": {
+  "url": "https://www.eldiasegovia.es/noticia/z4d71c718-fccc-4c21-a41aa9142f19b796/202612/segovia-pierde-mas-de-2-700-afiliados-extranjeros-en-noviembr",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:15.377Z"
+ },
+ "edaed76e8d1ac708": {
+  "url": "https://www.eldiasegovia.es/noticia/z11ce40ab-ba6b-4645-ad41fe951d76da3b/202612/la-academia-preve-recibir-hasta-un-20-mas-de-alumnos",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:15.477Z"
+ },
+ "6033d3d1b114b733": {
+  "url": "https://www.eldiasegovia.es/noticia/z4ebde22b-ce3e-494c-b42f024e8018a3f5/202612/la-memoria-de-una-larga-travesia",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:16.074Z"
+ },
+ "2ef15626ccb22d77": {
+  "url": "https://www.eldiasegovia.es/noticia/zb492f89a-2fa4-4ef0-8c0b5736be878dde/202612/habra-un-permiso-unico-para-coger-setas-en-38-municipios",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:16.210Z"
+ },
+ "ad2d6ed67f953387": {
+  "url": "https://segoviaudaz.es/compartir-piso-contra-la-soledad-no-deseada-la-propuesta-de-una-joven-para-poder-vivir-en-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:22.823Z"
+ },
+ "aea03747046149ad": {
+  "url": "https://segoviaudaz.es/si-tienes-hasta-40-anos-podras-beneficiarte-de-esta-ayuda-para-comprar-vivienda-en-castilla-y-leon/",
+  "ok": true,
+  "ultimo": "2026-12-21T09:27:33.200Z"
+ },
+ "9cf98439cf5b67f6": {
+  "url": "https://segoviaudaz.es/conoce-los-tres-pueblos-menos-poblados-de-segovia/",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-21T09:27:33.676Z",
+  "motivo": "sin respuesta"
  }
 }
