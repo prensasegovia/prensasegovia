@@ -7104,8 +7104,8 @@
  "177c35a99f83e0fe": {
   "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/consejos-viajar-mascotas-estas-vacaciones_202612226b2a77d4712fdb0007ebaf13.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-22T17:05:27.603Z",
+  "intentos": 2,
+  "ultimo": "2026-12-22T22:18:48.069Z",
   "motivo": "texto corto (89)"
  },
  "45d9bead95f71448": {
@@ -7260,23 +7260,87 @@
  },
  "10a8112e2431382e": {
   "url": "https://www.psoesegovia.es/el-psoe-logra-el-compromiso-del-pleno-para-impulsar-un-plan-de-infraestructuras-para-las-entidades-sociales/",
-  "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-22T17:05:38.042Z",
-  "motivo": "fetch failed"
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:49.650Z"
  },
  "b15dba372c4cad12": {
   "url": "https://www.elnordestedesegovia.es/noticias/1859-entre-15-y-20-decimos-del-11-076-viajan-de-aranda-a-valle-de-tabladillo-y-otros-pueblos",
-  "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-22T17:05:38.542Z",
-  "motivo": "fetch failed"
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:49.834Z"
  },
  "e84c7fd76e291a21": {
   "url": "https://www.elnordestedesegovia.es/reportajes/1858-regalos-de-navidad-artesanos-en-el-nordeste-de-segovia",
-  "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-22T17:05:40.041Z",
-  "motivo": "fetch failed"
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:49.919Z"
+ },
+ "7efd24cb45173c0d": {
+  "url": "https://www.tribunasegovia.com/noticias/471434/el-psoe-entrega-la-esquela-del-palacio-de-quintanar-a-diaz-pico-que-defiende-su-cesion-a-la-diputacion",
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:46.433Z"
+ },
+ "a1cc65a8ebb63485": {
+  "url": "https://www.eldiasegovia.es/noticia/z55de41c7-2b4a-43d4-a39bc4ebffcbe386/202612/el-psoe-entrega-la-esquela-del-palacio-de-quintanar-a-pico",
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:46.654Z"
+ },
+ "b30fef5b271679af": {
+  "url": "https://www.eldiasegovia.es/noticia/zcbe65f75-09c1-46b8-8c61f789efec4a8b/202612/la-diputacion-destina-840-000-a-la-compra-de-maquinaria",
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:46.683Z"
+ },
+ "34b0ed4ac88f6575": {
+  "url": "https://www.elnortedecastilla.es/segovia/gordo-aranda-deja-varios-agraciados-segovia-recibe-20261222182345-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:46.781Z"
+ },
+ "9e7e3c1761cc7c67": {
+  "url": "https://www.eldiasegovia.es/noticia/z4098ee3d-591b-47ba-8adfbf540f5d30df/202612/la-junta-alerta-de-los-perjuicios-del-nuevo-mapa-de-autobuses",
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:46.896Z"
+ },
+ "6b28d46a049575e9": {
+  "url": "https://www.dipsegovia.es/noticias/-/asset_publisher/1xkM/content/la-diputaci%C3%B3n-de-segovia-invierte-m%C3%A1s-de-837.000-euros-en-la-adquisici%C3%B3n-de-maquinaria-con-el-apoyo-de-la-junta-de-castilla-y-le%C3%B3n-para-seguir-mejorando-el-territorio",
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:47.079Z"
+ },
+ "01e69bdcc957b22c": {
+  "url": "https://www.eldiasegovia.es/noticia/zd2706c74-6c63-4c65-9d54527ef9d4f4d2/202612/la-alegria-de-aranda-llega-a-segovia",
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:47.184Z"
+ },
+ "05d0da9855c58852": {
+  "url": "https://www.eldiasegovia.es/noticia/zbb72a1d6-d2cb-437c-a89c3aeab5b20308/202612/aprobadas-las-nuevas-normas-urbanisticas-de-navalmanzano",
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:47.568Z"
+ },
+ "02f1a3729db4882d": {
+  "url": "https://www.eldiasegovia.es/noticia/zba3c068f-3459-4a16-85534dc435f29b3b/202612/satse-celebra-la-retribucion-de-dos-festivos-a-una-enfermera",
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:47.714Z"
+ },
+ "111d8595b717b230": {
+  "url": "https://segoviadirecto.com/art/56774/la-diputacion-de-segovia-convoca-el-xxxvii-premio-internacional-de-poesia-jaime-gil-de-biedma-y-la-tercera-edicion-del-galardon-para-jovenes-poetas",
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:48.127Z"
+ },
+ "2fa715372e40bf94": {
+  "url": "https://segoviadirecto.com/art/56775/ugt-denuncia-que-3070-docentes-de-castilla-y-leon-se-quedan-sin-poder-avanzar-en-su-carrera-profesional",
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:48.147Z"
+ },
+ "e42d106016cf7190": {
+  "url": "https://www.psoesegovia.es/sergio-iglesias-pregunta-al-consejero-si-se-siente-orgulloso-de-acabar-con-15-anos-de-cultura-en-el-palacio-de-quintanar/",
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:48.404Z"
+ },
+ "2efb18df3fdb916d": {
+  "url": "https://www.elnordestedesegovia.es/noticias/1862-autobuses-del-nordeste-de-segovia-asi-cambian-las-paradas",
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:48.794Z"
+ },
+ "4313eaa5fd09b963": {
+  "url": "https://www.elnordestedesegovia.es/desarrollo-rural/16-colaboraciones/1860-cuatro-proyectos-muestran-como-se-innova-en-el-medio-rural-del-nordeste-de-segovia",
+  "ok": true,
+  "ultimo": "2026-12-22T22:18:49.185Z"
  }
 }
