@@ -6800,9 +6800,9 @@
  "746523b590bbf0f5": {
   "url": "https://escuellar.es/unas-200-personas-caminan-en-arroyo-de-cuellar-a-beneficio-de-la-aecc/",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-22T01:44:28.959Z",
-  "motivo": "fetch failed"
+  "intentos": 3,
+  "ultimo": "2026-12-22T09:23:33.965Z",
+  "motivo": "HTTP 403"
  },
  "451cb803f881f3a8": {
   "url": "https://www.elnortedecastilla.es/segovia/leyenda-rendira-homenaje-cuatro-marcas-espanolas-motocicletas-20261221131105-nt.html",
@@ -6962,8 +6962,8 @@
  "be505735724ed98f": {
   "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/tardebuena-san-silvestre-cabalgata-grandes-eventos-que-espera-ayuntamiento-proximos-dias_202612216b2915a99a8bb0e404bcd90c.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-22T01:44:31.084Z",
+  "intentos": 3,
+  "ultimo": "2026-12-22T09:23:38.023Z",
   "motivo": "texto corto (127)"
  },
  "d9bce78946c423c2": {
@@ -7054,8 +7054,8 @@
  "e614a9787322c9e4": {
   "url": "https://www.eldiasegovia.es/noticia/z7902e754-b85b-40a5-9f821f391d30b98d/202612/regina-celebra-su-107-cumpleanos",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-22T01:44:32.895Z",
+  "intentos": 3,
+  "ultimo": "2026-12-22T09:23:38.722Z",
   "motivo": "texto corto (0)"
  },
  "97732bc9e5f1b1ae": {
@@ -7167,5 +7167,170 @@
   "url": "https://www.elnordestedesegovia.es/desarrollo-rural/1855-bono-alquiler-joven-castilla-y-leon-plazo-y-requisitos",
   "ok": true,
   "ultimo": "2026-12-22T01:44:33.260Z"
+ },
+ "4c067d520f82cb10": {
+  "url": "https://www.elnortedecastilla.es/segovia/cuellar-reclama-unanimidad-tercer-parque-provincial-bomberos-20261222083406-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:33.490Z"
+ },
+ "c9bff7163f43e29f": {
+  "url": "https://www.elnortedecastilla.es/segovia/contaminacion-procedente-madrid-agrava-problemas-calidad-aire-20261222083227-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:33.491Z"
+ },
+ "8bcbf9c58562bfd8": {
+  "url": "https://www.elnortedecastilla.es/segovia/segovia-rebasa-centenar-dias-niveles-ozono-superiores-20261222082958-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:33.521Z"
+ },
+ "00ac487d2f73bf74": {
+  "url": "https://segoviadirecto.com/art/56760/accion-castilla-y-leon-cuestiona-el-nombramiento-de-pedro-casado-al-frente-de-la-fundacion-siglo-y-denuncia-un-posible-reparto-de-cargos-dentro-de-vox",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:34.097Z"
+ },
+ "8ce99265acc46f31": {
+  "url": "https://segoviadirecto.com/art/56759/segovia-empleo-supera-los-15600-candidatos-registrados-y-las-6100-ofertas-de-trabajo-publicadas",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:34.113Z"
+ },
+ "a85cdeb5849ce6b9": {
+  "url": "https://www.elnortedecastilla.es/loteria/navidad/sorteo-loteria-navidad-directo-premios-ultima-hora-20261222084647-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:34.322Z"
+ },
+ "9161f52afbd86d4d": {
+  "url": "https://www.eldiasegovia.es/noticia/z86501cc9-ca01-47a1-ae50098af6e58cc8/202612/voces-en-red-culmina-2026-acompanando-a-cerca-de-317-personas",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:35.288Z"
+ },
+ "7403eabfd4944355": {
+  "url": "https://www.eldiasegovia.es/noticia/z945218a0-2ac6-410f-840492215568d455/202612/los-tumores-son-la-principal-causa-de-defuncion-en-segovia",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:35.332Z"
+ },
+ "7f3a696c6bcc46e7": {
+  "url": "https://eladelantado.com/provincia/2026/12/22/la-asociacion-belenistas-de-cuellar-y-el-ampa-virgen-del-carmen-de-santiuste-de-san-juan-bautista-imponen-su-creatividad-en-una-nueva-edicion-del-concurso-provincial-de-belenes-de-la-diputacion-de-seg/",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:35.379Z"
+ },
+ "c5c0b37bcf347114": {
+  "url": "https://www.tribunasegovia.com/noticias/471323/estos-son-los-horarios-del-transporte-urbano-durante-las-fiestas-navidenas-en-segovia",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:35.401Z"
+ },
+ "dd6a6beedb4ec5e9": {
+  "url": "https://segoviadirecto.com/art/56769/el-club-de-buceo-deep-blue-la-granja-ofrece-experiencias-gratuitas-de-iniciacion-al-buceo-en-la-piscina-climatizada-de-san-ildefonso",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:35.715Z"
+ },
+ "91d9eb196d164cd7": {
+  "url": "https://segoviadirecto.com/art/56768/horarios-de-autobuses-urbanos-durante-las-fiestas-navidenas",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:35.724Z"
+ },
+ "0bab8c95c9d8447b": {
+  "url": "https://segoviadirecto.com/art/56763/cuellar-recibe-este-miercoles-a-papa-noel-con-un-mercado-navideno-y-su-tradicional-pasacalles",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:36.055Z"
+ },
+ "2a113c517a4b9809": {
+  "url": "https://segoviadirecto.com/art/56762/nava-de-la-asuncion-entrega-los-premios-de-sus-certamenes-literarios-escolares-y-locales-en-homenaje-a-jaime-gil-de-biedma",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:36.111Z"
+ },
+ "b88f58e8d5341742": {
+  "url": "https://segoviaudaz.es/nuevos-cambios-en-los-horarios-de-autobuses-para-esta-navidad/",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:36.139Z"
+ },
+ "e4c61aa10a6f58cb": {
+  "url": "https://www.elnortedecastilla.es/segovia/sanidad-agota-ano-sacar-concurso-licitacion-hospital-20261222083326-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:36.237Z"
+ },
+ "d7561add31418166": {
+  "url": "https://segoviaudaz.es/nieve-rachas-de-viento-de-80-kilometros-por-hora-y-frio-en-la-provincia-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:36.268Z"
+ },
+ "90c0ea483af27736": {
+  "url": "https://segoviadirecto.com/art/56764/la-proxima-edicion-de-la-iv-feria-de-empleo-rural-en-la-provincia-de-segovia-ya-tiene-fecha",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:36.330Z"
+ },
+ "9f3347549cc6cbcd": {
+  "url": "https://segoviadirecto.com/art/56766/pinillos-mira-un-ano-mas-a-mozambique",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:36.331Z"
+ },
+ "0caf223c3b60df96": {
+  "url": "https://segoviadirecto.com/art/56761/15-nuevas-ofertas-de-empleo-en-segovia-y-provincia-para-dar-un-impulso-a-tu-futuro-profesional",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:36.462Z"
+ },
+ "163b8eeecd315fdb": {
+  "url": "https://segoviadirecto.com/art/56758/la-leyenda-2027-presenta-su-edicion-mas-especial-con-motivo-de-los-50-anos-de-historia-motociclista-y-anuncia-a-sus-galardonados",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:36.497Z"
+ },
+ "51733d03602cdb7b": {
+  "url": "https://eladelantado.com/segovia/2026/12/22/calor-renovable-y-limpio-para-el-futuro-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:36.912Z"
+ },
+ "cc4d4926bb841229": {
+  "url": "https://segoviadirecto.com/art/56757/ya-hay-ganadores-provinciales-del-concurso-de-belenes-de-la-diputacion",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:37.160Z"
+ },
+ "40aca6a24f5435f7": {
+  "url": "https://www.eldiasegovia.es/noticia/z26338e74-9bee-4aac-85eab10ff196479e/202612/los-arquitectos-tienden-la-mano-para-agilizar-las-licencias",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:37.172Z"
+ },
+ "eb295c9ac1933b02": {
+  "url": "https://eladelantado.com/segovia/2026/12/22/una-red-en-expansion/",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:37.264Z"
+ },
+ "ef5af1e2aff9a4f6": {
+  "url": "https://eladelantado.com/segovia/2026/12/22/las-redes-de-calor-reducen-el-gasto-en-energia-de-las-familias/",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:37.372Z"
+ },
+ "b85b62df693e849f": {
+  "url": "https://www.eldiasegovia.es/noticia/z2d401027-c648-4168-b3e77eb3293b2fed/202612/la-empresa-municipal-evisego-podra-urbanizar-nuevos-barrios",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:37.613Z"
+ },
+ "ce02ad82381a2531": {
+  "url": "https://segoviaudaz.es/el-pueblo-de-segovia-donde-podras-aprender-a-bucear-esta-navidad/",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:37.659Z"
+ },
+ "f4cb0f169b71530b": {
+  "url": "https://www.eldiasegovia.es/noticia/z02bb9433-bd5e-4f3a-9665287b726add56/202612/la-diocesis-plantea-gestionar-su-patrimonio-con-fundaciones",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:37.902Z"
+ },
+ "acccd148530b8b9d": {
+  "url": "https://www.eldiasegovia.es/noticia/z310cd22a-9b54-40b6-84e4bb5c362a6a29/202612/riaza-inicia-la-cesion-de-un-solar-a-somacyl-para-viviendas",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:38.424Z"
+ },
+ "212a423f36765f04": {
+  "url": "https://www.eldiasegovia.es/noticia/z8bb800cf-db1c-4a42-862882053a658a44/202612/58-dias-para-un-diagnostico-de-cancer-tras-ir-a-urgencias",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:38.729Z"
+ },
+ "93f51a13bc38e466": {
+  "url": "https://www.eldiasegovia.es/noticia/zbb2c1485-149d-44dd-90314c66766a3338/202612/el-arte-de-pintar-lo-sagrado",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:38.803Z"
+ },
+ "c5b5a2db6847e54b": {
+  "url": "https://www.eldiasegovia.es/noticia/z760ecb8b-c7fe-4abc-9101dc9abb8311e4/202612/bravo-renuncia-a-su-dedicacion-exclusiva-en-la-diputacion",
+  "ok": true,
+  "ultimo": "2026-12-22T09:23:39.008Z"
  }
 }
