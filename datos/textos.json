@@ -7055,16 +7055,16 @@
  "d4e58ce1d6aaa286": {
   "url": "https://escuellar.es/el-pleno-del-ayuntamiento-de-cuellar-reclama-a-la-diputacion-el-tercer-parque-de-bomberos-para-la-villa-y-su-comarca/",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-23T18:04:51.401Z",
-  "motivo": "HTTP 403"
+  "intentos": 2,
+  "ultimo": "2026-12-23T23:24:26.646Z",
+  "motivo": "fetch failed"
  },
  "937d822efe61f825": {
   "url": "https://escuellar.es/papa-noel-recorrera-esta-tarde-las-calles-de-cuellar-junto-a-su-sequito-de-moteros/",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-23T18:04:51.606Z",
-  "motivo": "HTTP 403"
+  "intentos": 2,
+  "ultimo": "2026-12-23T23:24:26.646Z",
+  "motivo": "fetch failed"
  },
  "a3ab62deb03a1f6a": {
   "url": "https://eladelantado.com/provincia/2026/12/23/palazuelos-de-eresma-contara-con-un-nuevo-punto-limpio-para-mejorar-la-recogida-selectiva-de-residuos/",
@@ -7099,9 +7099,9 @@
  "23d86d30d8b3ec03": {
   "url": "https://escuellar.es/el-fs-cuellar-cojalba-vence-con-solvencia-al-trepalio-leon-y-finaliza-el-ano-en-la-sexta-plaza/",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-23T18:04:52.319Z",
-  "motivo": "HTTP 403"
+  "intentos": 2,
+  "ultimo": "2026-12-23T23:24:28.643Z",
+  "motivo": "fetch failed"
  },
  "f8a369991f40bcbf": {
   "url": "https://www.eldiasegovia.es/noticia/z3f6047bc-375d-4a02-a0e5eec12a287db1/202612/36m-a-renovar-20-cuadrillas-helitransportadas-antiincendios",
@@ -7142,5 +7142,90 @@
   "url": "https://segoviaudaz.es/oscar-y-gema-buscan-llevar-un-premio-nacional-hasta-segovia/",
   "ok": true,
   "ultimo": "2026-12-23T18:04:53.844Z"
+ },
+ "566c240988f2e755": {
+  "url": "https://www.elnortedecastilla.es/segovia/condenada-dar-patada-valla-herir-voluntario-catedral-20261223185810-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:16.482Z"
+ },
+ "c67f8ddcd09df3b5": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/23/comisiones-obreras-y-ugt-reciben-48-millones-para-la-financiacion-del-dialogo-social/",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:17.180Z"
+ },
+ "78aaebcf6002c547": {
+  "url": "https://segoviadirecto.com/art/56778/la-justicia-anula-el-decreto-de-miguel-angel-de-vicente-que-suprimio-la-dedicacion-parcial-del-psoe-en-la-diputacion-de-segovia",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:17.236Z"
+ },
+ "8dfb13e8b24956b6": {
+  "url": "https://segoviadirecto.com/art/56781/la-subdelegada-del-gobierno-entrega-160-kilos-de-productos-a-san-vicente-de-paul-donados-por-empleados-publicos-de-la-age",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:17.289Z"
+ },
+ "b830f2a59391317d": {
+  "url": "https://segoviadirecto.com/art/56776/adicae-alerta-del-riesgo-de-seguir-pagando-en-verano-las-compras-de-navidad-por-el-uso-de-creditos-rapidos-y-tarjetas-revolving",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:17.298Z"
+ },
+ "c76f8633136e9a96": {
+  "url": "https://segoviadirecto.com/art/56788/por-segovia-propone-un-transporte-metropolitano-con-servicio-los-fines-de-semana-y-un-seguro-municipal-de-alquiler",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:17.535Z"
+ },
+ "8dd2d4356b5badcf": {
+  "url": "https://segoviadirecto.com/art/56785/el-servicio-de-recogida-de-residuos-adelanta-su-horario-en-nochebuena-y-nochevieja",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:17.627Z"
+ },
+ "04f05405f0e6f811": {
+  "url": "https://segoviadirecto.com/art/56786/las-hermanitas-de-los-pobres-reciben-varios-cientos-de-kilos-de-alimentos-y-productos-de-primera-necesidad-en-segovia",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:17.691Z"
+ },
+ "abfcd872fc537891": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/23/carriedo-advierte-del-riesgo-que-supone-el-nuevo-mapa-de-transporte-de-viajeros-por-carretera/",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:17.727Z"
+ },
+ "af25026c60f8d381": {
+  "url": "https://segoviadirecto.com/art/56784/el-psoe-reclama-a-la-junta-que-rectifique-y-mantenga-el-proyecto-cultural-del-palacio-de-quintanar-tras-15-anos-de-actividad",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:17.823Z"
+ },
+ "96d1e39027cd973f": {
+  "url": "https://segoviadirecto.com/art/56783/habilitado-el-aparcamiento-de-la-zona-espacio-intermodal-durante-los-dias-centrales-de-las-fiestas-navidenas",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:17.950Z"
+ },
+ "ba4c05d039a4b738": {
+  "url": "https://segoviadirecto.com/art/56780/voces-en-red-culmina-2026-acompanando-a-cerca-de-317-personas-mayores-en-segovia",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:17.992Z"
+ },
+ "5bac79ee8674dca6": {
+  "url": "https://www.elnortedecastilla.es/segovia/papa-noel-llena-calles-cuellar-ilusion-visperas-20261223212426-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:18.143Z"
+ },
+ "309f0bc917881feb": {
+  "url": "https://segoviadirecto.com/art/56777/el-treparriscos-el-martin-pescador-el-abejaruco-la-cigueena-blanca-la-avoceta-y-el-alcatraz-atlantico-protagonizan-los-futuros-billetes-de-euro",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:18.170Z"
+ },
+ "07ca01f447e689fe": {
+  "url": "https://segoviadirecto.com/art/56779/un-abejaruco-fotografiado-por-jorge-de-la-cruz-gana-el-concurso-de-fotografia-turistica-de-la-diputacion-de-segovia",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:18.621Z"
+ },
+ "085d4d0e27260197": {
+  "url": "https://www.eldiasegovia.es/noticia/z36aab011-ae73-4553-8ade2a8eafffb342/202612/las-aulas-de-mayores-celebran-la-navidad-bailando",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:20.249Z"
+ },
+ "0e3ecb3186b0a4e6": {
+  "url": "https://www.eldiasegovia.es/noticia/z4e281c4c-f57a-47c3-8e1fbd6e9b8b24f8/202612/el-ayuntamiento-compra-suelo-para-la-pista-de-san-lorenzo",
+  "ok": true,
+  "ultimo": "2026-12-23T23:24:20.262Z"
  }
 }
