@@ -7232,5 +7232,148 @@
   "url": "https://eladelantado.com/segovia/2026/12/24/el-cochinillo-sube-hasta-los-55-euros-por-unidad-en-la-lonja-de-segovia-antes-de-navidad/",
   "ok": true,
   "ultimo": "2026-12-24T03:36:14.433Z"
+ },
+ "08cfbe92a6ec2d0e": {
+  "url": "https://www.elnortedecastilla.es/segovia/drones-unidad-canina-policia-local-vigilaran-tardebuena-20261224074703-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:35.585Z"
+ },
+ "0ccc50afd9dd5b3e": {
+  "url": "https://www.elnortedecastilla.es/segovia/movimientos-migratorios-aportan-provincia-segovia-3000-vecinos-20261224074623-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:35.586Z"
+ },
+ "539980aad69157cc": {
+  "url": "https://www.europapress.es/castilla-y-leon/noticia-tres-detenidos-otro-busqueda-hurtos-supermercado-nava-asuncion-segovia-6000-euros-20261224120021.html",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-24T11:50:35.606Z",
+  "motivo": "HTTP 403"
+ },
+ "cce3eb403fadaf0e": {
+  "url": "https://www.elnortedecastilla.es/segovia/segovia-perfila-candidaturas-150-dias-elecciones-municipales-20261224074945-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:35.748Z"
+ },
+ "4fc155add87f15a7": {
+  "url": "https://www.elnortedecastilla.es/segovia/dos-detenidos-trece-hurtos-catalizadores-segovia-tres-20261224120438-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:35.793Z"
+ },
+ "4361a1c0eb2e5ca3": {
+  "url": "https://www.elnortedecastilla.es/segovia/horarios-autobuses-urbanos-segovia-nochebuena-navidad-2026-20261224123142-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:35.825Z"
+ },
+ "f791229f4cfadd28": {
+  "url": "https://www.elnortedecastilla.es/segovia/tardebuena-2026-segovia-horario-cortes-trafico-restricciones-20261224121611-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:35.874Z"
+ },
+ "cf436f9bcd310989": {
+  "url": "https://www.abc.es/espana/castilla-leon/psoe-confirma-candidatos-municipales-mayo-alcaldes-leon-20261223205235-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:35.937Z"
+ },
+ "dd1de8ca2c3d96c3": {
+  "url": "https://www.elnortedecastilla.es/segovia/tres-detenidos-cuatro-hurtos-supermercado-pueblo-segovia-20261224115548-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:35.972Z"
+ },
+ "849e3d942c961c25": {
+  "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/upa-considera-que-cosechas-2026-cayeron-50-alza-costes-fuerte-sequia_202612236b2bb41bd170b0e4e74950f4.html",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-24T11:50:36.010Z",
+  "motivo": "texto corto (89)"
+ },
+ "260f898dfbf5b996": {
+  "url": "https://www.eldiasegovia.es/noticia/z8043feaf-78e5-4054-99de862d011a7481/202612/herido-un-hombre-tras-dar-varias-vueltas-de-campana-su-coche",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:36.954Z"
+ },
+ "0faaf04edcbfe14b": {
+  "url": "https://www.eldiasegovia.es/noticia/z7fb3b5a8-bf24-4a21-8cffa8010dbdd548/202612/segovia-reivindica-su-pasado-visigodo",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:36.959Z"
+ },
+ "6a9e65d3ddc999dd": {
+  "url": "https://www.tribunasegovia.com/noticias/471628/visigodos-en-segovia-y-la-peninsula-tres-siglos-de-historia",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:36.980Z"
+ },
+ "bb9daf995b3ad375": {
+  "url": "https://www.eldiasegovia.es/noticia/ze9e51183-7e32-4eea-91efa5628228489c/202612/kuwait-detiene-a-dos-presuntos-yihadistas",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:37.091Z"
+ },
+ "b74523e731d57751": {
+  "url": "https://segoviaudaz.es/huercasa-country-festival-volvera-a-riaza-en-2027-con-un-homenaje-a-dolly-parton/",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:37.168Z"
+ },
+ "f251b944b133311b": {
+  "url": "https://segoviaudaz.es/cada-vez-mas-cerca-de-la-aplicacion-de-nuevas-normas-del-reglamento-europeo-de-envases/",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:37.699Z"
+ },
+ "f3bd6b4db2299e04": {
+  "url": "https://www.eldiasegovia.es/noticia/zd44cf61a-f8e7-4983-9bb1bdf4a0b87678/202612/el-crematorio-de-segovia-vuelve-a-funcionar-tras-una-averia",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:37.746Z"
+ },
+ "10af2111ea900398": {
+  "url": "https://www.eldiasegovia.es/noticia/z649cc5fd-7fc1-466d-839d6642928a5967/202612/cambio-de-horarios-en-los-urbanos-y-en-la-recogida-de-basuras",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:37.940Z"
+ },
+ "d7551befefba0854": {
+  "url": "https://www.eldiasegovia.es/noticia/z5cd32e84-c6c3-4638-b8f325687e77ea0a/202612/diez-djs-y-artistas-llenaran-de-musica-la-tardebuena",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:37.994Z"
+ },
+ "27664f9a87cd2fda": {
+  "url": "https://segoviaudaz.es/los-planes-mas-navidenos-en-la-provincia-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:38.143Z"
+ },
+ "394665fa72be6410": {
+  "url": "https://segoviaudaz.es/segovia-incorpora-nueva-maquinaria-para-prevenir-incendios-forestales-con-una-inversion-de-mas-de-837-000-euros/",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:38.227Z"
+ },
+ "7e002405c011f446": {
+  "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/presente-futuro-redes-calor-castilla-leon_202612236b2c14c9712fdb0007ebb2f8.html",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-24T11:50:38.346Z",
+  "motivo": "texto corto (89)"
+ },
+ "50b3c455c26434bf": {
+  "url": "https://www.eldiasegovia.es/noticia/z6925952e-aedc-484a-be18d4db89b6dd94/202612/la-gasolina-registra-su-precio-mas-bajo-de-todo-el-ano",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:38.606Z"
+ },
+ "fd8de901f0ae705a": {
+  "url": "https://www.eldiasegovia.es/noticia/z8e0de171-c592-4c11-aa1f0a9acccdc6d3/202612/navas-de-oro-emite-un-nuevo-informe-en-contra-de-la-planta",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:38.759Z"
+ },
+ "180899fa7897f668": {
+  "url": "https://www.eldiasegovia.es/noticia/zf36b5d8c-b4b9-4f22-a38ad754744f132a/202612/los-canteros-ceden-una-piedra-para-su-homenaje-en-via-roma",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:38.779Z"
+ },
+ "6c6d093527b80ea5": {
+  "url": "https://www.eldiasegovia.es/noticia/z9d0f4af8-1687-4096-99e549692f353fde/202612/la-8-emite-el-certamen-de-danza-emperador-teodosio",
+  "ok": true,
+  "ultimo": "2026-12-24T11:50:38.779Z"
+ },
+ "d7b89fdea076069f": {
+  "url": "https://www.eldiasegovia.es/noticia/z5112b15a-6e11-4056-a05a6d94d37798b3/202612/una-averia-deja-inoperativo-el-horno-crematorio-de-la-ciudad",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-24T11:50:38.935Z",
+  "motivo": "HTTP 404"
  }
 }
