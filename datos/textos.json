@@ -6715,8 +6715,8 @@
  "539980aad69157cc": {
   "url": "https://www.europapress.es/castilla-y-leon/noticia-tres-detenidos-otro-busqueda-hurtos-supermercado-nava-asuncion-segovia-6000-euros-20261224120021.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-24T19:06:48.692Z",
+  "intentos": 3,
+  "ultimo": "2026-12-24T23:41:33.827Z",
   "motivo": "HTTP 403"
  },
  "cce3eb403fadaf0e": {
@@ -6752,8 +6752,8 @@
  "849e3d942c961c25": {
   "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/upa-considera-que-cosechas-2026-cayeron-50-alza-costes-fuerte-sequia_202612236b2bb41bd170b0e4e74950f4.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-24T19:06:49.555Z",
+  "intentos": 3,
+  "ultimo": "2026-12-24T23:41:34.318Z",
   "motivo": "texto corto (89)"
  },
  "260f898dfbf5b996": {
@@ -6814,8 +6814,8 @@
  "7e002405c011f446": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/presente-futuro-redes-calor-castilla-leon_202612236b2c14c9712fdb0007ebb2f8.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-24T19:06:50.307Z",
+  "intentos": 3,
+  "ultimo": "2026-12-24T23:41:34.656Z",
   "motivo": "texto corto (89)"
  },
  "50b3c455c26434bf": {
@@ -6841,8 +6841,8 @@
  "d7b89fdea076069f": {
   "url": "https://www.eldiasegovia.es/noticia/z5112b15a-6e11-4056-a05a6d94d37798b3/202612/una-averia-deja-inoperativo-el-horno-crematorio-de-la-ciudad",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-24T19:06:50.502Z",
+  "intentos": 3,
+  "ultimo": "2026-12-24T23:41:35.041Z",
   "motivo": "HTTP 404"
  },
  "d471c3c367e5e0d4": {
@@ -6878,8 +6878,8 @@
  "7cc1c5e724ee06b8": {
   "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/fecose-estima-que-navidad-puede-alcanzar-40-facturacion-anual-algunos-negocios_202612246b2d09b5d170b0e4bf4c50f4.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-24T19:06:50.173Z",
+  "intentos": 2,
+  "ultimo": "2026-12-24T23:41:34.037Z",
   "motivo": "texto corto (89)"
  },
  "80896e707d27298f": {
@@ -6901,5 +6901,15 @@
   "url": "https://segoviaudaz.es/2026-entre-el-sol-la-luna-y-las-palabras/",
   "ok": true,
   "ultimo": "2026-12-24T19:06:52.779Z"
+ },
+ "898a89c86b0aead3": {
+  "url": "https://www.elnortedecastilla.es/segovia/miles-segovianos-toman-plaza-mayor-multitudinaria-tardebuena-20261224211438-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-24T23:41:33.942Z"
+ },
+ "4c212599ce9ff464": {
+  "url": "https://www.tribunasegovia.com/noticias/471662/el-mensaje-navideno-de-felipe-vi-al-detalle-entre-el-belen-los-salones-historicos-y-las-imagenes-del-ano",
+  "ok": true,
+  "ultimo": "2026-12-24T23:41:34.886Z"
  }
 }
