@@ -7055,15 +7055,15 @@
  "d4e58ce1d6aaa286": {
   "url": "https://escuellar.es/el-pleno-del-ayuntamiento-de-cuellar-reclama-a-la-diputacion-el-tercer-parque-de-bomberos-para-la-villa-y-su-comarca/",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-23T23:24:26.646Z",
+  "intentos": 3,
+  "ultimo": "2026-12-24T03:36:24.235Z",
   "motivo": "fetch failed"
  },
  "937d822efe61f825": {
   "url": "https://escuellar.es/papa-noel-recorrera-esta-tarde-las-calles-de-cuellar-junto-a-su-sequito-de-moteros/",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-23T23:24:26.646Z",
+  "intentos": 3,
+  "ultimo": "2026-12-24T03:36:24.235Z",
   "motivo": "fetch failed"
  },
  "a3ab62deb03a1f6a": {
@@ -7099,8 +7099,8 @@
  "23d86d30d8b3ec03": {
   "url": "https://escuellar.es/el-fs-cuellar-cojalba-vence-con-solvencia-al-trepalio-leon-y-finaliza-el-ano-en-la-sexta-plaza/",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-23T23:24:28.643Z",
+  "intentos": 3,
+  "ultimo": "2026-12-24T03:36:24.235Z",
   "motivo": "fetch failed"
  },
  "f8a369991f40bcbf": {
@@ -7227,5 +7227,10 @@
   "url": "https://www.eldiasegovia.es/noticia/z4e281c4c-f57a-47c3-8e1fbd6e9b8b24f8/202612/el-ayuntamiento-compra-suelo-para-la-pista-de-san-lorenzo",
   "ok": true,
   "ultimo": "2026-12-23T23:24:20.262Z"
+ },
+ "34792b9e9abc9c92": {
+  "url": "https://eladelantado.com/segovia/2026/12/24/el-cochinillo-sube-hasta-los-55-euros-por-unidad-en-la-lonja-de-segovia-antes-de-navidad/",
+  "ok": true,
+  "ultimo": "2026-12-24T03:36:14.433Z"
  }
 }
