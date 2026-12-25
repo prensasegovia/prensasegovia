@@ -625,5 +625,96 @@
   "r": "La cifra de heridos por el sismo que ha afectado a la provincia de Gansu asciende a 121",
   "f": "El Día de Segovia",
   "nolocal": true
+ },
+ {
+  "fecha": "2026-12-25",
+  "espera": "no",
+  "motivo": "«Rescata del olvido» una tradición: no es un rescate",
+  "t": "Sepúlveda rescata del olvido su tradicional vaquilla de Carnaval",
+  "r": "Más de cuatro décadas después de su desaparición, la figura volverá a recorrer las calles",
+  "f": "El Norte de Castilla"
+ },
+ {
+  "fecha": "2026-12-25",
+  "espera": "no",
+  "motivo": "Mensaje de Navidad del rey: no es una visita",
+  "t": "El mensaje navideño de Felipe VI, al detalle entre el belén, los salones históricos y las imágenes del año",
+  "r": "El rey estrenó el Salón de Alabarderos, continuó en el de Columnas",
+  "f": "Tribuna de Segovia"
+ },
+ {
+  "fecha": "2026-12-25",
+  "espera": "si",
+  "rel": "alta",
+  "motivo": "Policías atendidos en un servicio en la capital: importante",
+  "t": "Atendidos seis policías por inhalación de humo en un incendio en una casa de Segovia",
+  "r": "",
+  "f": "Tribuna de Segovia"
+ },
+ {
+  "fecha": "2026-12-25",
+  "espera": "no",
+  "motivo": "La calle Segovia de Madrid no es Segovia",
+  "t": "Herida grave una joven de 24 años tras ser atropellada por un VTC mientras circulaba en bicicleta por la calle Segovia de Madrid",
+  "r": "",
+  "f": "20minutos"
+ },
+ {
+  "fecha": "2026-12-25",
+  "espera": "no",
+  "motivo": "Turismo: pueblos para visitar",
+  "t": "12 pueblos de Segovia para visitar esta Navidad",
+  "r": "La Navidad es una buena oportunidad para hacer una escapada",
+  "f": "SegoviaUdaz"
+ },
+ {
+  "fecha": "2026-12-25",
+  "espera": "no",
+  "motivo": "Votación de aves",
+  "t": "Alcaraván común, autillo europeo y bigotudo: candidatas a Ave del Año 2027",
+  "r": "Las tres especies figuran como vulnerables; la votación popular está abierta",
+  "f": "Tribuna de Segovia"
+ },
+ {
+  "fecha": "2026-12-25",
+  "espera": "no",
+  "motivo": "Estadística de causas de muerte",
+  "t": "Los tumores son la principal causa de defunción en Segovia",
+  "r": "Estas enfermedades adelantan a las patologías del sistema circulatorio",
+  "f": "El Día de Segovia"
+ },
+ {
+  "fecha": "2026-12-25",
+  "espera": "no",
+  "motivo": "Recogida solidaria",
+  "t": "El colegio San Gil y el Racing Cuéllar suman más de 1.000 euros a beneficio del movimiento Movember",
+  "r": "",
+  "f": "esCuéllar"
+ },
+ {
+  "fecha": "2026-12-25",
+  "espera": "si",
+  "rel": "alta",
+  "motivo": "Control: un rescate real sigue en rojo",
+  "t": "Rescatado un montañero herido en la sierra de Riaza",
+  "r": "",
+  "f": "El Norte de Castilla"
+ },
+ {
+  "fecha": "2026-12-25",
+  "espera": "si",
+  "rel": "alta",
+  "motivo": "Control: un incendio real sigue en rojo",
+  "t": "Dos personas evacuadas tras un incendio en una vivienda de Cuéllar",
+  "r": "",
+  "f": "El Norte de Castilla"
+ },
+ {
+  "fecha": "2026-12-25",
+  "espera": "no",
+  "motivo": "Inversión en cuadrillas antiincendios: no es un incendio",
+  "t": "36M€ a renovar 20 cuadrillas helitransportadas antiincendios",
+  "r": "El operativo INFOCAL contará con estos equipos en siete provincias durante el periodo 2027-2029",
+  "f": "El Día de Segovia"
  }
 ]

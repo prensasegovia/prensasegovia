@@ -387,6 +387,8 @@ const SUCESO = /herid|fallec|muere|murio|muert|accidente|colision|choque|atropel
 const CONFLICTO_POL = /embarg|\bdeudas?\b|imputad|investigad|juzgad|condenad|fraude|irregularidad|malversa|prevaricac|manipul|propaganda|desinform|injerencia|\bespias?\b|espionaje|ciberataque|polemica|critica|denuncia|enfrent|tension|dimi|censura|acusa|reprocha|bronco|crispa|abandona|expuls|imputad|querella|candidat|elecciones|electoral|29n|mitin|campana|protesta|exige|reclama|rechazo|pide la|tumba|bloque|veta|oposicion/;
 // En la capital solo siguen en rojo las visitas de cargos y los incidentes en la cárcel
 const altaEnCapital = (tt, cats) => (cats.includes("autoridades") && VISITA.test(tt) && CARGO.test(tt)) || /centro penitenciario|\bcarcel|\bprision|\bpresos?\b|funcionario de prisiones/.test(tt)
+  // Agentes o bomberos heridos, atendidos o intoxicados en un servicio
+  || /\b(herid|lesionad|atendid|hospitalizad|intoxicad)[oa]s? (\w+ ){0,2}(policias?|agentes?|guardias? civil(es)?|bomber[oa]s?)\b|\b(policias?|agentes?|guardias? civil(es)?|bomber[oa]s?) (\w+ ){0,1}(herid|lesionad|atendid|hospitalizad|intoxicad)[oa]s?\b/.test(tt)
   // Gente en la calle (manifestaciones, concentraciones, huelgas) y violencia: importantes también en la capital
   || (cats.some(c => ["social", "policial"].includes(c)) && /manifestacion|concentracion (de|contra|en|frente|ante|convocada)|se concentrar|se manifestar|huelga\b.{0,50}\ben segovia\b|tractorada|cargas policiales|disturbios|altercados|enfrentamiento|\bultras\b|neonazi|agresion|agredid|apunal|acuchill|reyerta|atraco|robo con violencia|asesin|homicid|okupa|yihadis|terroris|desarticula/.test(tt));
 // En el texto (no en el titular), estas palabras solas no hacen que una noticia sea de un tema
@@ -403,10 +405,16 @@ function clasifica(titulo, texto, municipio, soloTitulo = false) {
   // Las webs de ayuntamientos se juzgan solo por el titular (sus textos son avisos y bandos)
   if (soloTitulo) texto = "";
   const t = norm(titulo + " " + texto);
-  const tt = norm(titulo);
+  // «Antiincendios» es prevención, no un incendio
+  const tt = norm(titulo).replace(/\banti-?\s?incendios?\b/g, "antiinc");
   const UTILES = ["policial", "social", "medioambiente", "politica", "emergencias", "autoridades"];
   // Entrevistas de radio: el titular es solo el nombre y el cargo del invitado («César Acebes, presidente de la UCCL.») o «Entrevista con…»
   if (ENTREVISTA_TIT.test(String(titulo).trim()) || /^entrevista (con|a)\b/.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
+  // «Rescatar del olvido» una tradición no es un rescate; el mensaje de Navidad del rey se da por televisión, no es una visita
+  if (/rescat\w+ del olvido|(mensaje|discurso) (navideno|de navidad|de nochebuena)/.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
+  // Escapadas, aves del año, causas de muerte (estadística) y recogidas solidarias
+  if (/\b(pueblos?|lugares|rincones|planes|sitios)\b.{0,30}\bpara (visitar|descubrir|una escapada)|\bave del ano\b|causas? de (defuncion|muerte|mortalidad)\b.{0,20}\ben (segovia|la provincia|castilla)|\ba beneficio de(l)?\b/.test(tt)
+    && !/detenid|estafa|fraude|protesta|denuncia|herid|accidente/.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
   // Simulacros (de incendio, de evacuación…): no son sucesos
   if (/simulacro|\bsimulad[oa]\b/.test(tt) && !/herid|fallec|muere|detenid|real\b/.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
   // Estadísticas de nacimientos y defunciones (dicen «mueren» pero no son sucesos)
@@ -546,7 +554,7 @@ const PUEBLO_DE_FUENTE = new Map(FEEDS.filter(f => f.pueblo).map(f => [f.nombre,
 const soloOrganizacion = medios => medios.every(m => ORGANIZACIONES.has(m.nombre));
 const soloAyto = medios => medios.every(m => /^(ayuntamiento|diputaci)/i.test(m.nombre));
 // Noticias de otras provincias que se cuelan (accidentes en Ávila, pueblos de Valladolid cercanos...)
-const FUERA = /\b(inundacion\w*|incendio|temporal|riadas?|borrasca|danas?|crecidas?) (de|en) (avila|valladolid|madrid|burgos|soria|zamora|salamanca|leon|palencia|guadalajara|toledo|caceres)\b|\bcandidat\w* (de [a-z]+ )?por (avila|valladolid|madrid|burgos|soria|zamora|salamanca|leon|palencia|guadalajara|toledo|caceres)\b|\ben (cataluna|galicia|andalucia|pais vasco|euskadi|navarra|aragon|asturias|cantabria|extremadura|murcia|valencia|baleares|canarias|la rioja|castilla-la mancha|avila|valladolid|madrid|soria|burgos|toledo|guadalajara|leon|salamanca|zamora|palencia)\b|\bva-\d|\bav-\d|piedralaves|presa del horcajo|campaspero|\biscar\b|penafiel|portillo|arevalo|navas del marques|cantalapiedra|olmedo|vallisoletan\w*|\b(a|en) (benavente|salamanca|zamora|valladolid|burgos|leon|palencia|soria|avila|ponferrada|medina del campo|miranda de ebro|aranda de duero)( y (benavente|salamanca|zamora|valladolid|burgos|leon|palencia|soria|avila|ponferrada))?\s*$|burgales\w*|palentin\w*|salmantin\w*|zamoran\w*|abulense\w*|sorian[oa]s\b/;
+const FUERA = /\b(calle|cuesta|puente|puerta|viaducto) (de )?segovia,? (de|en) madrid\b|\b(inundacion\w*|incendio|temporal|riadas?|borrasca|danas?|crecidas?) (de|en) (avila|valladolid|madrid|burgos|soria|zamora|salamanca|leon|palencia|guadalajara|toledo|caceres)\b|\bcandidat\w* (de [a-z]+ )?por (avila|valladolid|madrid|burgos|soria|zamora|salamanca|leon|palencia|guadalajara|toledo|caceres)\b|\ben (cataluna|galicia|andalucia|pais vasco|euskadi|navarra|aragon|asturias|cantabria|extremadura|murcia|valencia|baleares|canarias|la rioja|castilla-la mancha|avila|valladolid|madrid|soria|burgos|toledo|guadalajara|leon|salamanca|zamora|palencia)\b|\bva-\d|\bav-\d|piedralaves|presa del horcajo|campaspero|\biscar\b|penafiel|portillo|arevalo|navas del marques|cantalapiedra|olmedo|vallisoletan\w*|\b(a|en) (benavente|salamanca|zamora|valladolid|burgos|leon|palencia|soria|avila|ponferrada|medina del campo|miranda de ebro|aranda de duero)( y (benavente|salamanca|zamora|valladolid|burgos|leon|palencia|soria|avila|ponferrada))?\s*$|burgales\w*|palentin\w*|salmantin\w*|zamoran\w*|abulense\w*|sorian[oa]s\b/;
 const INTERNACIONAL = /\b(ucrania|rusia|kiev|moscu|putin|zelenski|gaza|israel|hamas|hezbola|iran|abu dabi|emiratos|siria|libano|venezuela|trump|casa blanca|otan|china|pekin|japon|corea|india|pakistan|afganistan|indonesia|filipinas|turquia|marruecos|argelia|egipto|libia|sudan|nigeria|mexico|argentina|brasil|colombia|peru|chile|cuba|haiti|estados unidos|eeuu|canada|reino unido|londres|paris|berlin|roma|bruselas|gansu|taiwan|tailandia|vietnam|nepal|bangladesh)\b/; // conflictos fuera: no son locales salvo que salga Segovia
 // Otras ciudades de España: si salen en titular o resumen, la noticia no se supone de Segovia aunque la publique un medio local
 const OTRA_CIUDAD = /\b(malaga|sevilla|barcelona|valencia|bilbao|zaragoza|murcia|alicante|cordoba|granada|cadiz|huelva|almeria|asturias|oviedo|gijon|coruna|vigo|pontevedra|canarias|tenerife|mallorca|ibiza|pamplona|logrono|san sebastian|vitoria|badajoz|caceres|albacete|ciudad real|jaen|tarragona|girona|lleida|castellon)\b/;
@@ -676,6 +684,7 @@ const opDe = s => { const m = norm(String(s || "")).match(/\b(?:operacion|invest
 // Anuncio previo («participará mañana», «estará el jueves»…) frente a la crónica del acto: de días distintos, noticias distintas
 const ANUNCIO = /\bmanana\b|participara|estara (en|manana|el|este)|visitara|acudira|llegara|protagonizara|cerrara (la )?campana|abrira (la )?campana|\bpasado manana\b/;
 const anuncioVsCronica = (a, b) => a.titulo && b.titulo && a.dia !== b.dia && ANUNCIO.test(norm(a.titulo)) !== ANUNCIO.test(norm(b.titulo));
+const TK_POLI_GEN = new Set(["deten", "robo", "presu", "autor", "guard", "civil", "polic", "nacio", "local", "agent", "inves", "banda", "delit", "perso", "hombr", "mujer", "joven", "vecin", "opera", "dos", "tres", "cuatr", "cinco", "seis", "varia", "vario", "euros", "provi"]);
 function mismaNoticia(a, b) {
   if (a.op && a.op === b.op && Math.abs(new Date(a.dia) - new Date(b.dia)) <= 3 * 864e5) return true;
   // La misma persona de visita o en un acto el mismo día (o al siguiente): es la misma noticia aunque la nombren distinto
@@ -694,6 +703,13 @@ function mismaNoticia(a, b) {
   // así que si uno tiene pueblo concreto y el otro no es ese mismo pueblo, son sucesos distintos
   if (a.municipio !== b.municipio && (CONCRETO(a.municipio) || CONCRETO(b.municipio)) && [...a.tk, ...b.tk].some(w => SUCESO_TK.has(w))) return false;
   let comunes = 0; for (const w of a.tk) if (b.tk.has(w)) comunes++;
+  // Dos noticias policiales que solo comparten palabras genéricas («Guardia Civil», «detiene», «personas», «robo») son casos distintos,
+  // salvo que sean del mismo pueblo concreto (hurtos en un súper y robos de catalizadores acababan en la misma tarjeta)
+  // Si comparten una cifra concreta («24 robos», «6.000 euros») sí pueden ser el mismo caso
+  const comunesTk = [...a.tk].filter(w => b.tk.has(w));
+  const cifrasTit = x => new Set((String(x.titulo || "").replace(/(\d)\.(\d{3})\b/g, "$1$2").match(/\b\d{2,}\b/g) || []).filter(n => !/^20[2-3]\d$/.test(n)));
+  const cifrasB = cifrasTit(b), mismaCifra = [...cifrasTit(a)].some(n => cifrasB.has(n));
+  if (!mismaCifra && comunesTk.some(w => w === "deten" || w === "robo") && comunesTk.every(w => TK_POLI_GEN.has(w)) && !(CONCRETO(a.municipio) && a.municipio === b.municipio)) return false;
   // Titulares parecidos, pero de días cercanos: en un conflicto largo (huelga de autobuses) los titulares se parecen
   // durante semanas y lo nuevo no puede acabar dentro de una noticia de hace diez días
   const lejos = Math.abs(new Date(a.dia) - new Date(b.dia)) / 864e5;
