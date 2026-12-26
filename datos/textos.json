@@ -1,57 +1,10 @@
 {
- "acfb02bdcd1c08a7": {
-  "url": "https://www.ondacero.es/podcast/emisoras/segovia/mas-de-uno-segovia/uccl-pide-sensatez-dialogo-nuevo-ejecutivo-nacional-abordar-problemas-campo_202612046b12a01fc7591c000725c37f.html",
-  "ok": false,
-  "intentos": 3,
-  "ultimo": "2026-12-05T09:37:03.019Z",
-  "motivo": "texto corto (89)"
- },
- "018003db778b3861": {
-  "url": "https://www.elnortedecastilla.es/segovia/solo-veintidos-pueblos-segovia-nacen-personas-mueren-20261205095831-nt.html",
-  "ok": true,
-  "ultimo": "2026-12-05T09:37:00.945Z"
- },
- "03f5b061cbb51207": {
-  "url": "https://eladelantado.com/segovia/2026/12/05/borrajeta-un-festival-de-comic-para-los-segovianos/",
-  "ok": true,
-  "ultimo": "2026-12-05T09:37:01.996Z"
- },
- "a8f83e7a24c15853": {
-  "url": "https://eladelantado.com/segovia/2026/12/05/leer-es-un-acto-personal-de-rebeldia-humana/",
-  "ok": true,
-  "ultimo": "2026-12-05T09:37:02.038Z"
- },
- "9ae85b6473f58de3": {
-  "url": "https://www.eldiasegovia.es/noticia/z5d852dd2-35b6-40ce-a1a64b268c757fba/202612/el-pq-cesara-temporalmente-su-actividad-a-partir-del-dia-13",
-  "ok": true,
-  "ultimo": "2026-12-05T09:37:02.198Z"
- },
- "53c2bc51b807f767": {
-  "url": "https://segoviaudaz.es/cuellar-afronta-una-indemnizacion-a-aquona-por-un-contrato-que-vencio-hace-trece-anos/",
-  "ok": true,
-  "ultimo": "2026-12-05T09:37:02.362Z"
- },
  "c63208e80dc2ac8f": {
   "url": "https://eladelantado.com/suplementos/2026/12/05/bodas-2026/",
   "ok": false,
   "intentos": 3,
   "ultimo": "2026-12-06T01:06:49.657Z",
   "motivo": "texto corto (103)"
- },
- "4e62d4a46d0eee1a": {
-  "url": "https://segoviaudaz.es/luces-de-navidad-en-segovia-2026-horarios-espectaculos-y-donde-verlos/",
-  "ok": true,
-  "ultimo": "2026-12-05T09:37:02.570Z"
- },
- "16cff26931699f36": {
-  "url": "https://eladelantado.com/segovia/2026/12/05/el-turismo-rural-segoviano-espera-rozar-el-90-de-ocupacion-durante-el-puente-de-diciembre/",
-  "ok": true,
-  "ultimo": "2026-12-05T09:37:02.588Z"
- },
- "e0d199eb66c166f8": {
-  "url": "https://segoviaudaz.es/agenda-navidena-de-los-pueblos-de-segovia/",
-  "ok": true,
-  "ultimo": "2026-12-05T09:37:02.816Z"
  },
  "47658edd4edbdf28": {
   "url": "https://www.elespanol.com/castilla-y-leon/region/segovia/20261205/ayuntamiento-cuellar-vincula-pleitos-actuales-pp-reprocha-postura-sentencia-aquona/1003744485132_0.html",
@@ -6385,5 +6338,132 @@
   "url": "https://www.eldiasegovia.es/noticia/zf7c15356-26b4-492a-9842689cefb22588/202612/el-dia-de-navidad-se-salda-con-tres-heridos-en-dos-accidentes",
   "ok": true,
   "ultimo": "2026-12-26T01:29:17.483Z"
+ },
+ "e7ac779c4fcc5089": {
+  "url": "https://www.abc.es/espana/castilla-leon/herido-arma-blanca-hombre-anos-segovia-20261226111043-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:53.753Z"
+ },
+ "3f2912fff6085a78": {
+  "url": "https://www.europapress.es/castilla-y-leon/noticia-herido-arma-blanca-agresion-segovia-20261226105317.html",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-26T15:05:53.784Z",
+  "motivo": "HTTP 403"
+ },
+ "cadf06e28fda5e55": {
+  "url": "https://www.abc.es/espana/castilla-leon/junta-destina-415-millones-construccion-nueve-bases-20261226120330-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:53.907Z"
+ },
+ "53d7afd3bec8c05e": {
+  "url": "https://www.tribunasegovia.com/noticias/471724/un-herido-de-arma-blanca-en-la-avenidad-del-acueducto",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:54.013Z"
+ },
+ "3e20a091c027630d": {
+  "url": "https://www.diariodecastillayleon.es/segovia/261226/110929/apunalan-en-el-abdomen-a-un-hombre-durante-la-madrugada-en-segovia.html",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:54.076Z"
+ },
+ "f9627dfba5625784": {
+  "url": "https://eladelantado.com/segovia/2026/12/26/un-hombre-de-unos-55-anos-resulta-herido-por-arma-blanca-en-el-abdomen-en-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:54.176Z"
+ },
+ "c6b80b6523e37d7a": {
+  "url": "https://www.elnortedecastilla.es/segovia/segovia-feminista-pide-contratar-medicos-objetores-aborto-20261226144334-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:54.219Z"
+ },
+ "fa6422722a306694": {
+  "url": "https://www.tribunasegovia.com/noticias/471721/castilla-y-leon-reforzara-el-operativo-contra-incendios-forestales-con-nueve-bases-prefabricadas",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:54.281Z"
+ },
+ "bd3f4d75aa2358d5": {
+  "url": "https://www.elnortedecastilla.es/segovia/200-segovianas-ano-desplazan-madrid-interrumpir-embarazo-20261226144244-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:54.364Z"
+ },
+ "98155c02adc4b965": {
+  "url": "https://www.elnortedecastilla.es/segovia/abortos-segovia-crecen-238-ultimo-lustro-20261226144311-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:54.415Z"
+ },
+ "3ad233c795dbb54a": {
+  "url": "https://eladelantado.com/provincia/2026/12/26/el-chapuzon-del-resfriado-de-san-rafael-cumplira-32-ediciones/",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:54.644Z"
+ },
+ "7892bcf67cab1711": {
+  "url": "https://www.eldiasegovia.es/noticia/z6f225827-9375-49b8-8bae37bfa8f342c2/202612/herido-un-hombre-por-arma-blanca-en-pleno-centro-de-segovia",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:54.661Z"
+ },
+ "1d33e7ec33be7f35": {
+  "url": "https://eladelantado.com/provincia/2026/12/26/copese-celebra-medio-siglo-de-vida-con-un-cortometraje-sobre-las-raices-de-los-pueblos/",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:55.103Z"
+ },
+ "e37363e12e4c4be0": {
+  "url": "https://eladelantado.com/provincia/2026/12/26/la-antigua-estacion-de-ferrocarril-preside-el-calendario-de-2027-de-ortigosa-del-pestano/",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:55.114Z"
+ },
+ "08592d6e635312d0": {
+  "url": "https://www.elnortedecastilla.es/segovia/herido-hombre-arma-blanca-tras-agresion-escasos-20261226110556-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:55.140Z"
+ },
+ "44b56c57b3e02e95": {
+  "url": "https://www.elnortedecastilla.es/segovia/procurador-reclama-explicaciones-dias-transcurridos-diagnostico-cancer-20261226101628-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:55.171Z"
+ },
+ "c1482c19e9036801": {
+  "url": "https://www.elnortedecastilla.es/segovia/once-comunidades-reclaman-exito-reposicion-arboles-secos-20261226101529-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:55.197Z"
+ },
+ "346476f32e733742": {
+  "url": "https://www.elnortedecastilla.es/segovia/empleo-resiste-empresas-segovianas-pese-incertidumbre-internacional-20261226101457-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:55.237Z"
+ },
+ "1f3b92a8720c2f52": {
+  "url": "https://www.elnortedecastilla.es/segovia/espectaculos-culturales-llegaran-once-pueblos-segovia-largo-20261226112258-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:55.259Z"
+ },
+ "f19a5c699e6dfb6b": {
+  "url": "https://segoviaudaz.es/detenidas-tres-personas-como-presuntas-autoras-de-cuatro-delitos-de-hurto-en-un-supermercado/",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:55.520Z"
+ },
+ "2733fa9607ba366b": {
+  "url": "https://www.cope.es/emisoras/castilla-y-leon/segovia-provincia/segovia/noticias/autismo-segovia-lanza-ano-campana-stop-pirotecnia-fiestas-proponemos-empatia-pirotecnia-20261226_3499843.html",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:55.701Z"
+ },
+ "093f577ef977ec76": {
+  "url": "https://www.elnortedecastilla.es/segovia/dilema-exportadores-segovianos-subir-precios-perder-rentabilidad-20261226101435-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:55.701Z"
+ },
+ "101c6b1ec5464757": {
+  "url": "https://segoviaudaz.es/un-herido-por-arma-blanca-esta-madrugada-en-la-avenida-del-acueducto/",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:56.241Z"
+ },
+ "6b99fa465ca7f54e": {
+  "url": "https://segoviaudaz.es/detenidas-dos-personas-como-presuntas-autoras-de-trece-delitos-de-hurto-de-catalizadores/",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:57.523Z"
+ },
+ "d82659fb65d292ea": {
+  "url": "https://segoviaudaz.es/la-musica-y-la-solidaridad-se-dan-la-mano-en-el-tradicional-concierto-de-navidad-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-26T15:05:58.697Z"
  }
 }
