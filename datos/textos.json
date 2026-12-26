@@ -6237,8 +6237,8 @@
  "3f2912fff6085a78": {
   "url": "https://www.europapress.es/castilla-y-leon/noticia-herido-arma-blanca-agresion-segovia-20261226105317.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-26T19:34:29.956Z",
+  "intentos": 3,
+  "ultimo": "2026-12-26T23:53:40.253Z",
   "motivo": "HTTP 403"
  },
  "cadf06e28fda5e55": {
@@ -6364,9 +6364,9 @@
  "9db900bd0d443cf2": {
   "url": "http://segovia247.es/art/13981/segovia-vive-la-magia-se-instala-en-la-carcel-hasta-el-lunes",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-26T19:34:30.655Z",
-  "motivo": "texto corto (271)"
+  "intentos": 2,
+  "ultimo": "2026-12-26T23:53:40.664Z",
+  "motivo": "texto corto (269)"
  },
  "77529c605c0dfa7c": {
   "url": "http://segovia247.es/art/13983/espana-espera-a-zarzuela-entre-ciberataques-luz-cara-y-gripe",
@@ -6406,9 +6406,9 @@
  "853ecbd83d918070": {
   "url": "http://segovia247.es/art/13982/aparcamiento-intermodal-abierto-en-los-dias-centrales",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-26T19:34:31.325Z",
-  "motivo": "texto corto (271)"
+  "intentos": 2,
+  "ultimo": "2026-12-26T23:53:41.621Z",
+  "motivo": "texto corto (269)"
  },
  "8391cdf7242cc49e": {
   "url": "https://eladelantado.com/segovia/2026/12/26/por-segovia-plantea-un-plan-para-el-agua-la-energia-y-la-vivienda/",
@@ -6419,5 +6419,94 @@
   "url": "https://www.tribunasegovia.com/noticias/471758/piden-mas-de-siete-anos-de-prision-para-un-anciano-por-pactar-un-matrimonio-para-tener-una-esclava-sexual",
   "ok": true,
   "ultimo": "2026-12-26T19:34:38.807Z"
+ },
+ "b5ff83329ddb28ab": {
+  "url": "http://segovia247.es/art/13993/pedro-delgado-atiende-a-los-medios-tras-la-91a-carrera-del-pavo",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-26T23:53:40.728Z",
+  "motivo": "texto corto (269)"
+ },
+ "af0308ce10b1139e": {
+  "url": "http://segovia247.es/art/13996/24-25-26-y-27-la-curiosidad-numerica-de-esta-navidad-que-no-volvera-a-leerse-asi-hasta-2126",
+  "ok": true,
+  "ultimo": "2026-12-26T23:53:40.732Z"
+ },
+ "1a9fa8a16a8cc56a": {
+  "url": "http://segovia247.es/art/13991/leon-xiv-denuncia-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-26T23:53:40.798Z",
+  "motivo": "texto corto (269)"
+ },
+ "b734b1e0bca44db8": {
+  "url": "https://eladelantado.com/segovia/2026/12/26/la-avenida-padre-claret-21-obras-y-un-proyecto-de-arreglo-integral-para-2027/",
+  "ok": true,
+  "ultimo": "2026-12-26T23:53:40.829Z"
+ },
+ "beb747f44c58a37b": {
+  "url": "https://eladelantado.com/segovia/2026/12/26/autismo-segovia-pide-acotar-los-petardos-a-dias-y-horarios-concretos/",
+  "ok": true,
+  "ultimo": "2026-12-26T23:53:40.844Z"
+ },
+ "f7782cdbe885559b": {
+  "url": "http://segovia247.es/art/13987/cuellar-presenta-hoy-los-nombres-que-no-se-dicen",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-26T23:53:41.092Z",
+  "motivo": "texto corto (269)"
+ },
+ "5ba96fa1b4dfb473": {
+  "url": "http://segovia247.es/art/13990/termina-la-primera-huelga-nacional-de-riders-con-seguimiento-del-76-segun-cgt",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-26T23:53:41.104Z",
+  "motivo": "texto corto (269)"
+ },
+ "63366a39498351a0": {
+  "url": "http://segovia247.es/art/13989/zarzuela-lunes-y-martes-nueve-audiencias-y-cinco-plantones",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-26T23:53:41.151Z",
+  "motivo": "texto corto (269)"
+ },
+ "ec3b504e61109bf7": {
+  "url": "http://segovia247.es/art/13988/el-432-de-los-mayores-de-60-llega-a-navidad-sin-vacunarse-de-la-gripe",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-26T23:53:41.161Z",
+  "motivo": "texto corto (269)"
+ },
+ "6a04a6a6a77da832": {
+  "url": "http://segovia247.es/art/13986/la-san-silvestre-sube-hoy-a-12-euros-inscripcion-online-hasta-el-30",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-26T23:53:41.351Z",
+  "motivo": "texto corto (269)"
+ },
+ "2dc12e28ccaa6502": {
+  "url": "http://segovia247.es/art/13992/cronica-del-dia-de-navidad-segovia-sin-cadena-espana-entre-el-agua-fria-y-la-mesa-puesta",
+  "ok": true,
+  "ultimo": "2026-12-26T23:53:41.376Z"
+ },
+ "d77ae345eab98d0b": {
+  "url": "http://segovia247.es/art/13994/pedro-delgado-disfruta-de-la-91a-carrera-del-pavo-y-reclama-menos-burocracia-para-apoyar-el-deporte-base",
+  "ok": true,
+  "ultimo": "2026-12-26T23:53:41.397Z"
+ },
+ "083fad69378c0f25": {
+  "url": "http://segovia247.es/art/13998/hugo-sanz-gana-la-91a-carrera-del-pavo-2026-en-segovia",
+  "ok": true,
+  "ultimo": "2026-12-26T23:53:41.397Z"
+ },
+ "0c50037751aba20e": {
+  "url": "http://segovia247.es/art/13997/tradiciones-del-dia-de-navidad-en-segovia-sin-cadena-en-barcelona-y-gijon-al-agua",
+  "ok": true,
+  "ultimo": "2026-12-26T23:53:41.446Z"
+ },
+ "9095b752ba86eaa7": {
+  "url": "http://segovia247.es/art/13995/perico-delgado-en-la-carrera-del-pavo-siempre-dicen-que-hay-ayudas-fiscales-pero-hay-que-reunir-demasiado-papeleo",
+  "ok": true,
+  "ultimo": "2026-12-26T23:53:41.461Z"
  }
 }
