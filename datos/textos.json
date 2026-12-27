@@ -1,135 +1,4 @@
 {
- "dbf6421accb99dbe": {
-  "url": "https://www.ondacero.es/podcast/emisoras/valladolid/castilla-leon-onda/castilla-leon-onda-04122026_202612046b1270be1cfa180007fe49bb.html",
-  "ok": false,
-  "intentos": 3,
-  "ultimo": "2026-12-06T09:16:55.855Z",
-  "motivo": "texto corto (89)"
- },
- "aa9ce3a70895f706": {
-  "url": "https://www.ondacero.es/podcast/emisoras/valladolid/castilla-leon-onda/lugar-mancha-seguimos-huellas-navidad_202612046b12c911e230dd00070349cd.html",
-  "ok": false,
-  "intentos": 3,
-  "ultimo": "2026-12-06T09:16:55.934Z",
-  "motivo": "texto corto (89)"
- },
- "d0eacbba7b3d96d8": {
-  "url": "https://www.ondacero.es/podcast/emisoras/valladolid/brujula-castilla-leon/brujula-castilla-leon-04122026_202612046b1270e32a9e6000075be7bf.html",
-  "ok": false,
-  "intentos": 3,
-  "ultimo": "2026-12-06T09:16:55.892Z",
-  "motivo": "texto corto (89)"
- },
- "d11ee7e6681eef67": {
-  "url": "https://www.cope.es/emisoras/castilla-y-leon/segovia-provincia/segovia/noticias/dulce-tentacion-vuelve-ano-escaparate-dulces-artesanos-21-conventos-castilla-leon-20261206_3488621.html",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:53.371Z"
- },
- "de99cc4ad136bd01": {
-  "url": "https://www.elnortedecastilla.es/segovia/embestida-gripe-infantil-irrumpe-ninos-vacunados-anos-20261206081423-nt.html",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:53.602Z"
- },
- "d3b61799370a2e01": {
-  "url": "https://www.elnortedecastilla.es/segovia/segovia-apura-iniciar-obras-puerta-luna-estudia-20261206081308-nt.html",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:53.645Z"
- },
- "3086484d4aff64da": {
-  "url": "https://www.elnortedecastilla.es/segovia/cantalejo-eleva-presupuesto-millones-euros-reserva-624000-20261206081140-nt.html",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:53.682Z"
- },
- "51c0f5b7fec38610": {
-  "url": "https://www.elnortedecastilla.es/segovia/puedo-dejar-hijo-negocio-instalaciones-20261206081043-nt.html",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:53.724Z"
- },
- "567abed5319495c1": {
-  "url": "https://www.elnortedecastilla.es/segovia/pueblo-segovia-recauda-subvenciones-construir-poligono-tras-20261206080947-nt.html",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:53.853Z"
- },
- "de87eb18f05f152a": {
-  "url": "https://segoviaudaz.es/cada-habitante-de-castilla-y-leon-genera-mas-de-un-kilo-de-basura-al-dia/",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:54.328Z"
- },
- "7f24aaf767659553": {
-  "url": "https://eladelantado.com/segovia/2026/12/06/el-marques-de-lozoya-grande-de-espana-y-de-segovia/",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:54.381Z"
- },
- "deb212e9c0cd30c3": {
-  "url": "https://segoviaudaz.es/planes-para-combatir-el-frio-sin-salir-de-segovia/",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:54.409Z"
- },
- "4f2e039c22e7e412": {
-  "url": "https://segoviaudaz.es/recuperar-casas-pueblos-segovia/",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:54.431Z"
- },
- "8204a0d26bc01acb": {
-  "url": "https://segoviaudaz.es/tesoros-para-descubrir-en-cada-comarca-de-segovia/",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:54.587Z"
- },
- "333b2de9b411b7ec": {
-  "url": "https://segoviaudaz.es/siete-claves-para-evitar-problemas-si-la-suerte-llama/",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:54.607Z"
- },
- "974ab0a30abfccd4": {
-  "url": "https://eladelantado.com/segovia/2026/12/06/hospital-de-dia-de-segovia-la-joya-de-la-geriatria-de-castilla-y-leon/",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:54.965Z"
- },
- "360e10e7d41de8f0": {
-  "url": "https://eladelantado.com/segovia/2026/12/06/atencion-individualizada-para-volver-a-casa-recuperado/",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:55.004Z"
- },
- "7195005d5a7424d2": {
-  "url": "https://eladelantado.com/segovia/2026/12/06/allen-ginsberg-cien-anos-del-aullido-que-sacudio-al-pop/",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:55.098Z"
- },
- "e6a43611de657a03": {
-  "url": "https://eladelantado.com/suplementos/2026/12/06/trabajo-en-equipo-exito-seguro/",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:55.113Z"
- },
- "190d868818a214cb": {
-  "url": "https://eladelantado.com/segovia/2026/12/06/la-villa-de-coca-el-imponente-castillo-del-s-xv-ii/",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:55.267Z"
- },
- "3de9e40e5f444f70": {
-  "url": "https://eladelantado.com/segovia/2026/12/06/las-sinuosas-hoces-que-acompanan-al-rio-duraton-ii/",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:55.277Z"
- },
- "0900b84d1ac92f3a": {
-  "url": "https://eladelantado.com/segovia/2026/12/06/dominica-contreras-vuelve-a-la-carga-con-el-acueducto/",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:55.418Z"
- },
- "9f88cd348b07f7e2": {
-  "url": "https://eladelantado.com/segovia/2026/12/06/las-cenas-de-empresa-adelantan-sus-reservas-y-agotan-fechas-en-algunos-restaurantes-de-segovia/",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:55.433Z"
- },
- "1da03a6d01a94c92": {
-  "url": "https://eladelantado.com/segovia/2026/12/06/enrique-del-barrio-queria-mostrar-esa-otra-segovia-que-muchas-veces-pasa-desapercibida/",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:55.571Z"
- },
- "57e4804bffa788ed": {
-  "url": "https://www.eldiasegovia.es/noticia/zf4b29bf7-f2af-420a-bef1dcf224a640d2/202612/intoxicado-un-nino-9-anos-en-el-espinar-por-una-estufa",
-  "ok": true,
-  "ultimo": "2026-12-06T09:16:56.466Z"
- },
  "cb3273c1e52aee2f": {
   "url": "https://www.elnortedecastilla.es/segovia/coche-empotra-vivienda-pueblo-segovia-tras-salirse-20261206140906-nt.html",
   "ok": true,
@@ -6386,9 +6255,9 @@
  "b5ff83329ddb28ab": {
   "url": "http://segovia247.es/art/13993/pedro-delgado-atiende-a-los-medios-tras-la-91a-carrera-del-pavo",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-27T06:19:06.869Z",
-  "motivo": "texto corto (271)"
+  "intentos": 3,
+  "ultimo": "2026-12-27T13:49:56.916Z",
+  "motivo": "texto corto (270)"
  },
  "af0308ce10b1139e": {
   "url": "http://segovia247.es/art/13996/24-25-26-y-27-la-curiosidad-numerica-de-esta-navidad-que-no-volvera-a-leerse-asi-hasta-2126",
@@ -6398,9 +6267,9 @@
  "1a9fa8a16a8cc56a": {
   "url": "http://segovia247.es/art/13991/leon-xiv-denuncia-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-27T06:19:07.015Z",
-  "motivo": "texto corto (271)"
+  "intentos": 3,
+  "ultimo": "2026-12-27T13:49:56.909Z",
+  "motivo": "texto corto (270)"
  },
  "b734b1e0bca44db8": {
   "url": "https://eladelantado.com/segovia/2026/12/26/la-avenida-padre-claret-21-obras-y-un-proyecto-de-arreglo-integral-para-2027/",
@@ -6415,37 +6284,37 @@
  "f7782cdbe885559b": {
   "url": "http://segovia247.es/art/13987/cuellar-presenta-hoy-los-nombres-que-no-se-dicen",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-27T06:19:07.638Z",
-  "motivo": "texto corto (271)"
+  "intentos": 3,
+  "ultimo": "2026-12-27T13:49:57.267Z",
+  "motivo": "texto corto (270)"
  },
  "5ba96fa1b4dfb473": {
   "url": "http://segovia247.es/art/13990/termina-la-primera-huelga-nacional-de-riders-con-seguimiento-del-76-segun-cgt",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-27T06:19:07.211Z",
-  "motivo": "texto corto (271)"
+  "intentos": 3,
+  "ultimo": "2026-12-27T13:49:56.893Z",
+  "motivo": "texto corto (270)"
  },
  "63366a39498351a0": {
   "url": "http://segovia247.es/art/13989/zarzuela-lunes-y-martes-nueve-audiencias-y-cinco-plantones",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-27T06:19:07.333Z",
-  "motivo": "texto corto (271)"
+  "intentos": 3,
+  "ultimo": "2026-12-27T13:49:57.025Z",
+  "motivo": "texto corto (270)"
  },
  "ec3b504e61109bf7": {
   "url": "http://segovia247.es/art/13988/el-432-de-los-mayores-de-60-llega-a-navidad-sin-vacunarse-de-la-gripe",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-27T06:19:07.221Z",
-  "motivo": "texto corto (271)"
+  "intentos": 3,
+  "ultimo": "2026-12-27T13:49:57.202Z",
+  "motivo": "texto corto (270)"
  },
  "6a04a6a6a77da832": {
   "url": "http://segovia247.es/art/13986/la-san-silvestre-sube-hoy-a-12-euros-inscripcion-online-hasta-el-30",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-27T06:19:07.344Z",
-  "motivo": "texto corto (271)"
+  "intentos": 3,
+  "ultimo": "2026-12-27T13:49:57.253Z",
+  "motivo": "texto corto (270)"
  },
  "2dc12e28ccaa6502": {
   "url": "http://segovia247.es/art/13992/cronica-del-dia-de-navidad-segovia-sin-cadena-espana-entre-el-agua-fria-y-la-mesa-puesta",
@@ -6511,5 +6380,127 @@
   "url": "https://eladelantado.com/segovia/2026/12/27/que-torero-hizo-mas-veces-el-paseillo-en-segovia-durante-la-temporada-2026/",
   "ok": true,
   "ultimo": "2026-12-27T06:19:07.042Z"
+ },
+ "0a4aa0bbea2f029b": {
+  "url": "https://www.abc.es/espana/castilla-leon/muere-hombre-tras-salirse-vehiculo-via-mozoncillo-20261227113023-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:53.627Z"
+ },
+ "15af0e216958b77a": {
+  "url": "https://www.elnortedecastilla.es/segovia/muere-joven-muere-tras-dar-varias-vueltas-20261227105224-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:53.671Z"
+ },
+ "d0ada7366e7bf302": {
+  "url": "https://www.elnortedecastilla.es/segovia/demanda-autobuses-diarios-segovia-extiende-pueblos-campina-20261227145113-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:53.820Z"
+ },
+ "b4860be7fe32987d": {
+  "url": "https://www.elespanol.com/castilla-y-leon/region/segovia/20261227/tragedia-carreteras-segovia-fallecido-sufrir-salida-via-mozoncillo/1003744508056_0.html",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:53.834Z"
+ },
+ "2f149a48660fd58f": {
+  "url": "https://www.elnortedecastilla.es/segovia/palazuelos-eresma-reclama-semaforos-pulsar-cruzar-carretera-20261227102558-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:53.883Z"
+ },
+ "a4e603d4eb1f76bd": {
+  "url": "https://www.diariodecastillayleon.es/segovia/261227/110941/muere-hombre-35-anos-salir-via-coche-dar-vueltas-campana-mozoncillo-segovia.html",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:53.975Z"
+ },
+ "3f23c483e9834439": {
+  "url": "https://eladelantado.com/provincia/2026/12/27/fallece-un-hombre-de-unos-35-anos-tras-volcar-su-turismo-en-la-carretera-sg-211-en-mozoncillo/",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:54.292Z"
+ },
+ "dc8e657ca6033ce4": {
+  "url": "https://eladelantado.com/provincia/2026/12/27/otero-de-herreros-sufre-varios-actos-vandalicos-en-la-noche-del-sabado/",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:54.776Z"
+ },
+ "820f5ef6e5dc19d5": {
+  "url": "https://eladelantado.com/provincia/2026/12/27/la-carrera-popular-navidena-de-navas-de-san-antonio-reune-a-167-participantes/",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:55.157Z"
+ },
+ "62bf91abfe732fb2": {
+  "url": "https://www.tribunasegovia.com/noticias/471805/fallece-un-joven-en-accidente-de-trtafico-en-mozoncillo",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:55.397Z"
+ },
+ "7ee94276f0c555a9": {
+  "url": "https://www.eldiasegovia.es/noticia/z7ea2486b-21d8-49b7-aa5c11bfd015d3e2/202612/accidente-mortal-en-mozoncillo-tras-varias-vueltas-de-campana",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:55.505Z"
+ },
+ "db4fc8548c1010e9": {
+  "url": "https://www.elnortedecastilla.es/segovia/ayuntamiento-descarta-reponer-marquesinas-retiradas-tres-paradas-20261227130138-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:55.574Z"
+ },
+ "dfaa5b3ce9426aca": {
+  "url": "https://lavozdeelespinar.es/decoracion-navidena-del-grupo-tejiendo-la-estacion/",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-27T13:49:55.610Z",
+  "motivo": "texto corto (142)"
+ },
+ "00117c91895da3a2": {
+  "url": "https://eladelantado.com/provincia/2026/12/27/los-bomberos-de-la-diputacion-ensayan-su-respuesta-ante-un-simulacro-de-incendio-en-las-destilerias-dyc/",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:55.714Z"
+ },
+ "911c944290f588e4": {
+  "url": "https://www.elnortedecastilla.es/segovia/incendio-simulado-moviliza-bomberos-diputacion-segovia-destilerias-20261227115705-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:55.815Z"
+ },
+ "5c90dd1621d7830d": {
+  "url": "https://oterodeherreros.es/actos-de-vandalismo/",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:55.860Z"
+ },
+ "d370ed3ca0a8314c": {
+  "url": "https://www.elnortedecastilla.es/segovia/mercado-huertos-afronta-tercera-navidad-cerrado-20261227105655-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:55.955Z"
+ },
+ "d618d93e6d0895c3": {
+  "url": "https://www.elnortedecastilla.es/segovia/alfoz-siente-desconectado-centro-salud-nueva-segovia-20261227103017-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:56.037Z"
+ },
+ "0c3e15f03d3ec4fe": {
+  "url": "https://eladelantado.com/provincia/2026/12/27/la-fes-cuenta-con-26-ayuntamientos-en-su-red-de-emprendedores/",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:56.050Z"
+ },
+ "f773a62fe52ceb96": {
+  "url": "https://www.elnordestedesegovia.es/desarrollo-rural/22-iniciativas-institucionales/1864-riaza-tendra-una-nueva-base-contra-incendios-forestales",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:56.068Z"
+ },
+ "80ebf4c87b0f1a9e": {
+  "url": "https://eladelantado.com/provincia/2026/12/27/actuacion-navidena-del-coro-segoviano-audite-en-la-iglesia-de-valseca/",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:56.094Z"
+ },
+ "296303499f70e049": {
+  "url": "https://www.elnortedecastilla.es/segovia/dulzaineros-hermanos-ramos-mayordomos-nino-bola-cuellar-20261227102709-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:56.348Z"
+ },
+ "be7a1ce63e2da531": {
+  "url": "https://www.eldiasegovia.es/noticia/z4f956092-a48f-4588-9bca47e7c6f14e53/202612/los-bomberos-realizan-un-simulacro-de-incendio-en-la-dyc",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:56.471Z"
+ },
+ "c41fb71e8d96f963": {
+  "url": "https://segoviaudaz.es/cinco-encantadores-pueblos-de-segovia-con-menos-de-30-habitantes/",
+  "ok": true,
+  "ultimo": "2026-12-27T13:49:57.680Z"
  }
 }
