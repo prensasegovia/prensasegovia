@@ -1,11 +1,4 @@
 {
- "c63208e80dc2ac8f": {
-  "url": "https://eladelantado.com/suplementos/2026/12/05/bodas-2026/",
-  "ok": false,
-  "intentos": 3,
-  "ultimo": "2026-12-06T01:06:49.657Z",
-  "motivo": "texto corto (103)"
- },
  "dbf6421accb99dbe": {
   "url": "https://www.ondacero.es/podcast/emisoras/valladolid/castilla-leon-onda/castilla-leon-onda-04122026_202612046b1270be1cfa180007fe49bb.html",
   "ok": false,
@@ -26,36 +19,6 @@
   "intentos": 3,
   "ultimo": "2026-12-06T09:16:55.892Z",
   "motivo": "texto corto (89)"
- },
- "8f119391a8e64686": {
-  "url": "https://www.elnortedecastilla.es/segovia/pradena-reune-doce-productores-segovianos-xiv-feria-20261205202853-nt.html",
-  "ok": true,
-  "ultimo": "2026-12-06T01:06:48.801Z"
- },
- "9e9438af1253ecbf": {
-  "url": "https://eladelantado.com/provincia/2026/12/05/un-menor-de-9-anos-trasladado-al-hospital-tras-una-intoxicacion-por-la-mala-combustion-de-una-estufa-en-el-espinar/",
-  "ok": true,
-  "ultimo": "2026-12-06T01:06:49.023Z"
- },
- "01ba59010853a1f2": {
-  "url": "https://eladelantado.com/segovia/2026/12/05/mas-de-19-000-segovianos-pueden-sufrir-una-enfermedad-rara/",
-  "ok": true,
-  "ultimo": "2026-12-06T01:06:49.314Z"
- },
- "82906ddc0f401a88": {
-  "url": "https://eladelantado.com/castilla-leon/2026/12/05/el-gobierno-autonomico-presenta-su-plan-de-eficiencia-que-preve-derogar-133-leyes-y-simplificar-burocracia/",
-  "ok": true,
-  "ultimo": "2026-12-06T01:06:49.329Z"
- },
- "5c761c6f34df8bef": {
-  "url": "https://eladelantado.com/castilla-leon/2026/12/05/un-nuevo-foco-de-lengua-azul-en-valladolid-eleva-a-4-las-provincias-afectadas-en-la-comunidad/",
-  "ok": true,
-  "ultimo": "2026-12-06T01:06:49.355Z"
- },
- "13605ca33ea8d8bf": {
-  "url": "https://segoviaudaz.es/esta-es-la-programacion-de-diciembre-de-la-casa-de-la-lectura/",
-  "ok": true,
-  "ultimo": "2026-12-06T01:06:51.525Z"
  },
  "d11ee7e6681eef67": {
   "url": "https://www.cope.es/emisoras/castilla-y-leon/segovia-provincia/segovia/noticias/dulce-tentacion-vuelve-ano-escaparate-dulces-artesanos-21-conventos-castilla-leon-20261206_3488621.html",
@@ -6364,9 +6327,9 @@
  "9db900bd0d443cf2": {
   "url": "http://segovia247.es/art/13981/segovia-vive-la-magia-se-instala-en-la-carcel-hasta-el-lunes",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-26T23:53:40.664Z",
-  "motivo": "texto corto (269)"
+  "intentos": 3,
+  "ultimo": "2026-12-27T06:19:06.150Z",
+  "motivo": "texto corto (271)"
  },
  "77529c605c0dfa7c": {
   "url": "http://segovia247.es/art/13983/espana-espera-a-zarzuela-entre-ciberataques-luz-cara-y-gripe",
@@ -6406,9 +6369,9 @@
  "853ecbd83d918070": {
   "url": "http://segovia247.es/art/13982/aparcamiento-intermodal-abierto-en-los-dias-centrales",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-26T23:53:41.621Z",
-  "motivo": "texto corto (269)"
+  "intentos": 3,
+  "ultimo": "2026-12-27T06:19:07.766Z",
+  "motivo": "texto corto (271)"
  },
  "8391cdf7242cc49e": {
   "url": "https://eladelantado.com/segovia/2026/12/26/por-segovia-plantea-un-plan-para-el-agua-la-energia-y-la-vivienda/",
@@ -6423,9 +6386,9 @@
  "b5ff83329ddb28ab": {
   "url": "http://segovia247.es/art/13993/pedro-delgado-atiende-a-los-medios-tras-la-91a-carrera-del-pavo",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-26T23:53:40.728Z",
-  "motivo": "texto corto (269)"
+  "intentos": 2,
+  "ultimo": "2026-12-27T06:19:06.869Z",
+  "motivo": "texto corto (271)"
  },
  "af0308ce10b1139e": {
   "url": "http://segovia247.es/art/13996/24-25-26-y-27-la-curiosidad-numerica-de-esta-navidad-que-no-volvera-a-leerse-asi-hasta-2126",
@@ -6435,9 +6398,9 @@
  "1a9fa8a16a8cc56a": {
   "url": "http://segovia247.es/art/13991/leon-xiv-denuncia-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-26T23:53:40.798Z",
-  "motivo": "texto corto (269)"
+  "intentos": 2,
+  "ultimo": "2026-12-27T06:19:07.015Z",
+  "motivo": "texto corto (271)"
  },
  "b734b1e0bca44db8": {
   "url": "https://eladelantado.com/segovia/2026/12/26/la-avenida-padre-claret-21-obras-y-un-proyecto-de-arreglo-integral-para-2027/",
@@ -6452,37 +6415,37 @@
  "f7782cdbe885559b": {
   "url": "http://segovia247.es/art/13987/cuellar-presenta-hoy-los-nombres-que-no-se-dicen",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-26T23:53:41.092Z",
-  "motivo": "texto corto (269)"
+  "intentos": 2,
+  "ultimo": "2026-12-27T06:19:07.638Z",
+  "motivo": "texto corto (271)"
  },
  "5ba96fa1b4dfb473": {
   "url": "http://segovia247.es/art/13990/termina-la-primera-huelga-nacional-de-riders-con-seguimiento-del-76-segun-cgt",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-26T23:53:41.104Z",
-  "motivo": "texto corto (269)"
+  "intentos": 2,
+  "ultimo": "2026-12-27T06:19:07.211Z",
+  "motivo": "texto corto (271)"
  },
  "63366a39498351a0": {
   "url": "http://segovia247.es/art/13989/zarzuela-lunes-y-martes-nueve-audiencias-y-cinco-plantones",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-26T23:53:41.151Z",
-  "motivo": "texto corto (269)"
+  "intentos": 2,
+  "ultimo": "2026-12-27T06:19:07.333Z",
+  "motivo": "texto corto (271)"
  },
  "ec3b504e61109bf7": {
   "url": "http://segovia247.es/art/13988/el-432-de-los-mayores-de-60-llega-a-navidad-sin-vacunarse-de-la-gripe",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-26T23:53:41.161Z",
-  "motivo": "texto corto (269)"
+  "intentos": 2,
+  "ultimo": "2026-12-27T06:19:07.221Z",
+  "motivo": "texto corto (271)"
  },
  "6a04a6a6a77da832": {
   "url": "http://segovia247.es/art/13986/la-san-silvestre-sube-hoy-a-12-euros-inscripcion-online-hasta-el-30",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-26T23:53:41.351Z",
-  "motivo": "texto corto (269)"
+  "intentos": 2,
+  "ultimo": "2026-12-27T06:19:07.344Z",
+  "motivo": "texto corto (271)"
  },
  "2dc12e28ccaa6502": {
   "url": "http://segovia247.es/art/13992/cronica-del-dia-de-navidad-segovia-sin-cadena-espana-entre-el-agua-fria-y-la-mesa-puesta",
@@ -6508,5 +6471,45 @@
   "url": "http://segovia247.es/art/13995/perico-delgado-en-la-carrera-del-pavo-siempre-dicen-que-hay-ayudas-fiscales-pero-hay-que-reunir-demasiado-papeleo",
   "ok": true,
   "ultimo": "2026-12-26T23:53:41.461Z"
+ },
+ "c4f84b695205ec3b": {
+  "url": "https://eladelantado.com/segovia/2026/12/27/diego-conte-el-detonante-para-escribir-el-libro-fue-descubrir-que-uno-de-sepulveda-mi-pueblo-habia-muerto-en-el-campo-de-concentracion-de-dachau/",
+  "ok": true,
+  "ultimo": "2026-12-27T06:19:05.956Z"
+ },
+ "44fe13a8f31e6f10": {
+  "url": "https://eladelantado.com/segovia/2026/12/27/nieva-una-planicie-de-arena-y-cuarcitas/",
+  "ok": true,
+  "ultimo": "2026-12-27T06:19:06.237Z"
+ },
+ "9f9b0c73d85e6ad5": {
+  "url": "https://eladelantado.com/segovia/2026/12/27/billie-holiday-perseguida-y-acosada-hasta-su-ultimo-aliento/",
+  "ok": true,
+  "ultimo": "2026-12-27T06:19:06.304Z"
+ },
+ "b6b5bebe98116255": {
+  "url": "https://eladelantado.com/segovia/2026/12/27/segovia-multiplica-por-siete-los-delitos-digitales-en-una-decada/",
+  "ok": true,
+  "ultimo": "2026-12-27T06:19:06.322Z"
+ },
+ "1d15ce13e745e511": {
+  "url": "https://eladelantado.com/segovia/2026/12/27/radiografia-de-la-agricultura-y-ganaderia-de-castilla-y-leon/",
+  "ok": true,
+  "ultimo": "2026-12-27T06:19:06.478Z"
+ },
+ "2599489327ab8fc2": {
+  "url": "https://eladelantado.com/segovia/2026/12/27/la-navidad-tratada-por-el-arte-romanico-segoviano-ii/",
+  "ok": true,
+  "ultimo": "2026-12-27T06:19:06.620Z"
+ },
+ "8c82ed5a91939464": {
+  "url": "https://segoviaudaz.es/la-factura-de-la-luz-subira-en-enero-para-millones-de-hogares-por-una-clausula-que-puede-pasar-inadvertida/",
+  "ok": true,
+  "ultimo": "2026-12-27T06:19:06.954Z"
+ },
+ "a949db79b3feb053": {
+  "url": "https://eladelantado.com/segovia/2026/12/27/que-torero-hizo-mas-veces-el-paseillo-en-segovia-durante-la-temporada-2026/",
+  "ok": true,
+  "ultimo": "2026-12-27T06:19:07.042Z"
  }
 }
