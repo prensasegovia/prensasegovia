@@ -1,29 +1,4 @@
 {
- "cb3273c1e52aee2f": {
-  "url": "https://www.elnortedecastilla.es/segovia/coche-empotra-vivienda-pueblo-segovia-tras-salirse-20261206140906-nt.html",
-  "ok": true,
-  "ultimo": "2026-12-06T18:06:01.543Z"
- },
- "282572399e545308": {
-  "url": "https://lavozdeelespinar.es/la-intoxicacion-de-cuatro-personas-en-una-pena-de-el-espinar-queda-en-un-susto/",
-  "ok": true,
-  "ultimo": "2026-12-06T18:06:01.975Z"
- },
- "1f133c34519887ad": {
-  "url": "https://eladelantado.com/segovia/2026/12/06/borrajeta-un-festival-de-comic-para-los-segovianos/",
-  "ok": true,
-  "ultimo": "2026-12-06T18:06:02.237Z"
- },
- "fbc839b8eb25bad7": {
-  "url": "https://segoviaudaz.es/la-investigacion-sanitaria-que-se-hace-en-segovia-y-que-pocos-conocen/",
-  "ok": true,
-  "ultimo": "2026-12-06T18:06:03.073Z"
- },
- "541cc5ffa03fc64b": {
-  "url": "https://escuellar.es/la-rotonda-provisional-en-la-antigua-carretera-de-segovia-de-cuellar-entra-en-su-fase-final/",
-  "ok": true,
-  "ultimo": "2026-12-06T18:06:04.106Z"
- },
  "84131dd9d3410911": {
   "url": "https://www.elnortedecastilla.es/segovia/navidad-entra-palacio-20261206204106-nt.html",
   "ok": true,
@@ -6444,8 +6419,8 @@
  "dfaa5b3ce9426aca": {
   "url": "https://lavozdeelespinar.es/decoracion-navidena-del-grupo-tejiendo-la-estacion/",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-27T13:49:55.610Z",
+  "intentos": 2,
+  "ultimo": "2026-12-27T19:01:18.963Z",
   "motivo": "texto corto (142)"
  },
  "00117c91895da3a2": {
@@ -6502,5 +6477,25 @@
   "url": "https://segoviaudaz.es/cinco-encantadores-pueblos-de-segovia-con-menos-de-30-habitantes/",
   "ok": true,
   "ultimo": "2026-12-27T13:49:57.680Z"
+ },
+ "8d8c571d9c7e38d2": {
+  "url": "https://www.diariodecastillayleon.es/segovia/261227/110951/bomberos-diputacion-segovia-realizan-simulacro-incendio-instalaciones-destilerias-dyc-palazuelos-eresma.html",
+  "ok": true,
+  "ultimo": "2026-12-27T19:01:18.647Z"
+ },
+ "067def4cfa151af0": {
+  "url": "http://segovia247.es/art/13999/pedro-delgado-fotografiado-apoyado-sobre-los-sillares-del-acueducto-de-segovia-pese-a-la-normativa-de-proteccion",
+  "ok": true,
+  "ultimo": "2026-12-27T19:01:19.019Z"
+ },
+ "fa1158d2977a0b9a": {
+  "url": "https://segoviaudaz.es/un-pueblo-de-segovia-registra-la-segunda-temperatura-mas-baja-de-espana/",
+  "ok": true,
+  "ultimo": "2026-12-27T19:01:19.474Z"
+ },
+ "421962aee5bcf16f": {
+  "url": "https://segoviaudaz.es/un-fallecido-tras-la-salida-de-via-de-un-coche-y-dar-varias-vueltas-de-campana-en-mozoncillo/",
+  "ok": true,
+  "ultimo": "2026-12-27T19:01:19.504Z"
  }
 }
