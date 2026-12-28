@@ -1,54 +1,4 @@
 {
- "e76ec95808a99855": {
-  "url": "https://www.cope.es/emisoras/castilla-y-leon/segovia-provincia/segovia/noticias/colegio-arquitectos-segovia-esperar-firmar-pronto-convenio-ayuntamiento-inversiones-resuelven-pronto-20261207_3488650.html",
-  "ok": true,
-  "ultimo": "2026-12-07T08:50:23.616Z"
- },
- "fbeaea47d71a87fd": {
-  "url": "https://eladelantado.com/segovia/2026/12/07/el-servicio-provincial-de-bomberos-supera-las-850-intervenciones-en-su-primer-ano/",
-  "ok": true,
-  "ultimo": "2026-12-07T08:50:24.284Z"
- },
- "ffeed049e1a8227a": {
-  "url": "https://eladelantado.com/segovia/2026/12/07/el-lechazo-y-el-cochinillo-llegan-al-periodo-navideno-con-sus-cotizaciones-al-alza/",
-  "ok": true,
-  "ultimo": "2026-12-07T08:50:24.761Z"
- },
- "a98bb38235f8a422": {
-  "url": "https://eladelantado.com/provincia/2026/12/07/una-queseria-tan-pequenita-como-la-nuestra-y-de-pronto-un-super-oro/",
-  "ok": true,
-  "ultimo": "2026-12-07T08:50:24.873Z"
- },
- "97e40caf8b498af3": {
-  "url": "https://segoviaudaz.es/cuanto-costara-hacer-la-compra-de-navidad-estos-son-los-alimentos-que-mas-han-subido-de-precio/",
-  "ok": true,
-  "ultimo": "2026-12-07T08:50:24.943Z"
- },
- "c0f96ac08e53d3f7": {
-  "url": "https://segoviaudaz.es/sabias-que-el-ultimo-emperador-romano-nacio-en-un-pueblo-de-segovia/",
-  "ok": true,
-  "ultimo": "2026-12-07T08:50:25.301Z"
- },
- "6608e7be3a00827a": {
-  "url": "https://segoviaudaz.es/segovia-espera-recuperar-el-mercado-de-los-huertos-en-2027/",
-  "ok": true,
-  "ultimo": "2026-12-07T08:50:25.314Z"
- },
- "5bef3961f3d962da": {
-  "url": "https://eladelantado.com/segovia/2026/12/07/los-andariegos-llevan-los-productos-segovianos-a-gran-canaria-en-el-xxx-aniversario-de-su-hermanamiento/",
-  "ok": true,
-  "ultimo": "2026-12-07T08:50:25.339Z"
- },
- "e1dafb497367f1ac": {
-  "url": "https://segoviaudaz.es/los-pueblos-de-segovia-con-los-nombres-mas-curiosos-y-las-historias-que-esconden/",
-  "ok": true,
-  "ultimo": "2026-12-07T08:50:25.453Z"
- },
- "b1fbf423f0ebbc99": {
-  "url": "https://eladelantado.com/segovia/2026/12/07/la-mision-del-periodista-es-poner-el-micro-donde-ocurren-las-cosas/",
-  "ok": true,
-  "ultimo": "2026-12-07T08:50:25.511Z"
- },
  "2ba90d5198e9e2bd": {
   "url": "https://www.elnortedecastilla.es/segovia/incendio-cocina-pone-prueba-plan-evacuacion-colegio-20261207101359-nt.html",
   "ok": true,
@@ -6487,5 +6437,129 @@
   "url": "https://eladelantado.com/castilla-leon/2026/12/28/cae-la-concesion-de-prestamos-hipotecarios-para-compra-de-vivienda-en-la-comunidad/",
   "ok": true,
   "ultimo": "2026-12-28T03:06:39.622Z"
+ },
+ "1169dac7c6f3a18c": {
+  "url": "https://www.elnortedecastilla.es/segovia/asaja-respalda-extraccion-lobos-provincia-segovia-20261228094546-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-28T12:09:58.499Z"
+ },
+ "2d7b69286c6276e5": {
+  "url": "https://www.elespanol.com/castilla-y-leon/sucesos/20261228/muertos-numerosos-heridos-carreteras-castilla-leon-primera-fase-navidad/1003744508479_0.html",
+  "ok": true,
+  "ultimo": "2026-12-28T12:09:58.820Z"
+ },
+ "c9ae127fdd198c4f": {
+  "url": "https://www.europapress.es/castilla-y-leon/noticia-bomberos-diputacion-segovia-realizan-simulacro-incendio-instalaciones-destileria-palazuelos-20261227114253.html",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-28T12:09:59.122Z",
+  "motivo": "HTTP 403"
+ },
+ "5db191f034a10455": {
+  "url": "https://lavozdeelespinar.es/desaparecen-las-bolas-del-paseo-de-las-piscinas-en-el-espinar/",
+  "ok": true,
+  "ultimo": "2026-12-28T12:09:59.203Z"
+ },
+ "5c9c35d031270038": {
+  "url": "https://segoviaudaz.es/la-lluvia-volvera-a-segovia-esta-semana-y-dejara-posibles-nevadas-en-la-sierra/",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:00.028Z"
+ },
+ "4eb92b8d1a7c1a73": {
+  "url": "https://www.dipsegovia.es/noticias/-/asset_publisher/1xkM/content/los-bomberos-de-la-diputaci%C3%B3n-de-segovia-realizan-un-simulacro-de-incendio-en-las-instalaciones-de-las-destiler%C3%ADas-dyc-en-palazuelos-de-eresma",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:00.242Z"
+ },
+ "01d7c1b9c0f5f5d5": {
+  "url": "https://segoviaudaz.es/los-bomberos-ponen-a-prueba-las-destilerias-dyc-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:00.292Z"
+ },
+ "a45600f580b799dd": {
+  "url": "https://www.eldiasegovia.es/noticia/zb0e4aa50-97ed-41b4-910f49bcd3a9aef8/202612/absuelven-a-un-conductor-de-delito-de-atentado-a-dos-policias",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:00.565Z"
+ },
+ "9ac26726aa71d576": {
+  "url": "https://www.elnordestedesegovia.es/desarrollo-rural/1866-de-pajarejos-a-riaza-lo-que-cuesta-mantener-encendido-un-pueblo",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:01.260Z"
+ },
+ "f01a4f302610257f": {
+  "url": "https://www.elnortedecastilla.es/segovia/provincia-perdiendo-personas-vienen-solo-dia-20261228094358-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:01.299Z"
+ },
+ "6202d94f92a9017a": {
+  "url": "https://www.elnortedecastilla.es/segovia/alojamientos-rurales-debaten-buscar-clientes-subir-precios-20261228094302-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:01.327Z"
+ },
+ "9936804f2da7520e": {
+  "url": "https://segoviaudaz.es/estos-son-los-puntos-de-donacion-de-sangre-en-la-provincia-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:01.379Z"
+ },
+ "520448bbf7e82fd1": {
+  "url": "https://eladelantado.com/provincia/2026/12/28/el-cuellarano-javier-herrero-vuelve-a-mexico-para-torear-dos-fechas-especiales-ano-nuevo-y-reyes/",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:01.492Z"
+ },
+ "391faeca3bbd1763": {
+  "url": "https://www.eldiasegovia.es/noticia/zf980738c-e9a7-42d9-bc1b4b53b2b4c9ab/202612/autismo-segovia-pide-unas-fiestas-sin-petardos",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:01.577Z"
+ },
+ "74c4f3a94f9db8ef": {
+  "url": "https://www.elnordestedesegovia.es/desarrollo-rural/17-actividad-de-codinse/1865-grupos-de-accion-local-y-diputacion-de-segovia-retos-2027",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:01.654Z"
+ },
+ "244ecb1f7ee0247c": {
+  "url": "https://segoviaudaz.es/donde-repostar-mas-barato-en-segovia-esta-semana-2/",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:01.838Z"
+ },
+ "98eb85beda5a17fc": {
+  "url": "https://segoviaudaz.es/11-nuevas-ofertas-de-empleo-en-segovia-para-finalizar-el-ano/",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:02.548Z"
+ },
+ "ab2f5c9d1547ce51": {
+  "url": "https://www.eldiasegovia.es/noticia/z5c9cc18a-ca8d-4967-9126f330f0890ce5/202612/un-aval-para-la-seguridad-biomedica",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:02.553Z"
+ },
+ "566e7fb2e75cf491": {
+  "url": "https://segoviaudaz.es/zara-convierte-el-alcazar-de-segovia-en-el-escenario-de-su-particular-cuento-de-hadas/",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:02.666Z"
+ },
+ "60526c6ff564a387": {
+  "url": "https://www.tribunasegovia.com/noticias/471835/segovia-preve-colorear-el-acueducto-con-un-coste-estimado-de-872-326-euros",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:02.743Z"
+ },
+ "dce39dd4980d7010": {
+  "url": "https://www.eldiasegovia.es/noticia/z8261cbbf-ee2a-4fa3-9df15e4f77283c1f/202612/segovia-supera-un-16-6-la-media-de-recogida-de-medicamentos",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:02.754Z"
+ },
+ "e5236a391fe00e8d": {
+  "url": "https://www.tribunasegovia.com/noticias/470740/bosques-canones-y-roquedos-tres-miradores-para-explorar-castilla-y-leon",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:03.333Z"
+ },
+ "f49ada8411762669": {
+  "url": "https://www.eldiasegovia.es/noticia/z3727f813-02da-48ee-9938f964dd3df589/202612/bioammo-invierte-1-5-millones-en-una-nueva-linea-de-produccion",
+  "ok": true,
+  "ultimo": "2026-12-28T12:10:03.365Z"
+ },
+ "5adbabc8efa60b8f": {
+  "url": "https://www.eldiasegovia.es/noticia/z2733edff-4f48-4e30-ae5dcedee003ec23/202612/cuellar-saca-a-la-venta-20-plazas-de-garaje-en-solana-alta",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-28T12:10:03.628Z",
+  "motivo": "HTTP 404"
  }
 }
