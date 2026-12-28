@@ -6451,8 +6451,8 @@
  "c9ae127fdd198c4f": {
   "url": "https://www.europapress.es/castilla-y-leon/noticia-bomberos-diputacion-segovia-realizan-simulacro-incendio-instalaciones-destileria-palazuelos-20261227114253.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-28T12:09:59.122Z",
+  "intentos": 2,
+  "ultimo": "2026-12-28T22:52:26.573Z",
   "motivo": "HTTP 403"
  },
  "5db191f034a10455": {
@@ -6558,8 +6558,103 @@
  "5adbabc8efa60b8f": {
   "url": "https://www.eldiasegovia.es/noticia/z2733edff-4f48-4e30-ae5dcedee003ec23/202612/cuellar-saca-a-la-venta-20-plazas-de-garaje-en-solana-alta",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-28T12:10:03.628Z",
+  "intentos": 2,
+  "ultimo": "2026-12-28T22:52:29.454Z",
   "motivo": "HTTP 404"
+ },
+ "899deadc3f9e51ad": {
+  "url": "https://www.elnortedecastilla.es/segovia/poligono-bernuy-porreros-cubrira-demanda-energetica-subestacion-20261228150742-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:26.223Z"
+ },
+ "e776f9e0de73a84b": {
+  "url": "https://www.elnortedecastilla.es/segovia/arrojan-pintura-ayuntamiento-pueblo-segovia-roban-dos-20261228211951-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:26.575Z"
+ },
+ "0620e729abaeeaa6": {
+  "url": "https://www.cope.es/emisoras/castilla-y-leon/segovia-provincia/segovia/noticias/club-segovia-orientacion-cierra-ano-campeon-regional-orientacion-no-gana-corre-llega-balizas-20261228_3500462.html",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:26.636Z"
+ },
+ "8bddebdc10389d5d": {
+  "url": "https://www.elnortedecastilla.es/segovia/magia-atraviesa-mejores-momentos-20261228211609-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:26.822Z"
+ },
+ "568e8e39bfaff368": {
+  "url": "https://segoviadirecto.com/art/56793/la-plataforma-ecologista-denuncia-el-desmantelamiento-de-la-gestion-de-la-biodiversidad-en-castilla-y-leon-y-respalda-a-los-trabajadores-de-la-fundacion-del-patrimonio-natural",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:27.145Z"
+ },
+ "83e17f8a3d1bc5ee": {
+  "url": "https://www.tribunasegovia.com/noticias/471877/ecologistas-alertan-del-riesgo-para-el-lobo-el-oso-y-el-lince-por-el-cambio-en-la-gestion-ambiental-en-castilla-y-leon",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:27.259Z"
+ },
+ "b6b9ee8fd7b859ad": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/28/leve-aumento-del-absentismo-laboral-que-alcanza-el-67-en-el-tercer-trimestre/",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:27.333Z"
+ },
+ "0fce1c48f824797a": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/28/pollan-confia-en-que-la-ley-de-vivienda-pp-vox-sirva-de-base-para-la-normativa-estatal/",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:27.453Z"
+ },
+ "9cac00fcb38be749": {
+  "url": "https://eladelantado.com/castilla-leon/2026/12/28/la-junta-mantiene-contacto-con-cuba-donde-residen-11-000-castella-y-noleoneses/",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:27.475Z"
+ },
+ "0499c3da14640e24": {
+  "url": "https://segoviadirecto.com/art/56796/los-bomberos-de-la-diputacion-de-segovia-realizan-un-simulacro-de-incendio-en-las-instalaciones-de-las-destilerias-dyc-en-palazuelos-de-eresma",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:27.488Z"
+ },
+ "badc8440eaa6c278": {
+  "url": "https://www.elnortedecastilla.es/segovia/pueblo-segovia-reune-vecinos-torno-belen-viviente-20261228150905-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:27.678Z"
+ },
+ "773029cab278f0be": {
+  "url": "https://eladelantado.com/segovia/2026/12/28/los-segovianos-juegan-al-sorteo-de-el-nino-doce-euros-mas-que-la-media-nacional/",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:27.894Z"
+ },
+ "904fd3dffd9406dd": {
+  "url": "https://segoviadirecto.com/art/56797/el-ies-la-albuera-acerca-al-alumnado-la-realidad-empresarial-y-laboral-de-segovia-en-sus-iv-jornadas-de-emprendimiento-empleo-e-innovacion",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:27.904Z"
+ },
+ "73b80fce04858504": {
+  "url": "https://eladelantado.com/segovia/2026/12/28/los-embalses-segovianos-cierran-el-ano-por-debajo-de-la-mitad-de-su-capacidad/",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:28.016Z"
+ },
+ "092d12fb1ad6ab37": {
+  "url": "https://eladelantado.com/provincia/2026/12/28/la-base-forestal-de-las-casillas-se-ampliara-con-un-nuevo-edificio-modular/",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:28.226Z"
+ },
+ "454e76039b96afc6": {
+  "url": "https://segoviadirecto.com/art/56791/ofertas-de-empleo-semanales-de-segovia-empleo",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:28.235Z"
+ },
+ "c4bd531a31d3e744": {
+  "url": "https://www.tribunasegovia.com/noticias/471863/el-acueducto-de-segovia-no-cambiara-de-color-era-una-inocentada",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:28.387Z"
+ },
+ "6e2dfdb549160f5e": {
+  "url": "https://eladelantado.com/segovia/2026/12/28/el-ies-la-albuera-acerca-al-alumnado-la-realidad-empresarial-y-laboral/",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:28.460Z"
+ },
+ "2b12bc198ed25fc1": {
+  "url": "https://segoviaudaz.es/aqui-estara-la-nueva-base-contra-incendios-forestales-de-segovia/",
+  "ok": true,
+  "ultimo": "2026-12-28T22:52:29.550Z"
  }
 }
