@@ -714,7 +714,33 @@
   "espera": "no",
   "motivo": "Inversión en cuadrillas antiincendios: no es un incendio",
   "t": "36M€ a renovar 20 cuadrillas helitransportadas antiincendios",
-  "r": "El operativo INFOCAL contará con estos equipos en siete provincias durante el periodo 2027-2029",
-  "f": "El Día de Segovia"
+  "r": "El operativo INFOCAL contará con estos equipos en siete provincias y prevé alcanzar las 30 cuadrillas helitransportadas antiincendios",
+  "f": "El Día de Segovia",
+  "m": "Coca"
+ },
+ {
+  "fecha": "2026-12-28",
+  "espera": "no",
+  "motivo": "Base contra incendios: instalación nueva, no un incendio (como los parques y vehículos de bomberos)",
+  "t": "Aquí estará la nueva base contra incendios forestales de Segovia",
+  "r": "",
+  "f": "SegoviaUdaz"
+ },
+ {
+  "fecha": "2026-12-28",
+  "espera": "no",
+  "motivo": "Entrevista sobre un libro",
+  "t": "Diego Conte: “El detonante para escribir el libro fue descubrir que uno de Sepúlveda, mi pueblo, había muerto en Mauthausen”",
+  "r": "",
+  "f": "El Adelantado"
+ },
+ {
+  "fecha": "2026-12-28",
+  "espera": "si",
+  "rel": "alta",
+  "motivo": "Control: incendio forestal real",
+  "t": "Declarado un incendio forestal en Navafría",
+  "r": "",
+  "f": "El Adelantado"
  }
 ]

@@ -404,16 +404,17 @@ const RESULTADOS_PUEBLO = /\bconsulta (el|los|tu|su) (resultado|local de votacio
 function clasifica(titulo, texto, municipio, soloTitulo = false) {
   // Las webs de ayuntamientos se juzgan solo por el titular (sus textos son avisos y bandos)
   if (soloTitulo) texto = "";
-  const t = norm(titulo + " " + texto);
-  // «Antiincendios» es prevención, no un incendio
-  const tt = norm(titulo).replace(/\banti-?\s?incendios?\b/g, "antiinc");
+  // Prevención de incendios (cuadrillas antiincendios, bases o campañas contra incendios): no es un incendio
+  const sinPrev = x => x.replace(/\banti-?\s?incendios?\b|\b(bases?|brigadas?|cuadrillas?|operativo|dispositivo|medios|plan|campana|lucha|prevencion|helicopteros?) (de |contra )(los )?incendios( forestales)?\b/g, "antiinc");
+  const t = sinPrev(norm(titulo + " " + texto));
+  const tt = sinPrev(norm(titulo));
   const UTILES = ["policial", "social", "medioambiente", "politica", "emergencias", "autoridades"];
   // Entrevistas de radio: el titular es solo el nombre y el cargo del invitado («César Acebes, presidente de la UCCL.») o «Entrevista con…»
   if (ENTREVISTA_TIT.test(String(titulo).trim()) || /^entrevista (con|a)\b/.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
   // «Rescatar del olvido» una tradición no es un rescate; el mensaje de Navidad del rey se da por televisión, no es una visita
   if (/rescat\w+ del olvido|(mensaje|discurso) (navideno|de navidad|de nochebuena)/.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
   // Escapadas, aves del año, causas de muerte (estadística) y recogidas solidarias
-  if (/\b(pueblos?|lugares|rincones|planes|sitios)\b.{0,30}\bpara (visitar|descubrir|una escapada)|\bave del ano\b|causas? de (defuncion|muerte|mortalidad)\b.{0,20}\ben (segovia|la provincia|castilla)|\ba beneficio de(l)?\b/.test(tt)
+  if (/\b(pueblos?|lugares|rincones|planes|sitios)\b.{0,30}\bpara (visitar|descubrir|una escapada)|\bave del ano\b|causas? de (defuncion|muerte|mortalidad)\b.{0,20}\ben (segovia|la provincia|castilla)|\ba beneficio de(l)?\b|\b(escribir|presenta|publica) (el|un|su) (nuevo |primer )?libro\b/.test(tt)
     && !/detenid|estafa|fraude|protesta|denuncia|herid|accidente/.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
   // Simulacros (de incendio, de evacuación…): no son sucesos
   if (/simulacro|\bsimulad[oa]\b/.test(tt) && !/herid|fallec|muere|detenid|real\b/.test(tt)) return { categorias: [], relevancia: "baja", descartar: true };
@@ -699,6 +700,13 @@ function mismaNoticia(a, b) {
   }
   // Noticias de pueblos distintos nunca son la misma (p. ej. "Pleno extraordinario" en dos ayuntamientos)
   if (CONCRETO(a.municipio) && CONCRETO(b.municipio) && a.municipio !== b.municipio) return false;
+  // El mismo accidente mortal: los dos titulares nombran el mismo pueblo, con un día de diferencia como mucho
+  // («entre Mozoncillo y Aldea Real» y «en Mozoncillo» acababan en tarjetas distintas)
+  if (a.titulo && b.titulo && Math.abs(new Date(a.dia) - new Date(b.dia)) <= 864e5) {
+    const na = norm(a.titulo), nb = norm(b.titulo), mortal = /\bmuer\w*|\bmurio|fallec|mortal/, trafico = /accidente|volc|vuelco|vueltas de campana|colision|choque|salida de via|turismo|\bcoche\b/;
+    const pueblo = [a.municipio, b.municipio].find(m => CONCRETO(m) && na.includes(norm(m)) && nb.includes(norm(m)));
+    if (pueblo && mortal.test(na) && mortal.test(nb) && trafico.test(na) && trafico.test(nb)) return true;
+  }
   // Sucesos (accidentes, heridos, incendios...): son muy parecidos entre sí ("cuatro heridos en una colisión"),
   // así que si uno tiene pueblo concreto y el otro no es ese mismo pueblo, son sucesos distintos
   if (a.municipio !== b.municipio && (CONCRETO(a.municipio) || CONCRETO(b.municipio)) && [...a.tk, ...b.tk].some(w => SUCESO_TK.has(w))) return false;
