@@ -742,5 +742,47 @@
   "t": "Declarado un incendio forestal en Navafría",
   "r": "",
   "f": "El Adelantado"
+ },
+ {
+  "fecha": "2026-12-29",
+  "espera": "si",
+  "rel": "alta",
+  "motivo": "«En pleno centro» no es un pleno; agresión con arma blanca, en rojo",
+  "t": "Herido un hombre por arma blanca en pleno centro de Segovia",
+  "r": "Aviso al 112 en la madrugada del 26 de diciembre",
+  "f": "El Día de Segovia"
+ },
+ {
+  "fecha": "2026-12-29",
+  "espera": "no",
+  "motivo": "Simulacro contado como «ponen a prueba»",
+  "t": "Los bomberos ponen a prueba las destilerías DYC de Segovia",
+  "r": "Tres vehículos de emergencias y la evacuación de todo un complejo industrial",
+  "f": "SegoviaUdaz"
+ },
+ {
+  "fecha": "2026-12-29",
+  "espera": "no",
+  "motivo": "Deporte: orientación",
+  "t": "El Club Segovia Orientación cierra el año como campeón regional: \"En orientación no gana el que más corre, sino el que antes llega a las balizas\"",
+  "r": "El deporte segoviano sigue cosechando éxitos",
+  "f": "COPE Segovia"
+ },
+ {
+  "fecha": "2026-12-29",
+  "espera": "si",
+  "rel": "media",
+  "motivo": "Crónica de una marcha ya pasada, sin incidentes: sin rojo",
+  "t": "Manifestación \"Paremos la matanza de los Inocentes\"\" 28 diciembre 2026",
+  "r": "Por tercer año consecutivo, centenares de personas se han dado cita en la Plaza del Azoguejo",
+  "f": "Foro Social de Segovia"
+ },
+ {
+  "fecha": "2026-12-29",
+  "espera": "si",
+  "motivo": "Control: un pleno municipal sigue siendo política",
+  "t": "Vox y PP chocan en el pleno de Cuéllar por la planta de biogás",
+  "r": "",
+  "f": "El Norte de Castilla"
  }
 ]
