@@ -55,6 +55,10 @@ const diasDesde = f => f ? Math.round((new Date(today() + "T12:00") - new Date(f
 const haceDias = f => { const d = diasDesde(f); return d === null ? "" : d <= 0 ? "hoy" : d === 1 ? "ayer" : `hace ${d} días`; };
 const PARADA_DIAS = 14;
 function estadoFuente(f){
+  const e = estadoPropio(f);
+  return f.respaldo ? { ...e, t: e.t + " · su canal nos rechaza: se lee por Google Noticias" } : e;
+}
+function estadoPropio(f){
   if (!f.ok) return { c: "ko", t: "No responde ahora · sus noticias pueden llegar por Google Noticias" };
   const u = diasDesde(f.ultima), a = diasDesde(f.aporta);
   if (u !== null && u > PARADA_DIAS) return { c: "parada", t: `Parada: no publica nada desde ${haceDias(f.ultima)}` };

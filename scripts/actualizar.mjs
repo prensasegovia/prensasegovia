@@ -18,9 +18,12 @@ const TZ = "Europe/Madrid";
 // Webs municipales con noticias activas en 2026 (encontradas revisando las 208 webs de ayuntamientos)
 const AYUNTAMIENTOS_WEB = {"Aguilafuente": ["https://www.aguilafuente.es/home/-/asset_publisher/Sd1Q/rss"],"Arcones": ["https://www.arcones.es/home/-/asset_publisher/Sd1Q/rss"],"Ayllón": ["https://www.ayllon.es/home/-/asset_publisher/hr5A/rss"],"Bernardos": ["https://www.bernardos.es/feed/"],"Bernuy de Porreros": ["https://www.bernuydeporreros.es/home/-/asset_publisher/83tT/rss"],"Cantimpalos": ["https://www.cantimpalos.es/home/-/asset_publisher/KM33GUf3aML4/rss"],"Cedillo de la Torre": ["https://www.cedillodelatorre.es/home/-/asset_publisher/Sd1Q/rss"],"Chañe": ["https://www.chane.es/home/-/asset_publisher/Sd1Q/rss"],"Coca": ["https://www.coca.es/home/-/asset_publisher/Sd1Q/rss"],"Collado Hermoso": ["https://www.colladohermoso.es/home/-/asset_publisher/Sd1Q/rss"],"Duruelo": ["https://www.duruelo.es/home/-/asset_publisher/Sd1Q/rss"],"Escalona del Prado": ["https://www.escalonadelprado.es/home/-/asset_publisher/hr5A/rss"],"Espirdo": ["https://www.espirdo.es/home/-/asset_publisher/9AyG/rss"],"Fresno de Cantespino": ["https://www.fresnodecantespino.es/home/-/asset_publisher/r4Bp/rss"],"Fuente el Olmo de Fuentidueña": ["https://www.fuenteelolmodefuentiduena.es/home/-/asset_publisher/Sd1Q/rss"],"Fuentepelayo": ["https://www.fuentepelayo.es/home/-/asset_publisher/Sd1Q/rss"],"Fuenterrebollo": ["https://www.fuenterrebollo.es/home/-/asset_publisher/B92r/rss"],"Hontanares de Eresma": ["https://www.hontanaresdeeresma.es/home/-/asset_publisher/BwI6/rss"],"La Losa": ["https://www.lalosa.es/feed/"],"Labajos": ["https://www.labajos.es/home/-/asset_publisher/Sd1Q/rss"],"Lastras de Cuéllar": ["https://www.lastrasdecuellar.es/home/-/asset_publisher/ER3t/rss"],"Martín Muñoz de las Posadas": ["https://www.martinmunozdelasposadas.es/home/-/asset_publisher/u3LR/rss"],"Marugán": ["https://www.marugan.es/home/-/asset_publisher/1YZv/rss"],"Mozoncillo": ["https://www.mozoncillo.es/home/-/asset_publisher/hr5A/rss"],"Muñopedro": ["https://www.munopedro.es/home/-/asset_publisher/Sd1Q/rss"],"Nava de la Asunción": ["https://navadelaasuncion.org/feed/"],"Navafría": ["https://www.navafria.es/home/-/asset_publisher/Sd1Q/rss"],"Navalmanzano": ["https://www.navalmanzano.es/home/-/asset_publisher/X3h6/rss"],"Navas de Riofrío": ["https://www.navasderiofrio.es/home/-/asset_publisher/Sd1Q/rss"],"Navas de San Antonio": ["https://www.navasdesanantonio.es/home/-/asset_publisher/qv0K/rss"],"Ortigosa del Monte": ["https://www.ortigosadelmonte.es/home/-/asset_publisher/Sd1Q/rss"],"Otero de Herreros": ["https://oterodeherreros.es/feed/"],"Palazuelos de Eresma": ["https://palazuelosdeeresma.es/feed/"],"Pinarnegrillo": ["https://www.pinarnegrillo.es/home/-/asset_publisher/Sd1Q/rss"],"Prádena": ["https://www.pradena.es/home/-/asset_publisher/yCd5/rss"],"Sacramenia": ["https://www.sacramenia.es/home/-/asset_publisher/Sd1Q/rss"],"San Cristóbal de Cuéllar": ["https://www.sancristobaldecuellar.es/home/-/asset_publisher/Sd1Q/rss"],"San Cristóbal de Segovia": ["https://www.sancristobaldesegovia.es/home/-/asset_publisher/Sd1Q/rss","https://www.sancristobaldesegovia.es/home/-/asset_publisher/44OBUNgUJAZC/rss","https://www.sancristobaldesegovia.es/home/-/asset_publisher/A9Rer5EVgk4q/rss"],"Sauquillo de Cabezas": ["https://www.sauquillodecabezas.es/home/-/asset_publisher/Sd1Q/rss"],"Trescasas": ["https://www.aytotrescasas.es/feed/"],"Turégano": ["https://www.turegano.es/home/-/asset_publisher/Sd1Q/rss"],"Valseca": ["https://www.valseca.es/home/-/asset_publisher/kP7j/rss"],"Zarzuela del Monte": ["https://www.zarzueladelmonte.es/home/-/asset_publisher/Sd1Q/rss"]};
 // todas: lee todas las URLs (no solo la primera que funcione). pueblo: municipio por defecto si la noticia no lo dice.
+// Lo publicado por un medio en los últimos 3 días, según Google Noticias (solo cuando su propio canal no responde)
+const RESPALDO_GOOGLE = dominio => `https://news.google.com/rss/search?q=${encodeURIComponent(`site:${dominio} when:3d`)}&hl=es&gl=ES&ceid=ES:es`;
 const FEEDS = [
   { nombre: "SegoviaUdaz", urls: ["https://segoviaudaz.es/feed/"], local: true },
-  { nombre: "esCuéllar", urls: ["https://escuellar.es/feed/"], local: true },
+  // Desde el 24-dic-2026 rechaza a los servidores de GitHub (403): si su canal falla, se lee por Google Noticias («respaldo»)
+  { nombre: "esCuéllar", urls: ["https://escuellar.es/feed/"], respaldo: RESPALDO_GOOGLE("escuellar.es"), local: true },
   { nombre: "El Adelantado", urls: ["https://www.eladelantado.com/feed/", "https://www.eladelantado.com/rss/"], local: /\/(segovia|provincia|sucesos|local)\// },
   { nombre: "Tribuna de Segovia", urls: ["https://www.tribunasegovia.com/rss.xml"] },
   { nombre: "El Día de Segovia", urls: ["http://www.eldiasegovia.es/rss/DSGProvincia.xml", "http://www.eldiasegovia.es/RSS/DSGlocal.xml"], todas: true, local: true },
@@ -283,7 +286,12 @@ function items(xml) {
       cuerpo: limpia(txt(it["content:encoded"]) || txt(it.content) || ""),
       fuente: limpia(txt(it.source)),
     };
-  }).filter(x => x.titulo && /^https?:\/\//.test(x.url));
+  }).filter(x => x.titulo && /^https?:\/\//.test(x.url)).map(x => {
+    // Google Noticias: el titular acaba en « - Medio» y el texto solo lo repite
+    if (!/^https?:\/\/news\.google\./.test(x.url) || !x.fuente) return x;
+    const titulo = x.titulo.endsWith(" - " + x.fuente) ? x.titulo.slice(0, -(x.fuente.length + 3)) : x.titulo;
+    return { ...x, titulo, texto: norm(x.texto).startsWith(norm(titulo)) ? "" : x.texto, cuerpo: "" };
+  });
 }
 
 /* ------------------------------------------------------------------ */
@@ -939,7 +947,7 @@ const PERIODICOS = [
   { nombre: "Diario de Castilla y León", urls: ["https://www.diariodecastillayleon.es/rss/segovia.xml"] },
   { nombre: "Acueducto2", urls: ["https://www.acueducto2.com/feed/"] },
   { nombre: "SegoviaUdaz", urls: ["https://segoviaudaz.es/feed/"] },
-  { nombre: "esCuéllar", urls: ["https://escuellar.es/feed/"] },
+  { nombre: "esCuéllar", urls: ["https://escuellar.es/feed/"], respaldo: RESPALDO_GOOGLE("escuellar.es") },
   { nombre: "La Voz de El Espinar", urls: ["https://lavozdeelespinar.es/feed/"] },
   { nombre: "El Nordeste de Segovia", urls: ["https://www.elnordestedesegovia.es/noticias?format=feed&type=rss"] },
   { nombre: "COPE Segovia", urls: ["https://www.cope.es/rss/emisoras/castilla-y-leon/segovia-provincia/segovia.xml"], soloSiMenciona: true }, // mete mucha noticia nacional
@@ -965,9 +973,12 @@ async function periodicos(ahora) {
   const yaLeidos = new Set([...(previo.leidos || []), ...(previo.noticias || []).map(n => n.medio)]);
   for (const p of PERIODICOS) {
     let n = 0, ok = false;
-    for (const url of p.urls) {
+    for (const url of [...p.urls, ...(p.respaldo ? [p.respaldo] : [])]) {
+      if (url === p.respaldo && ok) break; // el respaldo, solo si su canal no ha respondido
       try {
         for (const it of items(await descarga(url))) {
+          // La misma noticia con enlace directo y con el de Google (al fallar o recuperarse el canal) cuenta una vez
+          if (p.respaldo && [...porUrl.values()].some(e => e.medio === p.nombre && norm(e.titulo) === norm(it.titulo))) continue;
           // Deportes fuera, salvo que haya lío (peleas, agresiones, insultos, detenidos...)
           const esDeporte = /\/(deportes?)\//.test(it.url) || DEPORTE.test(norm(it.titulo));
           if ((esDeporte && !LIO_DEPORTIVO.test(norm(it.titulo + " " + it.texto))) || (NO_PERIODICO.test(it.url) && !esDeporte) || BASURA.test(norm(it.titulo)) || PROGRAMA_RADIO(it.titulo)) continue;
@@ -1035,21 +1046,22 @@ async function main() {
   await Promise.all(Array.from({ length: 8 }, async () => {
     while (colaF.length) {
       const [f, i] = colaF.shift();
-      let ok = false, error = "", n = 0;
-      for (const url of f.urls) {
+      let ok = false, error = "", n = 0, porRespaldo = false;
+      for (const url of [...f.urls, ...(f.respaldo ? [f.respaldo] : [])]) {
+        if (url === f.respaldo && ok) break;
         try {
           const its = items(await descarga(url)); apuntaUltima(f.nombre, its);
           // Feeds sin fecha (Tribuna): solo las más recientes, que se fechan con la hora en que aparecen
           for (const it of its.filter((x, k) => !x.sinFecha || k < 12)) {
             if (f.soloSiMenciona && !MENCIONA_SEGOVIA.test(norm(it.titulo + " " + it.texto))) continue;
             if (OPINION.test(it.url)) continue;
-            brutos.push({ ...it, medio: f.nombre, directo: true, pueblo: f.pueblo, local: f.local === true || (f.local instanceof RegExp && f.local.test(it.url)) }); n++;
+            brutos.push({ ...it, medio: f.nombre, directo: url !== f.respaldo, pueblo: f.pueblo, local: f.local === true || (f.local instanceof RegExp && f.local.test(it.url)) }); n++;
           }
-          ok = true; if (!f.todas) break;
+          ok = true; porRespaldo = url === f.respaldo; if (!f.todas) break;
         } catch (e) { error = e.message; }
       }
       const [grupo, web] = infoFuente(f);
-      estadoF[i] = ok ? { fuente: f.nombre, grupo, web, ok: true, noticias: n } : { fuente: f.nombre, grupo, web, ok: false, error };
+      estadoF[i] = ok ? { fuente: f.nombre, grupo, web, ok: true, noticias: n, ...(porRespaldo ? { respaldo: true } : {}) } : { fuente: f.nombre, grupo, web, ok: false, error };
     }
   }));
   // Segundo intento, con calma, para las que han fallado (algunos servidores frenan muchas peticiones seguidas)
