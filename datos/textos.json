@@ -6343,8 +6343,8 @@
  "7f14bf057663718f": {
   "url": "https://forosocialsg.blogspot.com/2026/12/manifestacion-paremos-la-matanza-de-los.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-29T21:27:07.563Z",
+  "intentos": 3,
+  "ultimo": "2026-12-30T02:04:43.654Z",
   "motivo": "texto corto (0)"
  },
  "ace57d61aab33187": {
@@ -6365,8 +6365,8 @@
  "231859d44ef895cc": {
   "url": "https://eladelantado.com/provincia/2026/12/29/la-lastrilla-proyecta-nuevas-infraestructuras-para-responder-a-su-crecimiento/",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-29T21:27:08.121Z",
+  "intentos": 3,
+  "ultimo": "2026-12-30T02:04:43.896Z",
   "motivo": "HTTP 404"
  },
  "07490e4be20219ed": {
@@ -6572,8 +6572,8 @@
  "b51e44ec944b4246": {
   "url": "https://www.eldiasegovia.es/noticia/zde6a423d-71ad-4d5d-9e0f63dbd3d71c0b/202612/rescatan-en-navacerrada-a-dos-montaneros",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-29T21:27:08.804Z",
+  "intentos": 2,
+  "ultimo": "2026-12-30T02:04:45.190Z",
   "motivo": "texto corto (0)"
  },
  "efbcb95c40f7e71c": {
@@ -6619,8 +6619,8 @@
  "4055607457dac221": {
   "url": "http://segovia247.es/art/14003/cuba-aun-no-fija-plazo-para-la-salida-de-diplomaticos-de-ee-uu",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-29T21:27:09.392Z",
+  "intentos": 2,
+  "ultimo": "2026-12-30T02:04:44.198Z",
   "motivo": "texto corto (298)"
  },
  "d2ead45897a5ad74": {
@@ -6707,5 +6707,15 @@
   "url": "http://segovia247.es/art/14011/fallece-el-conductor-de-un-turismo-tras-salirse-de-la-via-y-dar-varias-vueltas-de-campana-en-mozoncillo",
   "ok": true,
   "ultimo": "2026-12-29T21:27:10.500Z"
+ },
+ "7b704a630d54da71": {
+  "url": "https://www.elnortedecastilla.es/segovia/segovia-consolida-provincias-caras-compra-online-20261229215737-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-30T02:04:43.818Z"
+ },
+ "25c8be3665999307": {
+  "url": "https://eladelantado.com/segovia/2026/12/30/el-proyecto-del-plan-de-control-preve-la-extraccion-de-97-lobos-en-segovia-durante-2027/",
+  "ok": true,
+  "ultimo": "2026-12-30T02:04:44.315Z"
  }
 }
