@@ -1,19 +1,4 @@
 {
- "724baf061d4df3eb": {
-  "url": "https://www.elnortedecastilla.es/segovia/sintomas-tdah-olvidos-interrupciones-parar-20261208230743-nt.html",
-  "ok": true,
-  "ultimo": "2026-12-09T06:00:32.906Z"
- },
- "b4646cb75979a443": {
-  "url": "https://www.elnortedecastilla.es/segovia/familias-tdah-reclaman-profesionales-recursos-terapeuticos-segovia-20261208230619-nt.html",
-  "ok": true,
-  "ultimo": "2026-12-09T06:00:32.997Z"
- },
- "f981ace7c0392d27": {
-  "url": "https://www.tribunasegovia.com/noticias/458214/el-viaje-literario-en-tren-desde-madrid-a-segovia-tras-los-pasos-de-machado",
-  "ok": true,
-  "ultimo": "2026-12-09T06:00:33.933Z"
- },
  "3a9b7cf3f19b4981": {
   "url": "https://eladelantado.com/provincia/2026/12/09/la-diputacion-pone-en-marcha-de-un-sistema-dinamico-de-adquisicion-para-los-vehiculos-del-speis/",
   "ok": true,
@@ -6572,8 +6557,8 @@
  "b51e44ec944b4246": {
   "url": "https://www.eldiasegovia.es/noticia/zde6a423d-71ad-4d5d-9e0f63dbd3d71c0b/202612/rescatan-en-navacerrada-a-dos-montaneros",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-30T02:04:45.190Z",
+  "intentos": 3,
+  "ultimo": "2026-12-30T09:43:22.322Z",
   "motivo": "texto corto (0)"
  },
  "efbcb95c40f7e71c": {
@@ -6619,8 +6604,8 @@
  "4055607457dac221": {
   "url": "http://segovia247.es/art/14003/cuba-aun-no-fija-plazo-para-la-salida-de-diplomaticos-de-ee-uu",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-30T02:04:44.198Z",
+  "intentos": 3,
+  "ultimo": "2026-12-30T09:43:22.956Z",
   "motivo": "texto corto (298)"
  },
  "d2ead45897a5ad74": {
@@ -6717,5 +6702,82 @@
   "url": "https://eladelantado.com/segovia/2026/12/30/el-proyecto-del-plan-de-control-preve-la-extraccion-de-97-lobos-en-segovia-durante-2027/",
   "ok": true,
   "ultimo": "2026-12-30T02:04:44.315Z"
+ },
+ "12fff446b3d79505": {
+  "url": "https://www.europapress.es/castilla-y-leon/noticia-fallecido-choque-camion-quitamiedos-cerezo-abajo-20261230101349.html",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2026-12-30T09:43:20.977Z",
+  "motivo": "HTTP 403"
+ },
+ "e303365551c4c005": {
+  "url": "https://www.diariodecastillayleon.es/segovia/261230/110981/muere-un-hombre-de-55-anos-tras-un-accidente-en-un-pueblo-de-segovia-al-chocar-con-un-quitamiedos.html",
+  "ok": true,
+  "ultimo": "2026-12-30T09:43:21.302Z"
+ },
+ "0b981c660012f267": {
+  "url": "https://www.elnortedecastilla.es/segovia/muere-conductor-camion-tras-chocar-quitamiedos-20261230101757-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-30T09:43:21.483Z"
+ },
+ "7bbed80ec9633bb8": {
+  "url": "https://eladelantado.com/provincia/2026/12/30/fallece-un-hombre-de-unos-55-anos-en-un-accidente-de-trafico-en-la-a-1-en-cerezo-de-abajo/",
+  "ok": true,
+  "ultimo": "2026-12-30T09:43:21.634Z"
+ },
+ "5eb3e512dc738e48": {
+  "url": "https://www.elnortedecastilla.es/segovia/espinar-destina-presupuesto-habitante-cuellar-20261230094044-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-30T09:43:21.679Z"
+ },
+ "90f89b7f9cab8ff7": {
+  "url": "https://www.elnortedecastilla.es/segovia/solo-tercio-pueblos-segovianos-dara-comienzo-2027-20261230093912-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-30T09:43:21.715Z"
+ },
+ "06c8595c698c3e04": {
+  "url": "https://www.eldiasegovia.es/noticia/z448bcf19-c92f-4c69-a1518884bf15e551/202612/fallece-un-hombre-al-chocar-un-tractor-en-cerezo-de-abajo",
+  "ok": true,
+  "ultimo": "2026-12-30T09:43:22.315Z"
+ },
+ "ff6e48ac1050f955": {
+  "url": "https://segoviaudaz.es/el-pueblo-de-segovia-al-que-acude-karlos-arguinano-para-disfrutar-del-cordero-asado/",
+  "ok": true,
+  "ultimo": "2026-12-30T09:43:22.568Z"
+ },
+ "cd840b4b5b69ee81": {
+  "url": "https://segoviaudaz.es/segovia-disfrutara-de-17-ferias-en-la-ciudad-y-en-sus-pueblos-en-2027-estas-son-las-fechas/",
+  "ok": true,
+  "ultimo": "2026-12-30T09:43:22.594Z"
+ },
+ "c266fdf983eb3564": {
+  "url": "https://segoviaudaz.es/rumba-en-torrecaballeros-a-beneficio-de-los-familiares-de-enfermos-de-alzheimer/",
+  "ok": true,
+  "ultimo": "2026-12-30T09:43:22.697Z"
+ },
+ "736a151126f05679": {
+  "url": "https://segoviaudaz.es/caballar-prepara-la-subasta-de-12-parcelas-municipales/",
+  "ok": true,
+  "ultimo": "2026-12-30T09:43:22.976Z"
+ },
+ "418d33bc92f81554": {
+  "url": "https://www.eldiasegovia.es/noticia/zc362dd53-ad6a-421d-82d199a202e2b564/202612/la-empresa-que-ha-creado-una-bioseguridad-inteligente",
+  "ok": true,
+  "ultimo": "2026-12-30T09:43:23.067Z"
+ },
+ "7e0e7004431c5f98": {
+  "url": "https://www.eldiasegovia.es/noticia/z3cdfc3e2-2d64-4cb0-8b04dc7811fc99a7/202612/la-proxima-oferta-de-empleo-publico-municipal-suma-65-plazas",
+  "ok": true,
+  "ultimo": "2026-12-30T09:43:23.297Z"
+ },
+ "b8dd2a34cb66d9ef": {
+  "url": "https://www.eldiasegovia.es/noticia/z4c58306f-8c41-47ed-a87ff648acb76a35/202612/cantalejo-cede-a-somacyl-la-casa-del-secretario",
+  "ok": true,
+  "ultimo": "2026-12-30T09:43:23.725Z"
+ },
+ "e8016419c658dcfb": {
+  "url": "https://www.elnordestedesegovia.es/reportajes/1867-somosierra-con-nieve-guia-para-conducir-por-el-nordeste",
+  "ok": true,
+  "ultimo": "2026-12-30T09:43:24.651Z"
  }
 }
