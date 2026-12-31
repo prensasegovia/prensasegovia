@@ -6493,8 +6493,8 @@
  "d121c8dae9a5858b": {
   "url": "https://www.europapress.es/castilla-y-leon/noticia-trasladan-hospital-mujer-vuelco-turismo-vegas-matute-segovia-20261231103928.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-31T15:36:59.234Z",
+  "intentos": 2,
+  "ultimo": "2026-12-31T22:03:09.890Z",
   "motivo": "HTTP 403"
  },
  "0f038af93f358290": {
@@ -6510,8 +6510,8 @@
  "4ef57367c4374d02": {
   "url": "https://www.europapress.es/castilla-y-leon/noticia-bomberos-diputacion-segovia-acuden-sofocar-incendio-bar-navas-san-antonio-20261231130131.html",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2026-12-31T15:36:59.564Z",
+  "intentos": 2,
+  "ultimo": "2026-12-31T22:03:09.917Z",
   "motivo": "HTTP 403"
  },
  "51591a827e0cda97": {
@@ -6608,5 +6608,25 @@
   "url": "https://segoviaudaz.es/la-gasolina-sera-mas-cara-a-partir-del-1-de-enero-asi-cambia-la-rebaja-del-impuesto-sobre-hidrocarburos/",
   "ok": true,
   "ultimo": "2026-12-31T15:37:02.087Z"
+ },
+ "6aaed529164cc515": {
+  "url": "https://www.elnortedecastilla.es/segovia/suben-peajes-segovia-2027-viajar-madrid-cuesta-20261231171447-nt.html",
+  "ok": true,
+  "ultimo": "2026-12-31T22:03:10.439Z"
+ },
+ "c8624c9d8ff72ff9": {
+  "url": "https://www.eldiasegovia.es/noticia/z6ba2e1f3-59d3-4a74-8cafdc4eaeb6f766/202612/alejandro-domingo-y-sandra-san-miguel-ganan-la-san-silvestre",
+  "ok": true,
+  "ultimo": "2026-12-31T22:03:11.181Z"
+ },
+ "ba39c0e9fcb65571": {
+  "url": "https://www.eldiasegovia.es/noticia/zd81a1e8a-0364-4cdc-9fab98cc145f7fb5/202612/viajeros-que-perdieron-el-tren-y-colapso-de-trafico-en-guiomar",
+  "ok": true,
+  "ultimo": "2026-12-31T22:03:11.188Z"
+ },
+ "9dc5ecf7b59ec70f": {
+  "url": "https://segoviaudaz.es/segovia-despide-2026-a-golpe-de-zapatilla-disfraces-y-mucha-alegria/",
+  "ok": true,
+  "ultimo": "2026-12-31T22:03:11.220Z"
  }
 }
