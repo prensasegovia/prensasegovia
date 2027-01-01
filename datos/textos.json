@@ -6493,8 +6493,8 @@
  "d121c8dae9a5858b": {
   "url": "https://www.europapress.es/castilla-y-leon/noticia-trasladan-hospital-mujer-vuelco-turismo-vegas-matute-segovia-20261231103928.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-31T22:03:09.890Z",
+  "intentos": 3,
+  "ultimo": "2027-01-01T03:01:42.097Z",
   "motivo": "HTTP 403"
  },
  "0f038af93f358290": {
@@ -6510,8 +6510,8 @@
  "4ef57367c4374d02": {
   "url": "https://www.europapress.es/castilla-y-leon/noticia-bomberos-diputacion-segovia-acuden-sofocar-incendio-bar-navas-san-antonio-20261231130131.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2026-12-31T22:03:09.917Z",
+  "intentos": 3,
+  "ultimo": "2027-01-01T03:01:42.100Z",
   "motivo": "HTTP 403"
  },
  "51591a827e0cda97": {
@@ -6628,5 +6628,15 @@
   "url": "https://segoviaudaz.es/segovia-despide-2026-a-golpe-de-zapatilla-disfraces-y-mucha-alegria/",
   "ok": true,
   "ultimo": "2026-12-31T22:03:11.220Z"
+ },
+ "1860e0e47b86246d": {
+  "url": "https://www.elnortedecastilla.es/segovia/alejandro-domingo-sandra-san-miguel-suman-nueva-20261231214557-nt.html",
+  "ok": true,
+  "ultimo": "2027-01-01T03:01:42.064Z"
+ },
+ "39b4484fa2572c7a": {
+  "url": "http://segovia247.es/art/14024/alejandro-domingo-repite-y-sandra-san-miguel-se-corona-en-la-san-silvestre",
+  "ok": true,
+  "ultimo": "2027-01-01T03:01:42.468Z"
  }
 }
