@@ -6278,8 +6278,8 @@
  "fedf6ba89169fc57": {
   "url": "https://eladelantado.com/segovia/2027/01/01/alma-el-primer-bebe-nacido-en-segovia-a-los-39-minutos-del-2027/",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2027-01-01T11:40:57.678Z",
+  "intentos": 2,
+  "ultimo": "2027-01-01T20:17:05.782Z",
   "motivo": "texto corto (103)"
  },
  "86d31ae38dbb2696": {
@@ -6305,8 +6305,8 @@
  "addd8e48e44468f5": {
   "url": "https://segoviaudaz.es/el-cartero-real-de-los-reyes-magos-visitara-segovia/",
   "ok": false,
-  "intentos": 1,
-  "ultimo": "2027-01-01T11:40:58.246Z",
+  "intentos": 2,
+  "ultimo": "2027-01-01T20:17:09.746Z",
   "motivo": "texto corto (123)"
  },
  "5286799f8f1e02a1": {
@@ -6343,5 +6343,77 @@
   "url": "https://www.eldiasegovia.es/noticia/ze5c6d4b2-4265-4097-a5057034b20df2e3/202612/el-programa-de-enfermeria-de-afa-segovia-casi-una-excepcion",
   "ok": true,
   "ultimo": "2027-01-01T11:41:00.035Z"
+ },
+ "a517c512c49fd960": {
+  "url": "https://www.europapress.es/castilla-y-leon/noticia-burgalesa-sara-primer-bebe-nacer-castilla-leon-0056-horas-20270101125123.html",
+  "ok": false,
+  "intentos": 1,
+  "ultimo": "2027-01-01T20:17:04.210Z",
+  "motivo": "HTTP 403"
+ },
+ "8bdde8f1094dcf64": {
+  "url": "https://www.abc.es/espana/castilla-leon/sara-primera-bebe-2027-provincia-burgos-20270101105238-nt.html",
+  "ok": true,
+  "ultimo": "2027-01-01T20:17:04.299Z"
+ },
+ "bae46259e4c106d9": {
+  "url": "https://www.elnortedecastilla.es/castillayleon/segoviana-alma-primera-bebe-ano-2027-castilla-20270101171219-nt.html",
+  "ok": true,
+  "ultimo": "2027-01-01T20:17:04.333Z"
+ },
+ "afc8e411cd89fed5": {
+  "url": "https://www.elnortedecastilla.es/segovia/san-rafael-cumple-tradicion-bano-nochevieja-rio-20270101184621-nt.html",
+  "ok": true,
+  "ultimo": "2027-01-01T20:17:04.351Z"
+ },
+ "107914dbf6a8097e": {
+  "url": "https://www.elnortedecastilla.es/segovia/danzas-nino-bola-abren-ano-cuellar-20270101193541-nt.html",
+  "ok": true,
+  "ultimo": "2027-01-01T20:17:04.538Z"
+ },
+ "e498779293878243": {
+  "url": "https://eladelantado.com/provincia/2027/01/01/dos-accidentes-de-trafico-dejan-dos-heridos-durante-el-ultimo-dia-del-ano-en-vegas-de-matute-y-los-huertos/",
+  "ok": true,
+  "ultimo": "2027-01-01T20:17:05.005Z"
+ },
+ "305baecc4d454650": {
+  "url": "https://eladelantado.com/segovia/2027/01/01/tranquilidad-durante-la-nochevieja-a-pesar-del-incremento-de-las-peleas/",
+  "ok": true,
+  "ultimo": "2027-01-01T20:17:05.014Z"
+ },
+ "dd6b25b6c86d0d6f": {
+  "url": "https://eladelantado.com/segovia/2027/01/01/dos-talleres-para-conocer-la-aplicacion-de-buscyl/",
+  "ok": true,
+  "ultimo": "2027-01-01T20:17:05.155Z"
+ },
+ "cbc4375a81909c72": {
+  "url": "https://eladelantado.com/segovia/2027/01/01/segoviaempleo-finaliza-el-ano-con-mas-de-650-ofertas-publicadas/",
+  "ok": true,
+  "ultimo": "2027-01-01T20:17:05.242Z"
+ },
+ "efe01c79a6944185": {
+  "url": "https://eladelantado.com/provincia/2027/01/01/aemet-declara-alerta-amarilla-por-nevadas-para-este-domingo/",
+  "ok": true,
+  "ultimo": "2027-01-01T20:17:05.275Z"
+ },
+ "63cd734f1d787e1c": {
+  "url": "https://eladelantado.com/provincia/2027/01/01/el-speis-atiende-856-servicios-a-lo-largo-de-su-primer-ano/",
+  "ok": true,
+  "ultimo": "2027-01-01T20:17:05.387Z"
+ },
+ "83aeaa7b2807bf81": {
+  "url": "https://eladelantado.com/provincia/2027/01/01/la-coral-de-fuentepelayo-cierra-el-ano-con-seis-conciertos-navidenos/",
+  "ok": true,
+  "ultimo": "2027-01-01T20:17:06.050Z"
+ },
+ "4be21b2b2dc54bda": {
+  "url": "https://www.eldiasegovia.es/noticia/zfcac2576-052e-40e1-bfacde163d6c1b3a/202701/segovia-celebro-una-tranquila-y-multitudinaria-nochevieja",
+  "ok": true,
+  "ultimo": "2027-01-01T20:17:07.224Z"
+ },
+ "69248f6258a9a79b": {
+  "url": "https://www.eldiasegovia.es/noticia/zbf8f4602-bf29-46ca-902f392b3415271b/202701/alma-el-bebe-mas-madrugador-de-la-ultima-decada-en-segovia",
+  "ok": true,
+  "ultimo": "2027-01-01T20:17:07.237Z"
  }
 }
