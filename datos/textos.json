@@ -5975,8 +5975,8 @@
  "a517c512c49fd960": {
   "url": "https://www.europapress.es/castilla-y-leon/noticia-burgalesa-sara-primer-bebe-nacer-castilla-leon-0056-horas-20270101125123.html",
   "ok": false,
-  "intentos": 2,
-  "ultimo": "2027-01-02T01:28:06.180Z",
+  "intentos": 3,
+  "ultimo": "2027-01-02T08:11:20.074Z",
   "motivo": "HTTP 403"
  },
  "8bdde8f1094dcf64": {
@@ -6048,5 +6048,40 @@
   "url": "https://eladelantado.com/castilla-leon/2027/01/01/el-gobierno-saliente-prolonga-su-despedida-con-la-subida-de-los-peajes-y-la-edad-de-jubilacion/",
   "ok": true,
   "ultimo": "2027-01-02T01:28:06.952Z"
+ },
+ "f526757927f10d04": {
+  "url": "https://www.elnortedecastilla.es/segovia/somacyl-aplaza-primavera-solicitudes-viviendas-colaborativas-segovia-20270102080423-nt.html",
+  "ok": true,
+  "ultimo": "2027-01-02T08:11:20.417Z"
+ },
+ "d46c70cb51ae2258": {
+  "url": "https://eladelantado.com/segovia/2027/01/02/lux-musica-llena-de-emocion-la-iglesia-de-santiago-apostol-de-turegano/",
+  "ok": true,
+  "ultimo": "2027-01-02T08:11:20.870Z"
+ },
+ "1431ecb74ce9326e": {
+  "url": "https://eladelantado.com/provincia/2027/01/02/dos-vecinas-recuperan-la-memoria-historica-de-collado-hermoso/",
+  "ok": true,
+  "ultimo": "2027-01-02T08:11:20.909Z"
+ },
+ "6b70a193459f6dc6": {
+  "url": "https://eladelantado.com/segovia/2027/01/02/el-nuevo-mapa-de-autobuses-mantiene-paradas-en-39-municipios-de-segovia/",
+  "ok": true,
+  "ultimo": "2027-01-02T08:11:20.909Z"
+ },
+ "4579d7d141d257db": {
+  "url": "https://segoviaudaz.es/estos-son-los-oficios-en-los-que-falta-personal-en-segovia/",
+  "ok": true,
+  "ultimo": "2027-01-02T08:11:21.232Z"
+ },
+ "497419413791a92e": {
+  "url": "https://segoviaudaz.es/el-castillo-segoviano-que-parece-sacado-de-un-cuento/",
+  "ok": true,
+  "ultimo": "2027-01-02T08:11:21.255Z"
+ },
+ "604511052ce43fb8": {
+  "url": "https://www.eldiasegovia.es/noticia/zd9cd598c-c039-4759-90f8e6918e73ece7/202612/la-uci-del-hospital-general-se-acerca-a-la-excelencia",
+  "ok": true,
+  "ultimo": "2027-01-02T08:11:21.830Z"
  }
 }
